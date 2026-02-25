@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Good People International USA</title>
+    <meta name="description" content="Good People International USA is a 501(c)(3) nonprofit established in 2022, dedicated to creating sustainable change through education, healthcare, and humanitarian programs worldwide.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="About Good People International USA">
+    <meta property="og:description" content="Learn about our mission, values, and commitment to creating sustainable change in vulnerable communities worldwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://goodpeopleusa.org/about.html">
+    <meta property="og:site_name" content="Good People International USA">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://goodpeopleusa.org/about.html">
+    
+    <!-- JSON-LD for About Page -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "mainEntity": {
+        "@type": ["Organization", "NGO"],
+        "name": "Good People International USA",
+        "alternateName": ["Good People USA", "GPUSA"],
+        "legalName": "Good People International USA",
+        "foundingDate": "2022-10-18",
+        "url": "https://goodpeopleusa.org",
+        "description": "Good People International USA is a 501(c)(3) nonprofit organization dedicated to creating sustainable change in communities worldwide.",
+        "nonprofitStatus": "Nonprofit501c3",
+        "taxID": "88-3600729"
+      }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-igusa.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lang-dropdown-fix.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        /* HEADER - Always show with white background and dark text */
+        .header {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        .header .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+        
+        .header .nav-menu a:hover,
+        .header .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+        
+        /* DROPDOWN MENU FIX */
+        .dropdown-menu {
+            background-color: #FFFFFF !important;
+            z-index: 99999 !important;
+        }
+        
+        .dropdown-menu a {
+            color: #004263 !important;
+            font-weight: 600 !important;
+            text-shadow: none !important;
+        }
+        
+        .dropdown-menu a:hover {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+        
+        /* MVV CTA Button */
+        .mvv-cta {
+            text-align: center;
+            margin-top: 50px;
+        }
+        
+        .mvv-cta .btn {
+            font-size: 1.1rem;
+            padding: 16px 40px;
+        }
+        
+        .mvv-cta .btn i {
+            margin-left: 10px;
+            transition: transform 0.3s;
+        }
+        
+        .mvv-cta .btn:hover i {
+            transform: translateX(5px);
+        }
+        
+        /* Our Commitment Section */
+        .commitment-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #F8F9FA 0%, #E8EEF2 100%);
+        }
+        
+        .commitment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .commitment-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .commitment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+        
+        .commitment-card .icon {
+            font-size: 3rem;
+            color: #FD6925;
+            margin-bottom: 20px;
+        }
+        
+        .commitment-card h3 {
+            font-size: 1.5rem;
+            color: #004263;
+            margin-bottom: 15px;
+        }
+        
+        .commitment-card p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="has-dropdown">
+                    <a href="about.html" class="active"><span data-i18n="nav.about">About</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="what-we-believe.html"><span data-i18n="nav.whatWeBelieve">What We Believe</span></a></li>
+                        <li><a href="greeting.html"><span data-i18n="nav.greeting">Greeting</span></a></li>
+                        <li><a href="our-history.html"><span data-i18n="nav.ourHistory">Our History</span></a></li>
+                        <li><a href="where-we-work.html"><span data-i18n="nav.whereWeWork">Where We Work</span></a></li>
+                        <li><a href="financial-accountability.html"><span data-i18n="nav.financialAccountability">Financial Accountability</span></a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="programs.html"><span data-i18n="nav.whatWeDo">What We Do</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="program-education.html"><span data-i18n="nav.education">Education</span></a></li>
+                        <li><a href="program-healthcare.html"><span data-i18n="nav.healthcare">Health Care</span></a></li>
+                        <li><a href="program-wash.html"><span data-i18n="nav.wash">WASH</span></a></li>
+                        <li><a href="program-community-development.html"><span data-i18n="nav.communityDev">Community Development</span></a></li>
+                        <li><a href="program-emergency-relief.html"><span data-i18n="nav.emergencyRelief">Emergency Relief</span></a></li>
+                        <li><a href="program-dprk.html" data-i18n="nav.dprk">Project for DPRK</a></li>
+                        <li><a href="program-domestic.html" data-i18n="nav.domestic">Domestic Program</a></li>
+                    </ul>
+                </li>
+                <li><a href="stories.html" data-i18n="nav.stories">Stories & News</a></li>
+                <li class="lang-selector-wrapper">
+                    <button class="lang-selector" aria-label="Select Language">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">ENG</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" class="lang-option" data-lang="en">English</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                    </ul>
+                </li>
+                <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-i18n="about.pageTitle">About Good People International USA</h1>
+            <p class="page-subtitle" data-i18n="about.pageSubtitle">Building a more equitable world through sustainable humanitarian programs</p>
+        </div>
+    </section>
+
+    <!-- Chairman's Message -->
+    <section class="chairman-message">
+        <div class="message-content">
+            <div class="message-header">
+                <h2 class="section-title" data-i18n="about.chairmanTitle">Chairman's Message</h2>
+                <p class="chairman-name" data-i18n="about.chairmanName">Young-hoon Lee, Chairman of Good People International</p>
+            </div>
+            <div class="message-body">
+                <div class="chairman-photo">
+                    <img src="images/chairman-lee-younghoon-v2.jpg" alt="Young-hoon Lee, Chairman of Good People International">
+                    <p class="photo-caption">Young-hoon Lee<br>Chairman</p>
+                </div>
+                <div class="message-text">
+                    <p>Dear Friends and Supporters,</p>
+                    <p>Good People is a global humanitarian organization that works to create a world where everyone can live with dignity and hope. Since our founding in 2003, we have been dedicated to supporting vulnerable communities worldwide through education, healthcare, and emergency relief programs.</p>
+                    <p>Our work is rooted in the belief that every person deserves the opportunity to live a healthy and fulfilling life. We provide not only physical support—such as food, medical care, and educational resources—but also emotional and psychological support to help individuals overcome trauma and build resilience.</p>
+                    <p>Starting from Korea, Good People has grown into a global NGO operating in 20 countries with 32 field offices worldwide. Good People International USA, based in Virginia, serves as the American branch of this global network, playing a vital role in international fundraising, advocacy, and program coordination.</p>
+                    <p>We believe that sustainable change comes from empowering communities to become self-reliant. Through partnerships with local organizations, governments, and international bodies, we work hand-in-hand with communities to identify their needs and develop solutions that create lasting impact.</p>
+                    <p>Thank you for your continued support and partnership. Together, we are building a world where good people create good change.</p>
+                    <p class="signature"><strong>With gratitude,<br>Young-hoon Lee<br>Chairman, Good People International</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Introduction -->
+    <section class="about-intro">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Who We Are</h2>
+                    <p>Good People International USA is the American branch of Good People International, a global humanitarian organization founded in Korea in 2003. <strong>Based in Virginia, USA</strong>, we are a registered 501(c)(3) nonprofit organization (EIN: 88-3600729) dedicated to creating sustainable change in vulnerable communities worldwide.</p>
+                    <p>As part of a <strong>global NGO operating in 20 countries with 32 field offices and projects</strong>, Good People International USA works in partnership with local communities, governments, and international organizations to deliver comprehensive programs that address both physical and emotional needs. Our programs span education, healthcare, WASH (water, sanitation, and hygiene), community development, and emergency relief.</p>
+                    <p><strong>Global Network:</strong> Starting from Korea, Good People International has grown into a worldwide organization serving communities across Asia, Africa, and the Americas. Our USA office serves as a hub for international fundraising, advocacy, and program support. We hold Special Consultative Status with the UN Economic and Social Council (ECOSOC).</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/goodpeople-emergency-aid.jpg" alt="Good People emergency aid distribution - Community members receiving relief supplies">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Vision Values - Summary -->
+    <section class="mvv-section">
+        <div class="container">
+            <div class="section-header-center">
+                <h2 class="section-title">At A Glance</h2>
+                <p class="section-intro">Our mission, vision, and values in brief</p>
+            </div>
+            <div class="mvv-grid">
+                <div class="mvv-card">
+                    <div class="mvv-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>Empowering vulnerable communities worldwide through holistic support—addressing both physical needs and emotional well-being to build sustainable, dignified lives.</p>
+                </div>
+                <div class="mvv-card">
+                    <div class="mvv-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>A world where every person lives with dignity and hope, and communities achieve self-reliance through compassion and partnership.</p>
+                </div>
+                <div class="mvv-card">
+                    <div class="mvv-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Our Values</h3>
+                    <ul class="values-list">
+                        <li><i class="fas fa-check"></i> Human Dignity & Respect</li>
+                        <li><i class="fas fa-check"></i> Holistic Support (Physical & Mental)</li>
+                        <li><i class="fas fa-check"></i> Sustainability & Empowerment</li>
+                        <li><i class="fas fa-check"></i> Transparency & Accountability</li>
+                        <li><i class="fas fa-check"></i> Partnership & Collaboration</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mvv-cta">
+                <a href="what-we-believe.html" class="btn btn-secondary">Learn More About What We Believe <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="approach-section">
+        <div class="container">
+            <h2 class="section-title">Our Approach</h2>
+            <p class="section-subtitle">How we create sustainable impact</p>
+            <div class="approach-grid">
+                <div class="approach-step">
+                    <div class="step-number">01</div>
+                    <h3>Community Assessment</h3>
+                    <p>We work directly with communities to understand their unique needs, challenges, and aspirations, ensuring our programs are culturally appropriate and locally driven.</p>
+                </div>
+                <div class="approach-step">
+                    <div class="step-number">02</div>
+                    <h3>Collaborative Planning</h3>
+                    <p>Together with local partners, we design programs that leverage community strengths and address identified gaps with sustainable, evidence-based solutions.</p>
+                </div>
+                <div class="approach-step">
+                    <div class="step-number">03</div>
+                    <h3>Implementation</h3>
+                    <p>Our experienced teams work alongside community members to implement programs, building local capacity and ensuring knowledge transfer.</p>
+                </div>
+                <div class="approach-step">
+                    <div class="step-number">04</div>
+                    <h3>Monitoring & Evaluation</h3>
+                    <p>We continuously monitor program outcomes, measure impact, and adapt strategies based on data and community feedback to ensure effectiveness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Recognition -->
+    <section class="recognition-section">
+        <div class="container">
+            <h2 class="section-title">Global Recognition & Partnerships</h2>
+            <div class="recognition-content">
+                <div class="recognition-item">
+                    <div class="recognition-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>UN Consultative Status</h3>
+                    <p>Good People holds Special Consultative Status with the United Nations Economic and Social Council (ECOSOC), enabling us to contribute to global humanitarian discourse.</p>
+                </div>
+                <div class="recognition-item">
+                    <div class="recognition-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Strategic Partnerships</h3>
+                    <p>We collaborate with leading international organizations, governments, corporations, and civil society groups to amplify our impact and share best practices.</p>
+                </div>
+                <div class="recognition-item">
+                    <div class="recognition-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Accreditation & Standards</h3>
+                    <p>Our operations meet the highest standards of transparency, accountability, and effectiveness as recognized by international humanitarian networks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Commitment to You -->
+    <section class="commitment-section">
+        <div class="container">
+            <div class="section-header-center">
+                <h2 class="section-title">Our Commitment to You</h2>
+                <div class="title-underline"></div>
+                <p class="section-intro">The principles that guide our work</p>
+            </div>
+            
+            <div class="commitment-grid">
+                <div class="commitment-card">
+                    <div class="icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>People-Centered</h3>
+                    <p>Every decision we make puts the dignity, safety, and well-being of the people we serve at the center. We listen, learn, and respond to community needs with respect and humility.</p>
+                </div>
+                
+                <div class="commitment-card">
+                    <div class="icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Sustainable Impact</h3>
+                    <p>We don't believe in quick fixes. Our programs are designed for long-term success, building community capacity and creating systems that endure beyond our presence.</p>
+                </div>
+                
+                <div class="commitment-card">
+                    <div class="icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Partnership & Collaboration</h3>
+                    <p>We work alongside local organizations, governments, and international partners to leverage collective expertise and resources for greater impact.</p>
+                </div>
+                
+                <div class="commitment-card">
+                    <div class="icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Transparency & Accountability</h3>
+                    <p>We operate with the highest standards of financial integrity and program accountability. Your trust is sacred to us, and we honor it through transparent reporting.</p>
+                </div>
+                
+                <div class="commitment-card">
+                    <div class="icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Holistic Care</h3>
+                    <p>We address both physical needs (food, health, education) and emotional/psychological needs, recognizing that true well-being requires healing of both body and spirit.</p>
+                </div>
+                
+                <div class="commitment-card">
+                    <div class="icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3>Global Perspective</h3>
+                    <p>With operations in 20 countries and UN consultative status, we bring a truly global perspective to local challenges, sharing best practices across borders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Statistics -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title">Our Impact by the Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <div class="stat-number">20</div>
+                    <div class="stat-label">Countries Worldwide</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="stat-number">32</div>
+                    <div class="stat-label">Field Offices & Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number">150K+</div>
+                    <div class="stat-label">Lives Impacted Annually</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-number">80+</div>
+                    <div class="stat-label">Active Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Partner Organizations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Learn More About Our Work</h2>
+                <p>Explore our programs, read impact stories, or get in touch to discuss partnership opportunities.</p>
+                <div class="cta-buttons">
+                    <a href="programs.html" class="btn btn-primary">View Our Programs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
+                    </div>
+                    <p class="footer-description">
+                        Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
+                    </p>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site">Good People International KOREA</a>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" data-i18n="footer.about">About</a></li>
+                        <li><a href="programs.html" data-i18n="footer.whatWeDo">What We Do</a></li>
+                        <li><a href="stories.html" data-i18n="footer.stories">Stories & News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> info@goodpeopleusa.org</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125, McLean, VA 22102</span></li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Good People International USA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- i18n Script -->
+    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

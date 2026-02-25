@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Development Programs - Good People International USA</title>
+    <meta name="description" content="Building sustainable, self-reliant communities. Learn about Good People International USA's community development programs worldwide.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Community Development - Good People International USA">
+    <meta property="og:description" content="Building sustainable, self-reliant communities worldwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://goodpeopleusa.org/program-community-development.html">
+    <meta property="og:site_name" content="Good People International USA">
+    <meta property="og:image" content="https://goodpeopleusa.org/images/goodpeople-usa-logo.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Community Development - Good People International USA">
+    <meta name="twitter:description" content="Building sustainable, self-reliant communities.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://goodpeopleusa.org/program-community-development.html">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Community Development - Good People International USA",
+      "description": "Community development programs building sustainable, self-reliant communities.",
+      "url": "https://goodpeopleusa.org/program-community-development.html",
+      "mainEntity": {
+        "@type": ["Organization", "NGO"],
+        "name": "Good People International USA",
+        "alternateName": ["Good People USA", "GPUSA"],
+        "legalName": "Good People International USA",
+        "url": "https://goodpeopleusa.org",
+        "logo": "https://goodpeopleusa.org/images/goodpeople-usa-logo.png",
+        "nonprofitStatus": "Nonprofit501c3"
+      }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-igusa.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lang-dropdown-fix.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        /* HEADER - Always show with white background and dark text */
+        .header {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        .header .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+        
+        .header .nav-menu a:hover,
+        .header .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+        
+        /* DROPDOWN MENU FIX */
+        .dropdown-menu {
+            background-color: #FFFFFF !important;
+            z-index: 99999 !important;
+        }
+        
+        .dropdown-menu a {
+            color: #004263 !important;
+            font-weight: 600 !important;
+            text-shadow: none !important;
+        }
+        
+        .dropdown-menu a:hover {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+        
+        .program-hero {
+            background: linear-gradient(135deg, #004263, #2C5F7C);
+            color: var(--white);
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+        
+        .program-hero h1 {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+            color: #FFFFFF !important;
+        }
+        
+        .program-hero-icon {
+            font-size: 4rem;
+            margin-bottom: var(--spacing-md);
+            color: var(--primary-color);
+        }
+        
+        .program-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin: var(--spacing-xl) 0;
+        }
+        
+        .stat-item {
+            background: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .stat-label {
+            color: var(--text-medium);
+            font-size: 1rem;
+        }
+        
+        .project-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .project-card-content {
+            padding: var(--spacing-lg);
+        }
+        
+        .project-card h3 {
+            color: var(--primary-dark);
+            margin-bottom: var(--spacing-md);
+            font-size: 1.8rem;
+        }
+        
+        .project-location {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+            display: inline-block;
+        }
+        
+        .project-location i {
+            margin-right: 8px;
+        }
+        
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+        
+        .approach-item {
+            background: #F8F9FA;
+            padding: var(--spacing-md);
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .approach-item h4 {
+            color: var(--primary-dark);
+            margin-bottom: var(--spacing-sm);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .approach-item i {
+            color: var(--primary-color);
+        }
+        
+        /* Video Section Styles */
+        .video-section {
+            background-color: #F9F6F6;
+            padding: 60px 0;
+        }
+        
+        .video-section .section-title {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .video-section .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+            background: #000;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        @media (max-width: 768px) {
+            .video-section {
+                padding: 40px 0;
+            }
+            
+            .video-section .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .video-section .section-subtitle {
+                font-size: 1rem;
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="has-dropdown">
+                    <a href="about.html"><span data-i18n="nav.about">About</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="what-we-believe.html"><span data-i18n="nav.whatWeBelieve">What We Believe</span></a></li>
+                        <li><a href="greeting.html"><span data-i18n="nav.greeting">Greeting</span></a></li>
+                        <li><a href="our-history.html"><span data-i18n="nav.ourHistory">Our History</span></a></li>
+                        <li><a href="where-we-work.html"><span data-i18n="nav.whereWeWork">Where We Work</span></a></li>
+                        <li><a href="financial-accountability.html"><span data-i18n="nav.financialAccountability">Financial Accountability</span></a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="programs.html" class="active"><span data-i18n="nav.whatWeDo">What We Do</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="program-education.html"><span data-i18n="nav.education">Education</span></a></li>
+                        <li><a href="program-healthcare.html"><span data-i18n="nav.healthcare">Health Care</span></a></li>
+                        <li><a href="program-wash.html"><span data-i18n="nav.wash">WASH</span></a></li>
+                        <li><a href="program-community-development.html"><span data-i18n="nav.communityDev">Community Development</span></a></li>
+                        <li><a href="program-emergency-relief.html"><span data-i18n="nav.emergencyRelief">Emergency Relief</span></a></li>
+                        <li><a href="program-dprk.html"><span data-i18n="nav.dprk">Project for DPRK</span></a></li>
+                        <li><a href="program-domestic.html"><span data-i18n="nav.domestic">Domestic Program</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="stories.html"><span data-i18n="nav.stories">Stories & News</span></a></li>
+                <li class="lang-selector-wrapper">
+                    <button class="lang-selector" aria-label="Select Language">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">ENG</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" class="lang-option" data-lang="en">English</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                    </ul>
+                </li>
+                <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Program Hero -->
+    <section class="program-hero">
+        <div class="container">
+            <div class="program-hero-icon">
+                <i class="fas fa-hands-helping"></i>
+            </div>
+            <h1 data-i18n="program.community.hero.title">Community Development Programs</h1>
+            <p class="intro-text" style="max-width: 800px; margin: 0 auto; font-size: 1.2rem;" data-i18n="program.community.hero.intro">Sustainable development empowers communities to build their own futures. Our community development programs focus on economic empowerment, infrastructure, and local capacity building for lasting change.</p>
+        </div>
+    </section>
+
+    <!-- Program Stats -->
+    <section class="section">
+        <div class="container">
+            <div class="program-stats">
+                <div class="stat-item">
+                    <div class="stat-number">30,000+</div>
+                    <div class="stat-label" data-i18n="program.community.stats.members">Community Members Empowered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label" data-i18n="program.community.stats.projects">Development Projects</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">18+</div>
+                    <div class="stat-label" data-i18n="program.community.stats.countries">Countries</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">75%</div>
+                    <div class="stat-label" data-i18n="program.community.stats.income">Income Increase Average</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Video -->
+    <section class="video-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="program.community.video.title">Community Development in Action</h2>
+            <p class="section-subtitle" data-i18n="program.community.video.subtitle">See our community development programs empowering local communities</p>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/CQDPeK8w8dU" title="Good People Community Development Programs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current Projects -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Current Community Development Projects</h2>
+            
+            <div class="project-card">
+                <div class="project-image-container" style="width: 100%; height: 350px; overflow: hidden; border-radius: 12px 12px 0 0; margin-bottom: 0;">
+                    <img src="images/community-development-skills-training.jpg" alt="Community Development - Skills training program" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                </div>
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.community.livelihood.location">Multiple Countries</span></span>
+                    <h3 data-i18n="program.community.livelihood.title">Livelihood & Economic Empowerment</h3>
+                    <p><strong data-i18n="program.community.livelihood.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.community.livelihood.comp1">Vocational skills training (tailoring, carpentry, agriculture)</li>
+                        <li data-i18n="program.community.livelihood.comp2">Small business development and entrepreneurship</li>
+                        <li data-i18n="program.community.livelihood.comp3">Microfinance and savings groups</li>
+                        <li data-i18n="program.community.livelihood.comp4">Market linkages and value chain development</li>
+                        <li data-i18n="program.community.livelihood.comp5">Agricultural extension and farming techniques</li>
+                    </ul>
+                    <p><strong data-i18n="program.community.livelihood.impact">Impact:</strong> <span data-i18n="program.community.livelihood.impact.text">Families gain sustainable income sources, reducing poverty and creating economic resilience in vulnerable communities.</span></p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image-container" style="width: 100%; height: 350px; overflow: hidden; border-radius: 12px 12px 0 0; margin-bottom: 0;">
+                    <img src="images/kenya-children-classroom.jpg" alt="Kenya Community Development - Education and infrastructure" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                </div>
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.community.infrastructure.location">Multiple Countries</span></span>
+                    <h3 data-i18n="program.community.infrastructure.title">Community Infrastructure & Capacity Building</h3>
+                    <p><strong data-i18n="program.community.infrastructure.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.community.infrastructure.comp1">Community center construction and renovation</li>
+                        <li data-i18n="program.community.infrastructure.comp2">Roads and bridge infrastructure</li>
+                        <li data-i18n="program.community.infrastructure.comp3">Solar energy and renewable power systems</li>
+                        <li data-i18n="program.community.infrastructure.comp4">Leadership training and governance</li>
+                        <li data-i18n="program.community.infrastructure.comp5">Community planning and resource management</li>
+                        <li data-i18n="program.community.infrastructure.comp6">Local organization strengthening</li>
+                    </ul>
+                    <p><strong data-i18n="program.community.infrastructure.impact">Impact:</strong> <span data-i18n="program.community.infrastructure.impact.text">Communities gain physical infrastructure and organizational capacity to manage their own development sustainably.</span></p>
+                </div>
+            </div>
+
+            <!-- Kenya KOICA Pyrethrum Project -->
+            <div class="project-card">
+                <div class="project-image-container" style="width: 100%; height: 350px; overflow: hidden; border-radius: 12px 12px 0 0; margin-bottom: 0;">
+                    <img src="images/kenya-children-classroom.jpg" alt="Kenya KOICA Pyrethrum Income Project" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                </div>
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.community.kenya.location">Kenya</span></span>
+                    <h3 data-i18n="program.community.kenya.title">KOICA Partnership: Pyrethrum Farming for Sustainable Income</h3>
+                    <p><strong data-i18n="program.community.kenya.partner">Partner:</strong> <span data-i18n="program.community.kenya.partner.name">KOICA (Korea International Cooperation Agency)</span></p>
+                    <p><strong data-i18n="program.community.kenya.target">Target Group:</strong> <span data-i18n="program.community.kenya.target.text">Smallholder farmers in rural Kenya</span></p>
+                    <p><strong data-i18n="program.community.kenya.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.community.kenya.comp1"><strong>Pyrethrum Cultivation Training:</strong> Technical training on pyrethrum planting, care, and harvesting</li>
+                        <li data-i18n="program.community.kenya.comp2"><strong>Quality Seeds Distribution:</strong> High-yield pyrethrum seedlings for participating farmers</li>
+                        <li data-i18n="program.community.kenya.comp3"><strong>Improved Farming Techniques:</strong> Introduction of efficiency-enhancing tools and methods</li>
+                        <li data-i18n="program.community.kenya.comp4"><strong>Market Linkages:</strong> Direct connections to pyrethrum buyers for fair pricing</li>
+                        <li data-i18n="program.community.kenya.comp5"><strong>Farming Equipment:</strong> Specialized aprons and tools that increase productivity</li>
+                    </ul>
+                    <p><strong data-i18n="program.community.kenya.impact">Impact:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.community.kenya.impact1">✅ <strong>+35% farming efficiency increase</strong> through improved techniques and equipment</li>
+                        <li data-i18n="program.community.kenya.impact2">✅ Sustainable income generation for vulnerable rural households</li>
+                        <li data-i18n="program.community.kenya.impact3">✅ Cash crop diversification reducing poverty and food insecurity</li>
+                        <li data-i18n="program.community.kenya.impact4">✅ Strengthened agricultural value chains benefiting entire communities</li>
+                    </ul>
+                    <p><strong data-i18n="program.community.kenya.status">Status:</strong> <span data-i18n="program.community.kenya.status.text">Ongoing</span> • <strong data-i18n="program.community.kenya.partnership">Partnership:</strong> <span data-i18n="program.community.kenya.partnership.text">KOICA</span></p>
+                </div>
+            </div>
+
+            <!-- Malawi Agricultural Support -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.community.malawi.location">Malawi</span></span>
+                    <h3 data-i18n="program.community.malawi.title">Corn & Soybean Seeds for Farm Income Increase</h3>
+                    <p><strong data-i18n="program.community.malawi.target">Target Group:</strong> <span data-i18n="program.community.malawi.target.text">Smallholder farming households in southern Malawi</span></p>
+                    <p><strong data-i18n="program.community.malawi.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.community.malawi.comp1"><strong>Quality Seeds Distribution:</strong> High-yield corn and soybean seeds adapted to local conditions</li>
+                        <li data-i18n="program.community.malawi.comp2"><strong>Agricultural Training:</strong> Best practices for planting, fertilization, and crop management</li>
+                        <li data-i18n="program.community.malawi.comp3"><strong>Post-Harvest Support:</strong> Storage techniques and market access for surplus production</li>
+                        <li data-i18n="program.community.malawi.comp4"><strong>Nutrition Education:</strong> Promoting crop diversification for improved household nutrition</li>
+                    </ul>
+                    <p><strong data-i18n="program.community.malawi.impact">Impact:</strong> <span data-i18n="program.community.malawi.impact.text">Increased agricultural productivity and household income, improved food security, and enhanced resilience to climate shocks through crop diversification.</span></p>
+                    <p><strong data-i18n="program.community.malawi.status">Status:</strong> <span data-i18n="program.community.malawi.status.text">Ongoing</span></p>
+                </div>
+            </div>
+
+            <!-- Cambodia Landmine Removal -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.community.cambodia.location">Cambodia</span></span>
+                    <h3 data-i18n="program.community.cambodia.title">SAFE LAND, SAVE LIVES: Landmine Removal Project</h3>
+                    <p><strong data-i18n="program.community.cambodia.crisis">Crisis Context:</strong> <span data-i18n="program.community.cambodia.crisis.text">Legacy of conflict - unexploded ordnance threatens communities</span></p>
+                    <p><strong data-i18n="program.community.cambodia.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.community.cambodia.comp1"><strong>Landmine Clearance:</strong> Professional demining teams clear contaminated land</li>
+                        <li data-i18n="program.community.cambodia.comp2"><strong>Community Safety Education:</strong> Training on recognizing and avoiding explosive remnants</li>
+                        <li data-i18n="program.community.cambodia.comp3"><strong>Land Release:</strong> Certified safe land returned to communities for farming and housing</li>
+                        <li data-i18n="program.community.cambodia.comp4"><strong>Survivor Assistance:</strong> Support for landmine accident survivors and their families</li>
+                    </ul>
+                    <p><strong data-i18n="program.community.cambodia.impact">Impact:</strong> <span data-i18n="program.community.cambodia.impact.text">Safe land enables agricultural expansion, reduces casualties, and allows displaced families to return home. Communities gain productive land for farming and economic development.</span></p>
+                    <p><strong data-i18n="program.community.cambodia.status">Status:</strong> <span data-i18n="program.community.cambodia.status.text">Ongoing</span></p>
+                </div>
+            </div>
+
+            <!-- Ethiopia KOICA YES-PEACE -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.community.ethiopia.location">Ethiopia</span></span>
+                    <h3 data-i18n="program.community.ethiopia.title">KOICA YES-PEACE: Youth Empowerment & Peacebuilding</h3>
+                    <p><strong data-i18n="program.community.ethiopia.partner">Partner:</strong> <span data-i18n="program.community.ethiopia.partner.name">KOICA (Korea International Cooperation Agency)</span></p>
+                    <p><strong data-i18n="program.community.ethiopia.target">Target Group:</strong> <span data-i18n="program.community.ethiopia.target.text">Youth in conflict-affected areas</span></p>
+                    <p><strong data-i18n="program.community.ethiopia.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.community.ethiopia.comp1"><strong>Peace Education:</strong> Conflict resolution and peacebuilding training for youth leaders</li>
+                        <li data-i18n="program.community.ethiopia.comp2"><strong>Youth Leadership Development:</strong> Skills training in communication, advocacy, and community mobilization</li>
+                        <li data-i18n="program.community.ethiopia.comp3"><strong>Economic Empowerment:</strong> Vocational training and livelihood support for at-risk youth</li>
+                        <li data-i18n="program.community.ethiopia.comp4"><strong>Community Dialogue:</strong> Facilitating inter-group dialogue and reconciliation initiatives</li>
+                    </ul>
+                    <p><strong data-i18n="program.community.ethiopia.impact">Impact:</strong> <span data-i18n="program.community.ethiopia.impact.text">Empowered youth become peace ambassadors in their communities, reducing inter-group tensions and creating pathways for social cohesion and sustainable development.</span></p>
+                    <p><strong data-i18n="program.community.ethiopia.status">Status:</strong> <span data-i18n="program.community.ethiopia.status.text">Ongoing</span> • <strong data-i18n="program.community.ethiopia.partnership">Partnership:</strong> <span data-i18n="program.community.ethiopia.partnership.text">KOICA</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="section" style="background-color: #F8F9FA;">
+        <div class="container">
+            <h2 class="section-title">Our Community Development Approach</h2>
+            <p class="section-subtitle">Comprehensive strategies for sustainable community empowerment</p>
+            
+            <div class="approach-grid">
+                <div class="approach-item">
+                    <h4><i class="fas fa-seedling"></i> Participatory Planning</h4>
+                    <p>Communities identify their own needs and priorities, ensuring programs are locally relevant and owned.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-coins"></i> Economic Empowerment</h4>
+                    <p>Training and resources to generate income, save money, and build financial resilience for families.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-tools"></i> Skills Development</h4>
+                    <p>Vocational training in marketable skills that create employment and self-employment opportunities.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-building"></i> Infrastructure Development</h4>
+                    <p>Physical structures like community centers, roads, and energy systems that enable development.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-user-tie"></i> Leadership & Governance</h4>
+                    <p>Strengthening local leadership, democratic processes, and transparent resource management.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-sync-alt"></i> Sustainability Focus</h4>
+                    <p>Programs designed for long-term continuation by communities themselves after external support ends.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Support Community Development</h2>
+                <p>Your donation helps communities build sustainable livelihoods and create lasting change from within.</p>
+                <div class="cta-buttons">
+                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
+                    <a href="programs.html" class="btn btn-secondary" style="color: #fff;">View All Programs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
+                    </div>
+                    <p class="footer-description" data-i18n="footer.description">
+                        Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
+                    </p>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaSite">Good People International KOREA</a>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" data-i18n="footer.about">About</a></li>
+                        <li><a href="programs.html" data-i18n="footer.whatWeDo">What We Do</a></li>
+                        <li><a href="stories.html" data-i18n="footer.stories">Stories & News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> info@goodpeopleusa.org</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125, McLean, VA 22102</span></li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><span data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</span></p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- i18n Script -->
+    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

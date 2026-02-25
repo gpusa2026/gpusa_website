@@ -1,0 +1,13 @@
+<!-- Placeholder for video thumbnail - Replace with actual thumbnail images -->
+<!-- Recommended size: 1920x1080 (16:9 aspect ratio) -->
+<!-- File format: JPG or PNG -->
+
+This folder should contain 3 video thumbnail images:
+1. video-thumb-20th.jpg (20th Anniversary)
+2. video-thumb-patrick.jpg (Patrick's Story)  
+3. video-thumb-main.jpg (Main Promotion)
+
+To generate thumbnails from your video files:
+- Use a video editing software (e.g., Adobe Premiere, Final Cut Pro)
+- Or use online tools like: https://www.veed.io/tools/video-thumbnail-maker
+- Or use FFmpeg command: ffmpeg -i input.mp4 -ss 00:00:05 -vframes 1 thumbnail.jpg

@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Programs - Good People International USA</title>
+    <meta name="description" content="Explore Good People International USA's programs across 15+ countries in Africa, Asia, and beyond.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lang-dropdown-fix.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        /* HEADER - Always show with white background and dark text */
+        .header {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        .header .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+        
+        .header .nav-menu a:hover,
+        .header .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+        
+        /* DROPDOWN MENU FIX */
+        .dropdown-menu {
+            background-color: #FFFFFF !important;
+            z-index: 99999 !important;
+        }
+        
+        .dropdown-menu a {
+            color: #004263 !important;
+            font-weight: 600 !important;
+            text-shadow: none !important;
+        }
+        
+        .dropdown-menu a:hover {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+        
+        .country-hero {
+            background: linear-gradient(135deg, #004263, #2C5F7C);
+            color: var(--white);
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+        
+        .country-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .country-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .country-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .country-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .country-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .country-content {
+            padding: 25px;
+        }
+        
+        .country-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #004263;
+            margin-bottom: 10px;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .country-flag {
+            font-size: 2rem;
+            margin-right: 10px;
+        }
+        
+        .country-programs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 15px 0;
+        }
+        
+        .program-badge {
+            background: #FD6925;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        
+        .country-description {
+            color: #555;
+            line-height: 1.7;
+            margin: 15px 0;
+        }
+        
+        .country-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid #E5E5E5;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #FD6925;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .country-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .country-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="has-dropdown">
+                    <a href="about.html">About <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="introduction.html">Introduction</a></li>
+                        <li><a href="greeting.html">Greeting</a></li>
+                        <li><a href="our-history.html">Our History</a></li>
+                        <li><a href="what-we-believe.html">What We Believe</a></li>
+                        <li><a href="where-we-work.html">Where We Work</a></li>
+                        <li><a href="financial-accountability.html">Financial Accountability</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="programs.html" class="active">What We Do <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="program-education.html">Education</a></li>
+                        <li><a href="program-healthcare.html">Health Care</a></li>
+                        <li><a href="program-wash.html">WASH</a></li>
+                        <li><a href="program-community-development.html">Community Development</a></li>
+                        <li><a href="program-emergency-relief.html">Emergency Relief</a></li>
+                        <li><a href="program-dprk.html">Project for DPRK</a></li>
+                        <li><a href="program-domestic.html">Domestic Program</a></li>
+                    </ul>
+                </li>
+                <li><a href="stories.html">Stories & News</a></li>
+                <li class="lang-selector-wrapper">
+                    <button class="lang-selector" aria-label="Select Language">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">ENG</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" class="lang-option" data-lang="en">English</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                    </ul>
+                </li>
+                <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="country-hero">
+        <div class="container">
+            <div class="program-hero-icon">
+                <i class="fas fa-globe-africa" style="font-size: 3rem;"></i>
+            </div>
+            <h1>Our Global Programs</h1>
+            <p class="intro-text" style="max-width: 800px; margin: 0 auto; font-size: 1.2rem;">Working in 19 countries across Africa, Asia, and the Middle East to create sustainable change through education, healthcare, WASH, and community development.</p>
+        </div>
+    </section>
+
+    <!-- Country Programs -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Countries We Serve</h2>
+            <p class="section-subtitle">Transforming communities through partnership and sustainable development</p>
+            
+            <div class="country-grid">
+                
+                <!-- Tanzania -->
+                <div class="country-card">
+                    <img src="images/tanzania-education-children.jpg" alt="Tanzania Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇹🇿</span> Tanzania</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">WASH</span>
+                            <span class="program-badge">Community Dev</span>
+                        </div>
+                        <p class="country-description">
+                            Supporting rural communities in northern Tanzania with school construction, teacher training, clean water access, and agricultural development programs. Focus on primary education and sustainable livelihoods.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">12,000+</div>
+                                <div class="stat-label">Beneficiaries</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">25</div>
+                                <div class="stat-label">Active Projects</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Philippines -->
+                <div class="country-card">
+                    <img src="images/goodpeople-emergency-aid.jpg" alt="Philippines Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇵🇭</span> Philippines</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">Emergency Relief</span>
+                        </div>
+                        <p class="country-description">
+                            Disaster response and recovery programs, educational support for underprivileged children, and community resilience building in typhoon-prone areas. Partnering with local communities for sustainable recovery.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">8,500+</div>
+                                <div class="stat-label">Beneficiaries</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">18</div>
+                                <div class="stat-label">Active Projects</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cambodia -->
+                <div class="country-card">
+                    <img src="https://via.placeholder.com/400x250/004263/FFFFFF?text=Cambodia" alt="Cambodia Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇰🇭</span> Cambodia</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">WASH</span>
+                            <span class="program-badge">Health Care</span>
+                            <span class="program-badge">Education</span>
+                        </div>
+                        <p class="country-description">
+                            Rural sanitation and hygiene promotion through Community-Led Total Sanitation approach. Building latrines, providing clean water access, and conducting health education in 45+ villages.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">5,500+</div>
+                                <div class="stat-label">Households</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">45</div>
+                                <div class="stat-label">Villages</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ethiopia -->
+                <div class="country-card">
+                    <img src="images/ethiopia-water-well.jpg" alt="Ethiopia Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇪🇹</span> Ethiopia</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">WASH</span>
+                            <span class="program-badge">Agriculture</span>
+                            <span class="program-badge">Health Care</span>
+                        </div>
+                        <p class="country-description">
+                            Water well construction, irrigation systems, and agricultural training in drought-prone regions. Providing sustainable water sources and improving food security for rural farming communities.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">15,000+</div>
+                                <div class="stat-label">Beneficiaries</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">30</div>
+                                <div class="stat-label">Water Points</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Madagascar -->
+                <div class="country-card">
+                    <img src="https://via.placeholder.com/400x250/004263/FFFFFF?text=Madagascar" alt="Madagascar Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇲🇬</span> Madagascar</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">Nutrition</span>
+                            <span class="program-badge">WASH</span>
+                        </div>
+                        <p class="country-description">
+                            School feeding programs, educational support, and clean water access in remote coastal communities. Addressing malnutrition and improving school attendance through integrated approaches.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">6,800+</div>
+                                <div class="stat-label">Students</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">22</div>
+                                <div class="stat-label">Schools</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Malawi -->
+                <div class="country-card">
+                    <img src="images/malawi-water-borehole.jpg" alt="Malawi Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇲🇼</span> Malawi</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">WASH</span>
+                            <span class="program-badge">Agriculture</span>
+                            <span class="program-badge">Health Care</span>
+                        </div>
+                        <p class="country-description">
+                            Clean water access through borehole drilling, agricultural training for smallholder farmers, and maternal health programs. Empowering communities in southern Malawi with sustainable solutions.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">9,500+</div>
+                                <div class="stat-label">Beneficiaries</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">35</div>
+                                <div class="stat-label">Boreholes</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Myanmar -->
+                <div class="country-card">
+                    <img src="images/myanmar-children-classroom.jpg" alt="Myanmar Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇲🇲</span> Myanmar</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">Community Dev</span>
+                        </div>
+                        <p class="country-description">
+                            Poppatiri After-School Study Center providing tutoring, computer literacy, English education, and safe learning environments for 180+ children. Supporting educational achievement in underserved communities.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">180+</div>
+                                <div class="stat-label">Children</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">1</div>
+                                <div class="stat-label">Study Center</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vietnam -->
+                <div class="country-card">
+                    <img src="images/vietnam-education-classroom.jpg" alt="Vietnam Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇻🇳</span> Vietnam</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">Community Dev</span>
+                            <span class="program-badge">Youth Training</span>
+                        </div>
+                        <p class="country-description">
+                            Community-Based Education Centers serving ethnic minority students (H'mong, Dao, Khmer) in northern mountains and Central Highlands. Vietnamese/English language instruction, computer literacy, and vocational training.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">1,200+</div>
+                                <div class="stat-label">Students</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">Multiple</div>
+                                <div class="stat-label">Education Centers</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DPRK (North Korea) -->
+                <div class="country-card">
+                    <img src="https://via.placeholder.com/400x250/004263/FFFFFF?text=DPRK" alt="DPRK Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇰🇵</span> DPRK (North Korea)</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Health Care</span>
+                            <span class="program-badge">Nutrition</span>
+                            <span class="program-badge">Agriculture</span>
+                        </div>
+                        <p class="country-description">
+                            Humanitarian assistance since 2000 including healthcare system support, nutrition programs for children and vulnerable populations, agricultural development, and capacity building for medical professionals.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">20+</div>
+                                <div class="stat-label">Years</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">Multiple</div>
+                                <div class="stat-label">Programs</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bangladesh -->
+                <div class="country-card">
+                    <img src="images/bangladesh-eye-care-clinic.jpg" alt="Bangladesh Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇧🇩</span> Bangladesh</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Health Care</span>
+                            <span class="program-badge">WASH</span>
+                            <span class="program-badge">Education</span>
+                        </div>
+                        <p class="country-description">
+                            Integrated Eye Care Management serving 15,000+ patients annually with cataract surgery, vision screening, and eye health education. Also providing arsenic-safe water access to 12,000 people.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">27,000+</div>
+                                <div class="stat-label">Beneficiaries</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">40+</div>
+                                <div class="stat-label">Projects</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kenya -->
+                <div class="country-card">
+                    <img src="images/kenya-children-classroom.jpg" alt="Kenya Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇰🇪</span> Kenya</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">WASH</span>
+                            <span class="program-badge">Health Care</span>
+                        </div>
+                        <p class="country-description">
+                            School construction, teacher training, and clean water access in rural communities. Supporting orphaned and vulnerable children with educational sponsorships and health services.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">11,200+</div>
+                                <div class="stat-label">Children</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">28</div>
+                                <div class="stat-label">Schools</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Türkiye -->
+                <div class="country-card">
+                    <img src="https://via.placeholder.com/400x250/004263/FFFFFF?text=Turkiye" alt="Türkiye Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇹🇷</span> Türkiye</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Emergency Relief</span>
+                            <span class="program-badge">Reconstruction</span>
+                        </div>
+                        <p class="country-description">
+                            Earthquake recovery and reconstruction efforts supporting affected communities with emergency shelter, temporary housing, and long-term rebuilding assistance following the 2023 earthquakes.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">8,000+</div>
+                                <div class="stat-label">Families</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">12</div>
+                                <div class="stat-label">Relief Projects</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rwanda -->
+                <div class="country-card">
+                    <img src="https://via.placeholder.com/400x250/004263/FFFFFF?text=Rwanda" alt="Rwanda Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇷🇼</span> Rwanda</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">Community Dev</span>
+                            <span class="program-badge">Agriculture</span>
+                        </div>
+                        <p class="country-description">
+                            Youth vocational training, agricultural cooperatives, and educational support programs. Empowering communities through skills development and sustainable livelihood opportunities.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">7,300+</div>
+                                <div class="stat-label">Beneficiaries</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">15</div>
+                                <div class="stat-label">Projects</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Democratic Republic of Congo -->
+                <div class="country-card">
+                    <img src="https://via.placeholder.com/400x250/004263/FFFFFF?text=DR+Congo" alt="DR Congo Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇨🇩</span> DR Congo</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Health Care</span>
+                            <span class="program-badge">WASH</span>
+                            <span class="program-badge">Emergency Relief</span>
+                        </div>
+                        <p class="country-description">
+                            Mobile health clinics, emergency medical services, clean water access, and humanitarian aid in conflict-affected areas. Providing critical healthcare and relief to displaced populations.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">13,500+</div>
+                                <div class="stat-label">Patients</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">20</div>
+                                <div class="stat-label">Health Camps</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vietnam -->
+                <div class="country-card">
+                    <img src="images/vietnam-education-classroom.jpg" alt="Vietnam Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇻🇳</span> Vietnam</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">Community Dev</span>
+                        </div>
+                        <p class="country-description">
+                            Community-Based Education Centers serving 1,200+ ethnic minority students with language instruction, computer training, vocational skills, and teacher capacity building in mountain regions.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">1,200+</div>
+                                <div class="stat-label">Students</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">8</div>
+                                <div class="stat-label">Learning Centers</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sri Lanka -->
+                <div class="country-card">
+                    <img src="images/srilanka-gampaha-children.jpg" alt="Sri Lanka Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇱🇰</span> Sri Lanka</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">Nutrition</span>
+                            <span class="program-badge">Health Care</span>
+                        </div>
+                        <p class="country-description">
+                            Gampaha Children's Education & Nutrition Support serving 800 vulnerable children with after-school education, daily meals, drug prevention programs, and family support services.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">800+</div>
+                                <div class="stat-label">Children</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">5</div>
+                                <div class="stat-label">Centers</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nepal -->
+                <div class="country-card">
+                    <img src="https://via.placeholder.com/400x250/004263/FFFFFF?text=Nepal" alt="Nepal Programs" class="country-image" loading="lazy">
+                    <div class="country-content">
+                        <h3 class="country-name"><span class="country-flag">🇳🇵</span> Nepal</h3>
+                        <div class="country-programs">
+                            <span class="program-badge">WASH</span>
+                            <span class="program-badge">Education</span>
+                            <span class="program-badge">Health Care</span>
+                        </div>
+                        <p class="country-description">
+                            Integrated WASH services serving 8,000+ people in mountain villages with gravity-fed water systems, household latrines, school facilities, and hygiene education in Nuwakot, Dhading, and Rasuwa districts.
+                        </p>
+                        <div class="country-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">8,000+</div>
+                                <div class="stat-label">Beneficiaries</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">25</div>
+                                <div class="stat-label">Water Systems</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Support Our Global Programs</h2>
+                <p>Your donation helps us expand our reach and deepen our impact in communities around the world.</p>
+                <div class="cta-buttons">
+                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
+                    <a href="where-we-work.html" class="btn btn-secondary">Explore Our Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA">
+                    </div>
+                    <p class="footer-description">Good People International USA is a 501(c)(3) nonprofit organization dedicated to creating sustainable change in communities worldwide.</p>
+                    <p class="footer-ein"><strong>EIN:</strong> 88-3600729</p>
+                    <p class="footer-text">All donations are tax-deductible.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">About Us</h4>
+                    <ul class="footer-links">
+                        <li><a href="introduction.html">Introduction</a></li>
+                        <li><a href="greeting.html">Greeting</a></li>
+                        <li><a href="our-history.html">Our History</a></li>
+                        <li><a href="what-we-believe.html">What We Believe</a></li>
+                        <li><a href="where-we-work.html">Where We Work</a></li>
+                        <li><a href="financial-accountability.html">Financial Accountability</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="program-education.html">Education</a></li>
+                        <li><a href="program-healthcare.html">Health Care</a></li>
+                        <li><a href="program-wash.html">WASH</a></li>
+                        <li><a href="program-community-development.html">Community Development</a></li>
+                        <li><a href="program-emergency-relief.html">Emergency Relief</a></li>
+                        <li><a href="country-programs.html">Country Programs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 7927 Jones Branch Dr. Ste 3125<br>McLean, VA 22102</li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@goodpeopleusa.org">info@goodpeopleusa.org</a></li>
+                        <li><i class="fas fa-phone"></i> +1-XXX-XXX-XXXX</li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" aria-label="Website"><i class="fas fa-globe"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Good People International USA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- i18n Script -->
+    <script src="js/i18n.js?v=2.3.0"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

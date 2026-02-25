@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WASH Programs - Good People International USA</title>
+    <meta name="description" content="Providing clean water, sanitation, and hygiene services. Learn about Good People International USA's WASH programs worldwide.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="WASH Programs - Good People International USA">
+    <meta property="og:description" content="Clean water, sanitation, and hygiene services for vulnerable communities.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://goodpeopleusa.org/program-wash.html">
+    <meta property="og:site_name" content="Good People International USA">
+    <meta property="og:image" content="https://goodpeopleusa.org/images/goodpeople-usa-logo.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WASH Programs - Good People International USA">
+    <meta name="twitter:description" content="Clean water, sanitation, and hygiene services worldwide.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://goodpeopleusa.org/program-wash.html">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "WASH Programs - Good People International USA",
+      "description": "Water, Sanitation, and Hygiene (WASH) programs for vulnerable communities.",
+      "url": "https://goodpeopleusa.org/program-wash.html",
+      "mainEntity": {
+        "@type": ["Organization", "NGO"],
+        "name": "Good People International USA",
+        "alternateName": ["Good People USA", "GPUSA"],
+        "legalName": "Good People International USA",
+        "url": "https://goodpeopleusa.org",
+        "logo": "https://goodpeopleusa.org/images/goodpeople-usa-logo.png",
+        "nonprofitStatus": "Nonprofit501c3"
+      }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-igusa.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lang-dropdown-fix.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        /* HEADER - Always show with white background and dark text */
+        .header {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        .header .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+        
+        .header .nav-menu a:hover,
+        .header .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+        
+        /* DROPDOWN MENU FIX */
+        .dropdown-menu {
+            background-color: #FFFFFF !important;
+            z-index: 99999 !important;
+        }
+        
+        .dropdown-menu a {
+            color: #004263 !important;
+            font-weight: 600 !important;
+            text-shadow: none !important;
+        }
+        
+        .dropdown-menu a:hover {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+        
+        .program-hero {
+            background: linear-gradient(135deg, #004263, #2C5F7C);
+            color: var(--white);
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+        
+        .program-hero h1 {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+            color: #FFFFFF !important;
+        }
+        
+        .program-hero-icon {
+            font-size: 4rem;
+            margin-bottom: var(--spacing-md);
+            color: var(--primary-color);
+        }
+        
+        .program-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin: var(--spacing-xl) 0;
+        }
+        
+        .stat-item {
+            background: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .stat-label {
+            color: var(--text-medium);
+            font-size: 1rem;
+        }
+        
+        .project-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .project-card-content {
+            padding: var(--spacing-lg);
+        }
+        
+        .project-card h3 {
+            color: var(--primary-dark);
+            margin-bottom: var(--spacing-md);
+            font-size: 1.8rem;
+        }
+        
+        .project-location {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+            display: inline-block;
+        }
+        
+        .project-location i {
+            margin-right: 8px;
+        }
+        
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+        
+        .approach-item {
+            background: #F8F9FA;
+            padding: var(--spacing-md);
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .approach-item h4 {
+            color: var(--primary-dark);
+            margin-bottom: var(--spacing-sm);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .approach-item i {
+            color: var(--primary-color);
+        }
+        
+        /* Video Section Styles */
+        .video-section {
+            background-color: #F9F6F6;
+            padding: 60px 0;
+        }
+        
+        .video-section .section-title {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .video-section .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+            background: #000;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        @media (max-width: 768px) {
+            .video-section {
+                padding: 40px 0;
+            }
+            
+            .video-section .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .video-section .section-subtitle {
+                font-size: 1rem;
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="has-dropdown">
+                    <a href="about.html"><span data-i18n="nav.about">About</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="what-we-believe.html"><span data-i18n="nav.whatWeBelieve">What We Believe</span></a></li>
+                        <li><a href="greeting.html"><span data-i18n="nav.greeting">Greeting</span></a></li>
+                        <li><a href="our-history.html"><span data-i18n="nav.ourHistory">Our History</span></a></li>
+                        <li><a href="where-we-work.html"><span data-i18n="nav.whereWeWork">Where We Work</span></a></li>
+                        <li><a href="financial-accountability.html"><span data-i18n="nav.financialAccountability">Financial Accountability</span></a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="programs.html" class="active"><span data-i18n="nav.whatWeDo">What We Do</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="program-education.html"><span data-i18n="nav.education">Education</span></a></li>
+                        <li><a href="program-healthcare.html"><span data-i18n="nav.healthcare">Health Care</span></a></li>
+                        <li><a href="program-wash.html"><span data-i18n="nav.wash">WASH</span></a></li>
+                        <li><a href="program-community-development.html"><span data-i18n="nav.communityDev">Community Development</span></a></li>
+                        <li><a href="program-emergency-relief.html"><span data-i18n="nav.emergencyRelief">Emergency Relief</span></a></li>
+                        <li><a href="program-dprk.html"><span data-i18n="nav.dprk">Project for DPRK</span></a></li>
+                        <li><a href="program-domestic.html"><span data-i18n="nav.domestic">Domestic Program</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="stories.html"><span data-i18n="nav.stories">Stories & News</span></a></li>
+                <li class="lang-selector-wrapper">
+                    <button class="lang-selector" aria-label="Select Language">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">ENG</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" class="lang-option" data-lang="en">English</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                    </ul>
+                </li>
+                <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Program Hero -->
+    <section class="program-hero">
+        <div class="container">
+            <div class="program-hero-icon">
+                <i class="fas fa-tint"></i>
+            </div>
+            <h1 data-i18n="program.wash.hero.title">WASH Programs</h1>
+            <p class="intro-text" style="max-width: 800px; margin: 0 auto; font-size: 1.2rem;" data-i18n="program.wash.hero.intro">Water, Sanitation, and Hygiene (WASH) are fundamental to health and dignity. Our WASH programs provide clean water access, sanitation facilities, and hygiene education to prevent disease and improve quality of life.</p>
+        </div>
+    </section>
+
+    <!-- Program Stats -->
+    <section class="section">
+        <div class="container">
+            <div class="program-stats">
+                <div class="stat-item">
+                    <div class="stat-number">200,000+</div>
+                    <div class="stat-label" data-i18n="program.wash.stats.people">People with Clean Water Access</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label" data-i18n="program.wash.stats.facilities">Water Points & Facilities</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label" data-i18n="program.wash.stats.countries">Countries</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">60%</div>
+                    <div class="stat-label" data-i18n="program.wash.stats.reduction">Reduction in Waterborne Diseases</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Video -->
+    <section class="video-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="program.wash.video.title">WASH Programs in Action</h2>
+            <p class="section-subtitle" data-i18n="program.wash.video.subtitle">See our water, sanitation, and hygiene programs bringing clean water to communities</p>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/fWpKW5o26rI" title="Good People WASH Programs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current Projects -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Current WASH Projects</h2>
+            
+            <!-- Hero Image -->
+            <div class="project-card">
+                <div class="project-image-container" style="width: 100%; height: 450px; overflow: hidden; border-radius: 12px; margin-bottom: 30px;">
+                    <img src="images/wash-clean-water-program.jpg" alt="WASH Program - Community accessing clean water" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                </div>
+            </div>
+            
+            <!-- Nepal Project -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.wash.nepal.location">Nepal</span></span>
+                    <h3 data-i18n="program.wash.nepal.title">Integrated WASH Services in Rural Communities</h3>
+                    <p><strong data-i18n="program.wash.nepal.beneficiaries">Beneficiaries:</strong> <span data-i18n="program.wash.nepal.beneficiaries.text">Over 8,000 people in mountain villages</span></p>
+                    <p><strong data-i18n="program.wash.nepal.locations">Locations:</strong> <span data-i18n="program.wash.nepal.locations.text">Nuwakot, Dhading, and Rasuwa districts</span></p>
+                    <p><strong data-i18n="program.wash.nepal.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.wash.nepal.comp1"><strong>Gravity-Fed Water Systems:</strong> Construction of sustainable water supply schemes utilizing mountain springs</li>
+                        <li data-i18n="program.wash.nepal.comp2"><strong>Community Tap Stands:</strong> Multiple water access points reducing collection time from hours to minutes</li>
+                        <li data-i18n="program.wash.nepal.comp3"><strong>Household Latrines:</strong> Building improved sanitation facilities in homes</li>
+                        <li data-i18n="program.wash.nepal.comp4"><strong>School WASH Facilities:</strong> Separate toilets for boys and girls with handwashing stations</li>
+                        <li data-i18n="program.wash.nepal.comp5"><strong>Water Quality Monitoring:</strong> Regular testing and chlorination systems</li>
+                        <li data-i18n="program.wash.nepal.comp6"><strong>Hygiene Education:</strong> Community health workers conducting behavior change campaigns</li>
+                        <li data-i18n="program.wash.nepal.comp7"><strong>Menstrual Hygiene Management:</strong> Education and supplies for adolescent girls</li>
+                        <li data-i18n="program.wash.nepal.comp8"><strong>Water Committee Training:</strong> Local capacity building for operation and maintenance</li>
+                    </ul>
+                    <p><strong data-i18n="program.wash.nepal.impact">Impact:</strong> <span data-i18n="program.wash.nepal.impact.text">Families save 2-4 hours daily previously spent fetching water. Waterborne disease rates dropped by 65%. Girls' school attendance increased by 40% after installation of proper sanitation facilities. Communities report improved health, productivity, and quality of life.</span></p>
+                </div>
+            </div>
+            
+            <!-- Cambodia Project -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.wash.cambodia.location">Cambodia</span></span>
+                    <h3 data-i18n="program.wash.cambodia.title">Rural Sanitation and Hygiene Promotion</h3>
+                    <p><strong data-i18n="program.wash.cambodia.beneficiaries">Beneficiaries:</strong> <span data-i18n="program.wash.cambodia.beneficiaries.text">5,500 households in 45 villages</span></p>
+                    <p><strong data-i18n="program.wash.cambodia.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.wash.cambodia.comp1">Pour-flush latrine construction with locally-available materials</li>
+                        <li data-i18n="program.wash.cambodia.comp2">Community-Led Total Sanitation (CLTS) approach triggering behavior change</li>
+                        <li data-i18n="program.wash.cambodia.comp3">Household water filters and safe storage containers</li>
+                        <li data-i18n="program.wash.cambodia.comp4">School hygiene clubs promoting handwashing with soap</li>
+                        <li data-i18n="program.wash.cambodia.comp5">Village Health Support Groups leading hygiene education</li>
+                        <li data-i18n="program.wash.cambodia.comp6">Waste management systems for solid waste disposal</li>
+                    </ul>
+                    <p><strong data-i18n="program.wash.cambodia.impact">Impact:</strong> <span data-i18n="program.wash.cambodia.impact.text">78% of target villages achieved "Open Defecation Free" status. Diarrheal disease incidence reduced by 58%. Community members trained as masons now earn income building latrines.</span></p>
+                </div>
+            </div>
+
+            <!-- Bangladesh Project -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.wash.bangladesh.location">Bangladesh</span></span>
+                    <h3 data-i18n="program.wash.bangladesh.title">Arsenic-Safe Water Supply Program</h3>
+                    <p><strong data-i18n="program.wash.bangladesh.beneficiaries">Beneficiaries:</strong> <span data-i18n="program.wash.bangladesh.beneficiaries.text">12,000 people in arsenic-affected areas</span></p>
+                    <p><strong data-i18n="program.wash.bangladesh.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.wash.bangladesh.comp1">Deep tube well installation accessing arsenic-free aquifers</li>
+                        <li data-i18n="program.wash.bangladesh.comp2">Arsenic testing of existing water sources</li>
+                        <li data-i18n="program.wash.bangladesh.comp3">Community awareness about arsenic contamination risks</li>
+                        <li data-i18n="program.wash.bangladesh.comp4">Rainwater harvesting systems as alternative water source</li>
+                        <li data-i18n="program.wash.bangladesh.comp5">Water quality monitoring and maintenance training</li>
+                    </ul>
+                    <p><strong data-i18n="program.wash.bangladesh.impact">Impact:</strong> <span data-i18n="program.wash.bangladesh.impact.text">Providing safe drinking water to communities suffering from arsenic poisoning, preventing chronic health conditions and improving long-term community health outcomes.</span></p>
+                </div>
+            </div>
+
+            <!-- Ethiopia Project -->
+            <div class="project-card">
+                <div class="project-image-container" style="width: 100%; height: 400px; overflow: hidden; border-radius: 12px; margin-bottom: 20px;">
+                    <img src="images/ethiopia-water-well.jpg" alt="Ethiopia Water Well Program - Community accessing clean water" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                </div>
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.wash.ethiopia.location">Ethiopia</span></span>
+                    <h3 data-i18n="program.wash.ethiopia.title">Deep Water Well Drilling & Irrigation</h3>
+                    <p><strong data-i18n="program.wash.ethiopia.beneficiaries">Beneficiaries:</strong> <span data-i18n="program.wash.ethiopia.beneficiaries.text">Over 15,000 people in drought-prone regions</span></p>
+                    <p><strong data-i18n="program.wash.ethiopia.locations">Locations:</strong> <span data-i18n="program.wash.ethiopia.locations.text">Oromia, Amhara, and SNNPR regions</span></p>
+                    <p><strong data-i18n="program.wash.ethiopia.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.wash.ethiopia.comp1"><strong>Deep Borehole Drilling:</strong> Accessing underground water sources in arid areas</li>
+                        <li data-i18n="program.wash.ethiopia.comp2"><strong>Hand Pump Installation:</strong> Sustainable, community-managed water access points</li>
+                        <li data-i18n="program.wash.ethiopia.comp3"><strong>Irrigation Systems:</strong> Supporting drought-resistant agriculture and food security</li>
+                        <li data-i18n="program.wash.ethiopia.comp4"><strong>Water Committee Training:</strong> Building local capacity for water system management</li>
+                        <li data-i18n="program.wash.ethiopia.comp5"><strong>Community Sanitation:</strong> Latrine construction and hygiene education</li>
+                        <li data-i18n="program.wash.ethiopia.comp6"><strong>Spring Protection:</strong> Protecting and developing natural water sources</li>
+                    </ul>
+                    <p><strong data-i18n="program.wash.ethiopia.impact">Impact:</strong> <span data-i18n="program.wash.ethiopia.impact.text">Deep wells provide reliable year-round water access in drought-prone areas. Reduced waterborne diseases by 60%. Women save 3-5 hours daily previously spent fetching water. Irrigation systems enable diversified farming and improved food security.</span></p>
+                </div>
+            </div>
+
+            <!-- Malawi Project -->
+            <div class="project-card">
+                <div class="project-image-container" style="width: 100%; height: 400px; overflow: hidden; border-radius: 12px; margin-bottom: 20px;">
+                    <img src="images/malawi-water-borehole.jpg" alt="Malawi Borehole Program - Village water access" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                </div>
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.wash.malawi.location">Malawi</span></span>
+                    <h3 data-i18n="program.wash.malawi.title">Rural Borehole & Sanitation Program</h3>
+                    <p><strong data-i18n="program.wash.malawi.beneficiaries">Beneficiaries:</strong> <span data-i18n="program.wash.malawi.beneficiaries.text">Over 9,500 people in southern Malawi</span></p>
+                    <p><strong data-i18n="program.wash.malawi.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.wash.malawi.comp1"><strong>Borehole Construction:</strong> 30-40 deep boreholes drilled in underserved villages</li>
+                        <li data-i18n="program.wash.malawi.comp2"><strong>Elephant Pump Installation:</strong> Reliable, locally-maintainable water pumping technology</li>
+                        <li data-i18n="program.wash.malawi.comp3"><strong>Community Latrines:</strong> VIP latrines for households and schools</li>
+                        <li data-i18n="program.wash.malawi.comp4"><strong>Hygiene Promotion:</strong> Village health committees leading behavior change</li>
+                        <li data-i18n="program.wash.malawi.comp5"><strong>Water Testing:</strong> Regular quality monitoring and maintenance support</li>
+                        <li data-i18n="program.wash.malawi.comp6"><strong>Smallholder Farming Support:</strong> Agricultural training and water for irrigation</li>
+                    </ul>
+                    <p><strong data-i18n="program.wash.malawi.impact">Impact:</strong> <span data-i18n="program.wash.malawi.impact.text">Clean water access dramatically reduces cholera and diarrheal diseases. School attendance improves as children no longer miss class to fetch water. Agricultural productivity increases with reliable water for crops and livestock.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="section" style="background-color: #F8F9FA;">
+        <div class="container">
+            <h2 class="section-title" data-i18n="program.wash.approach.title">Our WASH Approach</h2>
+            <p class="section-subtitle" data-i18n="program.wash.approach.subtitle">Comprehensive strategies for sustainable water and sanitation</p>
+            
+            <div class="approach-grid">
+                <div class="approach-item">
+                    <h4><i class="fas fa-water"></i> <span data-i18n="program.wash.approach1.title">Sustainable Water Sources</span></h4>
+                    <p data-i18n="program.wash.approach1.text">We prioritize long-term solutions like deep wells, protected springs, and rainwater harvesting that communities can maintain.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-toilet"></i> <span data-i18n="program.wash.approach2.title">Sanitation Infrastructure</span></h4>
+                    <p data-i18n="program.wash.approach2.text">Building appropriate, culturally-sensitive sanitation facilities that are sustainable and meet community needs.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-hands-wash"></i> <span data-i18n="program.wash.approach3.title">Hygiene Promotion</span></h4>
+                    <p data-i18n="program.wash.approach3.text">Behavior change campaigns that teach handwashing, safe water storage, and proper sanitation practices.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-users-cog"></i> <span data-i18n="program.wash.approach4.title">Community Ownership</span></h4>
+                    <p data-i18n="program.wash.approach4.text">Training water committees and community members to operate, maintain, and manage WASH facilities.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-female"></i> <span data-i18n="program.wash.approach5.title">Gender Considerations</span></h4>
+                    <p data-i18n="program.wash.approach5.text">Ensuring facilities meet the specific needs of women and girls, including menstrual hygiene management.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-flask"></i> <span data-i18n="program.wash.approach6.title">Water Quality</span></h4>
+                    <p data-i18n="program.wash.approach6.text">Regular testing and treatment to ensure water safety and protect against contamination.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-i18n="program.wash.cta.title">Support WASH Programs</h2>
+                <p data-i18n="program.wash.cta.text">Your donation can provide clean water and sanitation facilities that transform communities and save lives.</p>
+                <div class="cta-buttons">
+                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
+                    <a href="programs.html" class="btn btn-secondary" style="color: #fff;">View All Programs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
+                    </div>
+                    <p class="footer-description" data-i18n="footer.description">
+                        Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
+                    </p>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaSite">Good People International KOREA</a>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" data-i18n="footer.about">About</a></li>
+                        <li><a href="programs.html" data-i18n="footer.whatWeDo">What We Do</a></li>
+                        <li><a href="stories.html" data-i18n="footer.stories">Stories & News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> info@goodpeopleusa.org</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125, McLean, VA 22102</span></li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><span data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</span></p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- i18n Script -->
+    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Good People International USA</title>
+    <meta name="description" content="Support Good People International USA's mission to empower vulnerable communities worldwide through your generous donation.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Donate - Good People International USA">
+    <meta property="og:description" content="Support our mission to empower vulnerable communities worldwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://goodpeopleusa.org/donate.html">
+    <meta property="og:site_name" content="Good People International USA">
+    <meta property="og:image" content="https://goodpeopleusa.org/images/goodpeople-usa-logo.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Donate - Good People International USA">
+    <meta name="twitter:description" content="Support our mission to empower vulnerable communities worldwide.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://goodpeopleusa.org/donate.html">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "DonateAction",
+      "name": "Donate to Good People International USA",
+      "description": "Support humanitarian programs in education, healthcare, and community development worldwide.",
+      "recipient": {
+        "@type": ["Organization", "NGO"],
+        "name": "Good People International USA",
+        "alternateName": ["Good People USA", "GPUSA"],
+        "legalName": "Good People International USA",
+        "url": "https://goodpeopleusa.org",
+        "logo": "https://goodpeopleusa.org/images/goodpeople-usa-logo.png",
+        "nonprofitStatus": "Nonprofit501c3",
+        "taxID": "88-3600729"
+      }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-igusa.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lang-dropdown-fix.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Donate Page Specific Styles */
+        .donate-hero {
+            background: linear-gradient(135deg, #FD6925 0%, #FF8C42 100%);
+            padding: 180px 0 80px;  /* Increased top padding for fixed header */
+            text-align: center;
+            color: white;
+        }
+        
+        .donate-hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .donate-hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+            color: #ffffff;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Main Content */
+        .donate-main {
+            padding: 80px 0;
+            background: #f9f9f9;
+        }
+        
+        .donate-intro {
+            max-width: 900px;
+            margin: 0 auto 60px;
+            text-align: center;
+        }
+        
+        .donate-intro h2 {
+            font-size: 2.5rem;
+            color: #004263;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .donate-intro p {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        /* Payment Notice Section */
+        .payment-notice {
+            background: linear-gradient(135deg, #fff5f0 0%, #ffe8dc 100%);
+            border: 2px solid #FD6925;
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto 60px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(253, 105, 37, 0.15);
+        }
+        
+        .payment-notice i {
+            font-size: 3rem;
+            color: #FD6925;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .payment-notice p {
+            font-size: 1.3rem;
+            color: #004263;
+            margin: 0;
+            font-weight: 600;
+            line-height: 1.6;
+        }
+        
+        /* Giving Options */
+        .giving-options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto 80px;
+        }
+        
+        .option-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .option-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+            border-color: #FD6925;
+        }
+        
+        .option-card i {
+            font-size: 3rem;
+            color: #FD6925;
+            margin-bottom: 20px;
+        }
+        
+        .option-card h3 {
+            font-size: 1.8rem;
+            color: #004263;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .option-card p {
+            font-size: 1.05rem;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        
+        .option-card .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: linear-gradient(135deg, #FD6925 0%, #FF8C42 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .option-card .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 16px rgba(253, 105, 37, 0.4);
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            max-width: 900px;
+            margin: 0 auto 60px;
+            background: white;
+            border-radius: 16px;
+            padding: 50px 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .faq-section h3 {
+            font-size: 2rem;
+            color: #004263;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 700;
+        }
+        
+        .faq-item {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .faq-item h4 {
+            font-size: 1.2rem;
+            color: #004263;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .faq-item p {
+            font-size: 1.05rem;
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        /* Impact Section */
+        .impact-section {
+            background: linear-gradient(135deg, #004263 0%, #006699 100%);
+            padding: 80px 0;
+            color: white;
+            text-align: center;
+        }
+        
+        .impact-section h3 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            color: #ffffff;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+        }
+        
+        .impact-section p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+            color: #ffffff;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .impact-links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .impact-links .btn {
+            padding: 14px 32px;
+            background: white;
+            color: #004263;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .impact-links .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 16px rgba(255, 255, 255, 0.3);
+        }
+        
+        /* Donate page header styling - match About page */
+        .header {
+            background-color: #ffffff !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        .header .nav-logo {
+            display: block !important;
+        }
+        
+        .header .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+        
+        .header .nav-menu a:hover {
+            color: #FD6925 !important;
+        }
+        
+        /* Mobile Navigation Menu Fix */
+        @media (max-width: 968px) {
+            .header .nav-menu {
+                background-color: #ffffff !important;
+            }
+            
+            .header .nav-menu a {
+                color: #004263 !important;
+                text-shadow: none !important;
+            }
+            
+            .header .nav-menu a:hover,
+            .header .nav-menu a.active {
+                color: #FD6925 !important;
+                background-color: #F9F6F6 !important;
+            }
+            
+            .header .dropdown-menu {
+                background-color: #F9F6F6 !important;
+            }
+            
+            .header .dropdown-menu a {
+                color: #004263 !important;
+            }
+            
+            .donate-hero {
+                padding: 140px 0 60px;
+            }
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .donate-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .donate-hero p {
+                font-size: 1.1rem;
+            }
+            
+            .giving-options {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .payment-notice {
+                padding: 30px 20px;
+            }
+            
+            .payment-notice p {
+                font-size: 1.1rem;
+            }
+            
+            .faq-section {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="has-dropdown">
+                    <a href="about.html"><span data-i18n="nav.about">About</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="what-we-believe.html"><span data-i18n="nav.whatWeBelieve">What We Believe</span></a></li>
+                        <li><a href="greeting.html"><span data-i18n="nav.greeting">Greeting</span></a></li>
+                        <li><a href="our-history.html"><span data-i18n="nav.ourHistory">Our History</span></a></li>
+                        <li><a href="where-we-work.html"><span data-i18n="nav.whereWeWork">Where We Work</span></a></li>
+                        <li><a href="financial-accountability.html"><span data-i18n="nav.financialAccountability">Financial Accountability</span></a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="programs.html"><span data-i18n="nav.whatWeDo">What We Do</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="program-education.html"><span data-i18n="nav.education">Education</span></a></li>
+                        <li><a href="program-healthcare.html"><span data-i18n="nav.healthcare">Health Care</span></a></li>
+                        <li><a href="program-wash.html"><span data-i18n="nav.wash">WASH</span></a></li>
+                        <li><a href="program-community-development.html"><span data-i18n="nav.communityDev">Community Development</span></a></li>
+                        <li><a href="program-emergency-relief.html"><span data-i18n="nav.emergencyRelief">Emergency Relief</span></a></li>
+                        <li><a href="program-dprk.html" data-i18n="nav.dprk">Project for DPRK</a></li>
+                        <li><a href="program-domestic.html" data-i18n="nav.domestic">Domestic Program</a></li>
+                    </ul>
+                </li>
+                <li><a href="stories.html" data-i18n="nav.stories">Stories & News</a></li>
+                <li class="lang-selector-wrapper">
+                    <button class="lang-selector" aria-label="Select Language">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">ENG</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" class="lang-option" data-lang="en">English</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                    </ul>
+                </li>
+                <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="donate-hero">
+        <div class="container">
+            <h1 data-i18n="donate.hero.title">Make a Difference Today</h1>
+            <p data-i18n="donate.hero.subtitle">Your generous donation empowers vulnerable communities worldwide through sustainable development, education, healthcare, and emergency relief programs.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="donate-main">
+        <div class="container">
+            <!-- Intro -->
+            <div class="donate-intro">
+                <h2 data-i18n="donate.intro.title">Support Our Mission</h2>
+                <p data-i18n="donate.intro.desc1">Good People International USA is committed to creating lasting change in communities around the world. Your contribution helps us provide education, healthcare, clean water, and emergency relief to those who need it most.</p>
+                <p data-i18n="donate.intro.desc2">Every dollar you give goes directly to supporting our programs and empowering vulnerable populations to build better futures.</p>
+            </div>
+
+            <!-- Payment Information Notice -->
+            <div class="payment-notice">
+                <i class="fas fa-info-circle"></i>
+                <p data-i18n="donate.payment.notice">결제 정보 및 방법은 추후 공지하겠습니다.</p>
+            </div>
+
+            <!-- Giving Options -->
+            <div class="giving-options">
+                <div class="option-card">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3 data-i18n="donate.options.onetime.title">One-time & Small Gifts</h3>
+                    <p data-i18n="donate.options.onetime.desc">Make an immediate impact with a one-time donation. Every gift, large or small, helps us serve communities in need.</p>
+                    <a href="donate-one-time.html" class="btn" data-i18n="donate.options.learnMore">Learn More</a>
+                </div>
+                
+                <div class="option-card">
+                    <i class="fas fa-sync-alt"></i>
+                    <h3 data-i18n="donate.options.recurring.title">Monthly & Recurring Giving</h3>
+                    <p data-i18n="donate.options.recurring.desc">Become a long-term partner with recurring donations. Sustain our programs and create lasting change month after month.</p>
+                    <a href="donate-recurring.html" class="btn" data-i18n="donate.options.joinNow">Join Now</a>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h3 data-i18n="donate.faq.title">Frequently Asked Questions</h3>
+                
+                <div class="faq-item">
+                    <h4><i class="fas fa-question-circle"></i> <span data-i18n="donate.faq.tax.question">Is my donation tax-deductible?</span></h4>
+                    <p data-i18n="donate.faq.tax.answer">Yes! Good People International USA is a registered 501(c)(3) nonprofit organization (EIN: 88-3600729). All donations are tax-deductible to the full extent allowed by IRS regulations. You will receive a tax receipt via email after your donation.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4><i class="fas fa-shield-alt"></i> <span data-i18n="donate.faq.secure.question">Is my payment information secure?</span></h4>
+                    <p data-i18n="donate.faq.secure.answer">Absolutely. We use Zeffy and Donorbox, industry-leading payment platforms with bank-level encryption and security. Your personal and financial information is always protected.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4><i class="fas fa-file-invoice-dollar"></i> <span data-i18n="donate.faq.receipt.question">When will I receive my donation receipt?</span></h4>
+                    <p data-i18n="donate.faq.receipt.answer">You will receive an email receipt immediately after your donation is processed. For recurring donors, you'll receive monthly receipts and an annual summary for tax purposes.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4><i class="fas fa-undo-alt"></i> <span data-i18n="donate.faq.refund.question">What is your refund policy?</span></h4>
+                    <p data-i18n="donate.faq.refund.answer">While all donations are considered final, we understand that mistakes can happen. If you believe a donation was made in error, please contact us at <a href="mailto:info@goodpeopleusa.org">info@goodpeopleusa.org</a> within 30 days and we will work with you to resolve the issue.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4><i class="fas fa-globe-americas"></i> <span data-i18n="donate.faq.where.question">Where does my donation go?</span></h4>
+                    <p data-i18n="donate.faq.where.answer">Your donation supports our programs in education, healthcare, WASH (water, sanitation, and hygiene), community development, and emergency relief across 20+ countries. Visit our <a href="financial-accountability.html">Financial Accountability</a> page to see detailed reports on how we use donor funds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparency & Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <h3 data-i18n="donate.impact.title">Transparency & Impact</h3>
+            <p data-i18n="donate.impact.desc">We are committed to the highest standards of financial accountability and transparency. See how your donations create real, measurable impact in communities worldwide.</p>
+            <div class="impact-links">
+                <a href="financial-accountability.html" class="btn" data-i18n="donate.impact.reports">Financial Reports</a>
+                <a href="stories.html" class="btn" data-i18n="donate.impact.stories">Impact Stories</a>
+                <a href="where-we-work.html" class="btn" data-i18n="donate.impact.whereWeWork">Where We Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
+                    </div>
+                    <p class="footer-description" data-i18n="footer.description">
+                        Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
+                    </p>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="programs.html">What We Do</a></li>
+                        <li><a href="stories.html">Stories & News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> info@goodpeopleusa.org</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 7927 Jones Branch Dr. Ste 3125, McLean, VA 22102</li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

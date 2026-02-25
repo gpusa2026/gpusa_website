@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Care Programs - Good People International USA</title>
+    <meta name="description" content="Providing essential healthcare services to vulnerable communities. Learn about Good People International USA's healthcare programs worldwide.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Health Care Programs - Good People International USA">
+    <meta property="og:description" content="Providing essential healthcare services to vulnerable communities worldwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://goodpeopleusa.org/program-healthcare.html">
+    <meta property="og:site_name" content="Good People International USA">
+    <meta property="og:image" content="https://goodpeopleusa.org/images/goodpeople-usa-logo.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Health Care Programs - Good People International USA">
+    <meta name="twitter:description" content="Essential healthcare services for vulnerable communities.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://goodpeopleusa.org/program-healthcare.html">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Health Care Programs - Good People International USA",
+      "description": "Essential healthcare services for vulnerable communities worldwide.",
+      "url": "https://goodpeopleusa.org/program-healthcare.html",
+      "mainEntity": {
+        "@type": ["Organization", "NGO"],
+        "name": "Good People International USA",
+        "alternateName": ["Good People USA", "GPUSA"],
+        "legalName": "Good People International USA",
+        "url": "https://goodpeopleusa.org",
+        "logo": "https://goodpeopleusa.org/images/goodpeople-usa-logo.png",
+        "nonprofitStatus": "Nonprofit501c3"
+      }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-igusa.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lang-dropdown-fix.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        /* HEADER - Always show with white background and dark text */
+        .header {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        .header .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+        
+        .header .nav-menu a:hover,
+        .header .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+        
+        /* DROPDOWN MENU FIX */
+        .dropdown-menu {
+            background-color: #FFFFFF !important;
+            z-index: 99999 !important;
+        }
+        
+        .dropdown-menu a {
+            color: #004263 !important;
+            font-weight: 600 !important;
+            text-shadow: none !important;
+        }
+        
+        .dropdown-menu a:hover {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+        
+        .program-hero {
+            background: linear-gradient(135deg, #004263, #2C5F7C);
+            color: var(--white);
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+        
+        .program-hero h1 {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+            color: #FFFFFF !important;
+        }
+        
+        .program-hero-icon {
+            font-size: 4rem;
+            margin-bottom: var(--spacing-md);
+            color: var(--primary-color);
+        }
+        
+        .program-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin: var(--spacing-xl) 0;
+        }
+        
+        .stat-item {
+            background: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .stat-label {
+            color: var(--text-medium);
+            font-size: 1rem;
+        }
+        
+        .project-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .project-card-content {
+            padding: var(--spacing-lg);
+        }
+        
+        .project-card h3 {
+            color: var(--primary-dark);
+            margin-bottom: var(--spacing-md);
+            font-size: 1.8rem;
+        }
+        
+        .project-location {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+            display: inline-block;
+        }
+        
+        .project-location i {
+            margin-right: 8px;
+        }
+        
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+        
+        .approach-item {
+            background: #F8F9FA;
+            padding: var(--spacing-md);
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .approach-item h4 {
+            color: var(--primary-dark);
+            margin-bottom: var(--spacing-sm);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .approach-item i {
+            color: var(--primary-color);
+        }
+        
+        /* Video Section Styles */
+        .video-section {
+            background-color: #F9F6F6;
+            padding: 60px 0;
+        }
+        
+        .video-section .section-title {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .video-section .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+            background: #000;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        @media (max-width: 768px) {
+            .video-section {
+                padding: 40px 0;
+            }
+            
+            .video-section .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .video-section .section-subtitle {
+                font-size: 1rem;
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="has-dropdown">
+                    <a href="about.html"><span data-i18n="nav.about">About</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="what-we-believe.html"><span data-i18n="nav.whatWeBelieve">What We Believe</span></a></li>
+                        <li><a href="greeting.html"><span data-i18n="nav.greeting">Greeting</span></a></li>
+                        <li><a href="our-history.html"><span data-i18n="nav.ourHistory">Our History</span></a></li>
+                        <li><a href="where-we-work.html"><span data-i18n="nav.whereWeWork">Where We Work</span></a></li>
+                        <li><a href="financial-accountability.html"><span data-i18n="nav.financialAccountability">Financial Accountability</span></a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="programs.html" class="active"><span data-i18n="nav.whatWeDo">What We Do</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="program-education.html"><span data-i18n="nav.education">Education</span></a></li>
+                        <li><a href="program-healthcare.html"><span data-i18n="nav.healthcare">Health Care</span></a></li>
+                        <li><a href="program-wash.html"><span data-i18n="nav.wash">WASH</span></a></li>
+                        <li><a href="program-community-development.html"><span data-i18n="nav.communityDev">Community Development</span></a></li>
+                        <li><a href="program-emergency-relief.html"><span data-i18n="nav.emergencyRelief">Emergency Relief</span></a></li>
+                        <li><a href="program-dprk.html"><span data-i18n="nav.dprk">Project for DPRK</span></a></li>
+                        <li><a href="program-domestic.html"><span data-i18n="nav.domestic">Domestic Program</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="stories.html"><span data-i18n="nav.stories">Stories & News</span></a></li>
+                <li class="lang-selector-wrapper">
+                    <button class="lang-selector" aria-label="Select Language">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">ENG</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" class="lang-option" data-lang="en">English</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                    </ul>
+                </li>
+                <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Program Hero -->
+    <section class="program-hero">
+        <div class="container">
+            <div class="program-hero-icon">
+                <i class="fas fa-heartbeat"></i>
+            </div>
+            <h1 data-i18n="program.healthcare.hero.title">Health Care Programs</h1>
+            <p class="intro-text" style="max-width: 800px; margin: 0 auto; font-size: 1.2rem;" data-i18n="program.healthcare.hero.intro">Access to quality healthcare is fundamental to human dignity. Our healthcare programs provide essential medical services, strengthen health systems, and promote preventive care in underserved communities worldwide.</p>
+        </div>
+    </section>
+
+    <!-- Program Stats -->
+    <section class="section">
+        <div class="container">
+            <div class="program-stats">
+                <div class="stat-item">
+                    <div class="stat-number">100,000+</div>
+                    <div class="stat-label">Patients Treated</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Clinics & Health Posts</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">12+</div>
+                    <div class="stat-label">Countries</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Medical Staff Trained</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Video -->
+    <section class="video-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="program.healthcare.video.title">Health Care in Action</h2>
+            <p class="section-subtitle" data-i18n="program.healthcare.video.subtitle">See our healthcare programs transforming lives</p>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/wFN7in_dq0M" title="Good People Health Care Programs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current Projects -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Current Health Care Projects</h2>
+            
+            <!-- Bangladesh Project -->
+            <div class="project-card">
+                <div class="project-image-container" style="width: 100%; height: 400px; overflow: hidden; border-radius: 12px; margin-bottom: 20px;">
+                    <img src="images/bangladesh-eye-care-clinic.jpg" alt="Bangladesh Eye Care - Doctor examining patient" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                </div>
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.healthcare.bangladesh.location">Bangladesh</span></span>
+                    <h3 data-i18n="program.healthcare.bangladesh.title">KOICA Integrated Eye Disease Management - Mymensingh District</h3>
+                    <p><strong data-i18n="program.healthcare.bangladesh.partner">Partner:</strong> <span data-i18n="program.healthcare.bangladesh.partner.name">KOICA (Korea International Cooperation Agency)</span></p>
+                    <p><strong data-i18n="program.healthcare.bangladesh.beneficiaries">Beneficiaries:</strong> <span data-i18n="program.healthcare.bangladesh.beneficiaries.text">Over 15,000 patients annually with comprehensive eye care services</span></p>
+                    <p><strong data-i18n="program.healthcare.bangladesh.locations">Locations:</strong> <span data-i18n="program.healthcare.bangladesh.locations.text">Mymensingh District and surrounding areas</span></p>
+                    <p><strong data-i18n="program.healthcare.bangladesh.focus">Special Focus:</strong> <strong data-i18n="program.healthcare.bangladesh.focus.text">"Defeating Diabetic Retinopathy!" - Prevention and treatment of diabetes-related blindness</strong></p>
+                    <p><strong data-i18n="program.healthcare.bangladesh.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.healthcare.bangladesh.comp1"><strong>Diabetic Retinopathy Screening:</strong> Early detection of diabetes-related eye disease</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp2"><strong>Diabetic Retinopathy Treatment:</strong> Medical and surgical interventions preventing blindness</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp3"><strong>Diabetes Management Education:</strong> Patient training on controlling blood sugar to protect vision</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp4"><strong>Cataract Surgery:</strong> Free cataract operations for impoverished elderly patients</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp5"><strong>Vision Screening:</strong> Comprehensive eye examinations in remote communities</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp6"><strong>Glaucoma Management:</strong> Detection and ongoing treatment programs</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp7"><strong>Eyeglasses Distribution:</strong> Free prescription glasses for students and low-income families</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp8"><strong>Mobile Eye Camps:</strong> Outreach clinics reaching isolated villages</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp9"><strong>Community Health Education:</strong> Eye health awareness and prevention programs</li>
+                        <li data-i18n="program.healthcare.bangladesh.comp10"><strong>Post-Operative Care:</strong> Follow-up services ensuring successful recovery</li>
+                    </ul>
+                    <p><strong data-i18n="program.healthcare.bangladesh.partnership">Partnership:</strong> <span data-i18n="program.healthcare.bangladesh.partnership.text">KOICA partnership with local eye hospitals and trained ophthalmologists ensuring quality surgical outcomes and patient safety.</span></p>
+                    <p><strong data-i18n="program.healthcare.bangladesh.impact">Impact:</strong> <span data-i18n="program.healthcare.bangladesh.impact.text">Preventing diabetes-related blindness through early detection and treatment. Restoring sight to thousands who were functionally blind, enabling them to return to work, care for families, and regain independence. Patients report dramatic improvements in quality of life.</span></p>
+                    <p><strong data-i18n="program.healthcare.bangladesh.status">Status:</strong> <span data-i18n="program.healthcare.bangladesh.status.text">Ongoing</span> • <strong data-i18n="program.healthcare.bangladesh.partner">Partnership:</strong> KOICA</p>
+                    
+                    <!-- Video Section -->
+                    <div style="margin-top: 30px; padding: 25px; background: #F8F9FA; border-radius: 12px; border-left: 4px solid #FD6925;">
+                        <h4 style="color: #004263; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                            <i class="fab fa-youtube" style="color: #FF0000; font-size: 1.5rem;"></i>
+                            <span data-i18n="program.healthcare.bangladesh.video.title">Watch: Bangladesh Eye Disease Treatment Program</span>
+                        </h4>
+                        <a href="https://www.youtube.com/watch?v=1mIYIE8_1xk" target="_blank" rel="noopener noreferrer" style="display: block; text-decoration: none;">
+                            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); background: #000; cursor: pointer; transition: transform 0.3s ease;">
+                                <img src="https://img.youtube.com/vi/1mIYIE8_1xk/maxresdefault.jpg" alt="Bangladesh Eye Care Video Thumbnail" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 80px; height: 56px; background: rgba(255, 0, 0, 0.9); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: background 0.3s ease;">
+                                    <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 5px;"></div>
+                                </div>
+                            </div>
+                        </a>
+                        <p style="margin-top: 15px; color: #555; font-size: 0.95rem; line-height: 1.6;">
+                            <i class="fas fa-info-circle" style="color: #FD6925;"></i> 
+                            <span data-i18n="program.healthcare.bangladesh.video.description">Watch how Good People International and KOICA are working together to defeat diabetic retinopathy and restore sight in Bangladesh.</span>
+                            <strong style="color: #FD6925;" data-i18n="program.healthcare.bangladesh.video.cta">Click to watch on YouTube.</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tanzania KOICA Nutrition -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.healthcare.tanzania.location">Tanzania (Zanzibar)</span></span>
+                    <h3 data-i18n="program.healthcare.tanzania.title">KOICA Community-Based Child Nutrition Improvement</h3>
+                    <p><strong data-i18n="program.healthcare.tanzania.partner">Partner:</strong> <span data-i18n="program.healthcare.tanzania.partner.name">KOICA (Korea International Cooperation Agency)</span></p>
+                    <p><strong>Location:</strong> <span data-i18n="program.healthcare.tanzania.location.text">Zanzibar region, Tanzania</span></p>
+                    <p><strong data-i18n="program.healthcare.tanzania.project">Project:</strong> <span data-i18n="program.healthcare.tanzania.project.text">"The beginning of change in Zanzibar community"</span></p>
+                    <p><strong data-i18n="program.healthcare.tanzania.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.healthcare.tanzania.comp1"><strong>Community-Based Nutrition Programs:</strong> Grassroots approaches to combat child malnutrition</li>
+                        <li data-i18n="program.healthcare.tanzania.comp2"><strong>Growth Monitoring:</strong> Regular assessment of child nutritional status</li>
+                        <li data-i18n="program.healthcare.tanzania.comp3"><strong>Therapeutic Feeding:</strong> Specialized nutrition for severely malnourished children</li>
+                        <li data-i18n="program.healthcare.tanzania.comp4"><strong>Maternal Nutrition Education:</strong> Training mothers on infant and young child feeding</li>
+                        <li data-i18n="program.healthcare.tanzania.comp5"><strong>Micronutrient Supplementation:</strong> Vitamin and mineral supplements preventing deficiencies</li>
+                        <li data-i18n="program.healthcare.tanzania.comp6"><strong>Community Health Workers:</strong> Local volunteers trained in nutrition counseling</li>
+                        <li data-i18n="program.healthcare.tanzania.comp7"><strong>Nutrition-Sensitive Agriculture:</strong> Kitchen gardens and dietary diversification</li>
+                    </ul>
+                    <p><strong data-i18n="program.healthcare.tanzania.impact">Impact:</strong> <span data-i18n="program.healthcare.tanzania.impact.text">Measurable improvements in child nutrition indicators over one year. Community-based approach ensures sustainability and local ownership of nutrition programs. Mothers empowered with knowledge to prevent and treat malnutrition.</span></p>
+                    <p><strong data-i18n="program.healthcare.tanzania.status">Status:</strong> <span data-i18n="program.healthcare.tanzania.status.text">Ongoing</span> • <strong data-i18n="program.healthcare.tanzania.partnership">Partnership:</strong> <span data-i18n="program.healthcare.tanzania.partnership.text">KOICA</span> • <strong data-i18n="program.healthcare.tanzania.progress">Progress:</strong> <span data-i18n="program.healthcare.tanzania.progress.text">1-year results documented</span></p>
+                </div>
+            </div>
+
+            <!-- DR Congo Malaria -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.healthcare.drcongo.location">DR Congo</span></span>
+                    <h3 data-i18n="program.healthcare.drcongo.title">Malaria Prevention & Treatment - Saving Lives</h3>
+                    <p><strong data-i18n="program.healthcare.drcongo.crisis">Crisis Context:</strong> <span data-i18n="program.healthcare.drcongo.crisis.text">"600,000 people die from malaria every year globally" - DR Congo heavily affected</span></p>
+                    <p><strong data-i18n="program.healthcare.drcongo.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.healthcare.drcongo.comp1"><strong>Insecticide-Treated Mosquito Nets:</strong> Distribution to vulnerable families, especially pregnant women and children</li>
+                        <li data-i18n="program.healthcare.drcongo.comp2"><strong>Malaria Treatment:</strong> Artemisinin-based combination therapy (ACT) for diagnosed cases</li>
+                        <li data-i18n="program.healthcare.drcongo.comp3"><strong>Rapid Diagnostic Tests:</strong> Quick, accurate malaria testing in community settings</li>
+                        <li data-i18n="program.healthcare.drcongo.comp4"><strong>Preventive Treatment:</strong> Intermittent preventive treatment for pregnant women (IPTp)</li>
+                        <li data-i18n="program.healthcare.drcongo.comp5"><strong>Community Health Education:</strong> Prevention strategies and early treatment-seeking behavior</li>
+                        <li data-i18n="program.healthcare.drcongo.comp6"><strong>Indoor Residual Spraying:</strong> Vector control in high-transmission areas</li>
+                    </ul>
+                    <p><strong data-i18n="program.healthcare.drcongo.impact">Impact:</strong> <span data-i18n="program.healthcare.drcongo.impact.text">Life-saving malaria interventions reducing child mortality and preventing maternal deaths. Early diagnosis and treatment prevent severe malaria and death. Community education empowers families to protect themselves.</span></p>
+                    <p><strong data-i18n="program.healthcare.drcongo.status">Status:</strong> <span data-i18n="program.healthcare.drcongo.status.text">Ongoing</span></p>
+                </div>
+            </div>
+
+            <!-- Malawi Reproductive Health -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.healthcare.malawi.location">Malawi</span></span>
+                    <h3 data-i18n="program.healthcare.malawi.title">Reclaiming Education & Rights - Sexual Reproductive Health Campaign</h3>
+                    <p><strong data-i18n="program.healthcare.malawi.project">Project:</strong> <span data-i18n="program.healthcare.malawi.project.text">"Reclaiming education and rights" - youth health empowerment</span></p>
+                    <p><strong data-i18n="program.healthcare.malawi.target">Target Group:</strong> <span data-i18n="program.healthcare.malawi.target.text">Adolescents and young adults, especially girls</span></p>
+                    <p><strong data-i18n="program.healthcare.malawi.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.healthcare.malawi.comp1"><strong>Sexual Reproductive Health Education:</strong> Age-appropriate, comprehensive health information</li>
+                        <li data-i18n="program.healthcare.malawi.comp2"><strong>Rights Awareness:</strong> Education on bodily autonomy and reproductive rights</li>
+                        <li data-i18n="program.healthcare.malawi.comp3"><strong>Family Planning Services:</strong> Access to contraception and counseling</li>
+                        <li data-i18n="program.healthcare.malawi.comp4"><strong>Maternal Health:</strong> Prenatal care and safe delivery services</li>
+                        <li data-i18n="program.healthcare.malawi.comp5"><strong>Gender-Based Violence Prevention:</strong> Awareness and support services</li>
+                        <li data-i18n="program.healthcare.malawi.comp6"><strong>Youth-Friendly Health Services:</strong> Clinics welcoming adolescents without stigma</li>
+                        <li data-i18n="program.healthcare.malawi.comp7"><strong>Peer Education:</strong> Youth-led health promotion activities</li>
+                    </ul>
+                    <p><strong data-i18n="program.healthcare.malawi.impact">Impact:</strong> <span data-i18n="program.healthcare.malawi.impact.text">Young people empowered with knowledge about their bodies, rights, and health. Reduced teenage pregnancy, delayed marriage, improved maternal health, and girls staying in school longer. Rights-based approach ensures dignity and autonomy.</span></p>
+                    <p><strong data-i18n="program.healthcare.malawi.status">Status:</strong> <span data-i18n="program.healthcare.malawi.status.text">Completed</span></p>
+                </div>
+            </div>
+
+            <!-- General Healthcare Programs -->
+            <div class="project-card">
+                <div class="project-card-content">
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.healthcare.general.location">Multiple Countries</span></span>
+                    <h3 data-i18n="program.healthcare.general.title">Primary Healthcare Services</h3>
+                    <p><strong data-i18n="program.healthcare.general.components">Program Components:</strong></p>
+                    <ul style="margin-left: 20px; line-height: 1.8;">
+                        <li data-i18n="program.healthcare.general.comp1">Mobile medical clinics in remote areas</li>
+                        <li data-i18n="program.healthcare.general.comp2">Maternal and child health services</li>
+                        <li data-i18n="program.healthcare.general.comp3">Vaccination and immunization programs</li>
+                        <li data-i18n="program.healthcare.general.comp4">Treatment of common diseases</li>
+                        <li data-i18n="program.healthcare.general.comp5">Health education and disease prevention</li>
+                        <li data-i18n="program.healthcare.general.comp6">Nutrition assessment and support</li>
+                    </ul>
+                    <p><strong data-i18n="program.healthcare.general.impact">Impact:</strong> <span data-i18n="program.healthcare.general.impact.text">Providing essential healthcare services to communities with limited or no access to medical facilities.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="section" style="background-color: #F8F9FA;">
+        <div class="container">
+            <h2 class="section-title" data-i18n="program.healthcare.approach.title">Our Health Care Approach</h2>
+            <p class="section-subtitle" data-i18n="program.healthcare.approach.subtitle">Comprehensive strategies for sustainable health impact</p>
+            
+            <div class="approach-grid">
+                <div class="approach-item">
+                    <h4><i class="fas fa-hospital"></i> <span data-i18n="program.healthcare.approach.accessible.title">Accessible Care</span></h4>
+                    <p data-i18n="program.healthcare.approach.accessible.desc">Mobile clinics and health posts bring medical services directly to remote and underserved communities.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-stethoscope"></i> <span data-i18n="program.healthcare.approach.quality.title">Quality Treatment</span></h4>
+                    <p data-i18n="program.healthcare.approach.quality.desc">Evidence-based medical care provided by trained healthcare professionals with proper equipment and supplies.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-syringe"></i> <span data-i18n="program.healthcare.approach.prevention.title">Prevention Focus</span></h4>
+                    <p data-i18n="program.healthcare.approach.prevention.desc">Disease prevention through vaccination, health education, and community awareness programs.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-baby"></i> <span data-i18n="program.healthcare.approach.maternal.title">Maternal & Child Health</span></h4>
+                    <p data-i18n="program.healthcare.approach.maternal.desc">Specialized programs for pregnant women, mothers, and children under five to reduce mortality rates.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-user-md"></i> <span data-i18n="program.healthcare.approach.capacity.title">Capacity Building</span></h4>
+                    <p data-i18n="program.healthcare.approach.capacity.desc">Training local health workers and community volunteers to extend healthcare reach and sustainability.</p>
+                </div>
+                <div class="approach-item">
+                    <h4><i class="fas fa-chart-line"></i> <span data-i18n="program.healthcare.approach.data.title">Data-Driven Care</span></h4>
+                    <p data-i18n="program.healthcare.approach.data.desc">Patient tracking, health monitoring, and outcome measurement to ensure program effectiveness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Support Health Care Programs</h2>
+                <p>Your donation can provide life-saving medical care and health services to vulnerable communities.</p>
+                <div class="cta-buttons">
+                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
+                    <a href="programs.html" class="btn btn-secondary" style="color: #fff;">View All Programs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
+                    </div>
+                    <p class="footer-description" data-i18n="footer.description">
+                        Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
+                    </p>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaSite">Good People International KOREA</a>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" data-i18n="footer.about">About</a></li>
+                        <li><a href="programs.html" data-i18n="footer.whatWeDo">What We Do</a></li>
+                        <li><a href="stories.html" data-i18n="footer.stories">Stories & News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> info@goodpeopleusa.org</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125, McLean, VA 22102</span></li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><span data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</span></p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- i18n Script -->
+    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

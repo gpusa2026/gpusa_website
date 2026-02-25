@@ -1,0 +1,26 @@
+/* ========================================
+   CRITICAL FIX: Language Dropdown Text Color
+   Must be at the END of CSS file to override all other rules
+   ======================================== */
+
+/* Force black text for language dropdown options */
+.lang-dropdown .lang-option,
+.nav-menu .lang-dropdown .lang-option,
+.header .nav-menu .lang-dropdown .lang-option,
+a.lang-option,
+a.lang-option:link,
+a.lang-option:visited {
+    color: #000000 !important;
+    text-shadow: none !important;
+    background: transparent !important;
+}
+
+/* White text on hover */
+.lang-dropdown .lang-option:hover,
+.nav-menu .lang-dropdown .lang-option:hover,
+a.lang-option:hover,
+a.lang-option:active,
+a.lang-option:focus {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, #FD6925 0%, #FF8C42 100%) !important;
+}

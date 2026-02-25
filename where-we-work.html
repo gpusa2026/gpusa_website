@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where We Work - Good People International USA</title>
+    <meta name="description" content="Discover the 21 countries where Good People International USA implements humanitarian programs in education, healthcare, and community development.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Where We Work - Good People International USA">
+    <meta property="og:description" content="Humanitarian programs in 21 countries across Asia, Africa, Americas, and Middle East.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://goodpeopleusa.org/where-we-work.html">
+    <meta property="og:site_name" content="Good People International USA">
+    <meta property="og:image" content="https://goodpeopleusa.org/images/goodpeople-usa-logo.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Where We Work - Good People International USA">
+    <meta name="twitter:description" content="Humanitarian programs in 21 countries worldwide.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://goodpeopleusa.org/where-we-work.html">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Where We Work - Good People International USA",
+      "description": "Good People International USA operates humanitarian programs in 15+ countries across Asia, Africa, and Middle East.",
+      "url": "https://goodpeopleusa.org/where-we-work.html",
+      "mainEntity": {
+        "@type": ["Organization", "NGO"],
+        "name": "Good People International USA",
+        "alternateName": ["Good People USA", "GPUSA"],
+        "legalName": "Good People International USA",
+        "url": "https://goodpeopleusa.org",
+        "logo": "https://goodpeopleusa.org/images/goodpeople-usa-logo.png",
+        "nonprofitStatus": "Nonprofit501c3",
+        "taxID": "88-3600729",
+        "areaServed": [
+          {"@type": "Country", "name": "Bangladesh"},
+          {"@type": "Country", "name": "Nepal"},
+          {"@type": "Country", "name": "Myanmar"},
+          {"@type": "Country", "name": "Kenya"},
+          {"@type": "Country", "name": "Ethiopia"},
+          {"@type": "Country", "name": "Tanzania"},
+          {"@type": "Country", "name": "Sri Lanka"},
+          {"@type": "Country", "name": "Vietnam"},
+          {"@type": "Country", "name": "Cambodia"},
+          {"@type": "Country", "name": "Philippines"},
+          {"@type": "Country", "name": "Turkey"},
+          {"@type": "Country", "name": "Malawi"},
+          {"@type": "Country", "name": "Rwanda"},
+          {"@type": "Country", "name": "DR Congo"},
+          {"@type": "Country", "name": "Madagascar"}
+        ]
+      }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-igusa.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lang-dropdown-fix.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+          crossorigin="" />
+    
+    <style>
+        /* HEADER - Always show with white background and dark text */
+        .header {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        .header .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+        
+        .header .nav-menu a:hover,
+        .header .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+        
+        /* DROPDOWN MENU FIX */
+        .dropdown-menu {
+            background-color: #FFFFFF !important;
+            z-index: 99999 !important;
+        }
+        
+        .dropdown-menu a {
+            color: #004263 !important;
+            font-weight: 600 !important;
+            text-shadow: none !important;
+        }
+        
+        .dropdown-menu a:hover {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+        
+        /* =========================================
+           LEAFLET INTERACTIVE MAP STYLES
+           ========================================= */
+        
+        /* Leaflet 지도 컨테이너 */
+        #map-world-projects {
+            height: 600px;
+            width: 100%;
+            border-radius: 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Map Section */
+        .interactive-map-section {
+            padding: 60px 20px;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F9F6F6 100%);
+        }
+        
+        .map-container-wrapper {
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        
+        .map-main-title {
+            font-size: 2.5rem;
+            color: #004263;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .map-subtitle {
+            text-align: center;
+            color: #FD6925;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        
+        /* 정보 패널 스타일 */
+        .country-info-panel {
+            position: fixed;
+            right: -450px;
+            top: 0;
+            width: 450px;
+            height: 100vh;
+            background: white;
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.2);
+            z-index: 9999;
+            overflow-y: auto;
+            transition: right 0.4s ease;
+            padding: 30px;
+        }
+        
+        .country-info-panel.active {
+            right: 0;
+        }
+        
+        .close-panel {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            font-size: 2rem;
+            color: #FFFFFF;
+            cursor: pointer;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            border-radius: 50%;
+            z-index: 10;
+        }
+        
+        .close-panel:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg) scale(1.1);
+        }
+        
+        .country-name-title {
+            font-size: 2rem;
+            color: #004263;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .country-region-info {
+            color: #FD6925;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .info-section {
+            margin-bottom: 30px;
+        }
+        
+        .info-section h4 {
+            color: #004263;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #FD6925;
+            padding-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .project-tag {
+            display: inline-block;
+            background: #004263;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .info-section p {
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        /* 패널 내부 컨텐츠 스타일 */
+        .country-info-content h2 {
+            font-size: 2rem;
+            color: #FFFFFF;
+            background: linear-gradient(135deg, #004263 0%, #006699 100%);
+            margin: -30px -30px 20px -30px;
+            padding: 25px 30px;
+            font-weight: 700;
+            border-radius: 0;
+            box-shadow: 0 2px 10px rgba(0, 66, 99, 0.2);
+        }
+        
+        .country-info-content .country-region {
+            color: #FFFFFF;
+            font-size: 1rem;
+            margin-top: -5px;
+            font-weight: 500;
+            opacity: 0.95;
+        }
+        
+        .country-info-content .country-description {
+            line-height: 1.9;
+            color: #FFFFFF;
+            font-size: 1.05rem;
+            margin-bottom: 0;
+            opacity: 0.9;
+        }
+        
+        .country-info-content h3 {
+            color: #004263;
+            font-size: 1.4rem;
+            margin: 30px 0 15px 0;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .country-info-content h3::before {
+            content: '';
+            width: 4px;
+            height: 24px;
+            background: #FD6925;
+            border-radius: 2px;
+        }
+        
+        .country-programs {
+            background: #F8F9FA;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+        
+        .country-programs h3 {
+            margin-top: 0 !important;
+        }
+        
+        .country-programs .program-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        
+        .program-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #004263 0%, #006699 100%);
+            color: white;
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(0, 66, 99, 0.15);
+            transition: all 0.3s ease;
+        }
+        
+        .program-tag:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 66, 99, 0.25);
+        }
+        
+        .country-projects {
+            background: #F8F9FA;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+        
+        .country-projects h3 {
+            margin-top: 0 !important;
+        }
+        
+        .country-projects ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+        
+        .country-projects li {
+            padding: 12px 15px;
+            background: white;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            color: #333;
+            line-height: 1.7;
+            font-size: 0.95rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            position: relative;
+            padding-left: 35px;
+        }
+        
+        .country-projects li::before {
+            content: '✓';
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #FD6925;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        .country-projects li:last-child {
+            margin-bottom: 0;
+        }
+        
+        .country-stats {
+            background: #F8F9FA;
+            padding: 20px;
+            border-radius: 12px;
+        }
+        
+        .country-stats h3 {
+            margin-top: 0 !important;
+        }
+        
+        .country-stats .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .stat-item {
+            background: linear-gradient(135deg, #004263 0%, #006699 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 66, 99, 0.25);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(0, 66, 99, 0.35);
+        }
+        
+        .stat-value {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #FFFFFF;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .stat-label {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #FFFFFF;
+            margin-bottom: 10px;
+            opacity: 1;
+        }
+        
+        .stat-desc {
+            font-size: 0.9rem;
+            color: #FFFFFF;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+        
+        /* Leaflet 커스텀 툴팁 */
+        .leaflet-tooltip {
+            background-color: #004263;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 5px 10px;
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        @media (max-width: 768px) {
+            #map-world-projects {
+                height: 400px;
+            }
+            
+            .country-info-panel {
+                width: 100%;
+                right: -100%;
+            }
+            
+            .map-main-title {
+                font-size: 2rem;
+            }
+        }
+        
+        .world-map-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            opacity: 0.6;
+            filter: grayscale(40%) brightness(1.1);
+        }
+        
+        /* Map Pins */
+        .map-pin {
+            position: absolute;
+            cursor: pointer;
+            z-index: 10;
+            transform: translate(-50%, -50%);
+            transition: all 0.3s ease;
+        }
+        
+        .pin-dot {
+            width: 16px;
+            height: 16px;
+            background: var(--primary-color);
+            border: 3px solid white;
+            border-radius: 50%;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 0 0 rgba(253, 105, 37, 0.7);
+            }
+            50% {
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 0 10px rgba(253, 105, 37, 0);
+            }
+        }
+        
+        .pin-label {
+            position: absolute;
+            top: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 66, 99, 0.95);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+        
+        .map-pin:hover .pin-dot {
+            transform: scale(1.3);
+            background: var(--secondary-color);
+            box-shadow: 0 4px 16px rgba(0, 66, 99, 0.5);
+        }
+        
+        .map-pin:hover .pin-label {
+            opacity: 1;
+            top: 20px;
+        }
+        
+        .map-pin.active .pin-dot {
+            background: var(--secondary-color);
+            transform: scale(1.5);
+            animation: none;
+        }
+        
+        /* Country Info Panel */
+        .country-info-panel {
+            position: fixed;
+            right: -450px;
+            top: 0;
+            width: 450px;
+            height: 100vh;
+            background: white;
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.2);
+            z-index: 9999;
+            overflow-y: auto;
+            transition: right 0.4s ease;
+        }
+        
+        .country-info-panel.active {
+            right: 0;
+        }
+        
+        .close-panel {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(253, 105, 37, 0.1);
+            border: none;
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            cursor: pointer;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+        
+        .close-panel:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: rotate(90deg);
+        }
+        
+        .country-info-content {
+            padding: 0;
+        }
+        
+        .country-info-header {
+            background: linear-gradient(135deg, #004263 0%, #2C5F7C 100%);
+            padding: 25px 25px 20px 25px;
+            position: relative;
+        }
+        
+        .country-info-content h2 {
+            font-size: 2rem;
+            color: #FFFFFF;
+            margin: 0 0 8px 0;
+            padding-right: 50px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        .country-info-content .country-region {
+            color: #FD6925;
+            font-size: 0.95rem;
+            margin: 0;
+            font-weight: 600;
+            padding-right: 50px;
+        }
+        
+        .country-info-body {
+            padding: 25px 25px 30px 25px;
+        }
+        
+        .country-info-body .country-description {
+            margin: 0 0 25px 0;
+            line-height: 1.7;
+            color: var(--dark-gray);
+            font-size: 0.95rem;
+        }
+        
+        .country-info-content h3 {
+            font-size: 1.3rem;
+            color: var(--secondary-color);
+            margin: 30px 0 15px 0;
+            font-weight: 700;
+            border-left: 4px solid var(--primary-color);
+            padding-left: 12px;
+        }
+        
+        .country-programs {
+            margin-bottom: 25px;
+        }
+        
+        .program-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .program-tag {
+            background: rgba(253, 105, 37, 0.1);
+            color: var(--secondary-color);
+            padding: 6px 14px;
+            border-radius: 16px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border: 1px solid rgba(253, 105, 37, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .program-tag:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+        
+        .country-projects {
+            margin-bottom: 25px;
+        }
+        
+        .country-projects ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .country-projects li {
+            padding: 12px 0 12px 24px;
+            color: var(--dark-gray);
+            font-size: 0.9rem;
+            line-height: 1.6;
+            border-bottom: 1px solid rgba(0, 66, 99, 0.08);
+            position: relative;
+        }
+        
+        .country-projects li:last-child {
+            border-bottom: none;
+        }
+        
+        .country-projects li:before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        
+        /* Current Projects Section */
+        .country-projects-section {
+            margin-top: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+            padding: var(--spacing-md);
+            background: #F9F6F6;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .projects-title {
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .projects-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .projects-list li {
+            padding: 10px 0;
+            color: var(--dark-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            border-bottom: 1px solid rgba(0, 66, 99, 0.1);
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .projects-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .projects-list li i {
+            color: var(--primary-color);
+            margin-right: 10px;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+        
+        .country-stats {
+            margin-bottom: 20px;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+        
+        .stat-item {
+            background: linear-gradient(135deg, #004263 0%, #2C5F7C 100%);
+            padding: 18px;
+            border-radius: 10px;
+            text-align: left;
+            color: white;
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 66, 99, 0.3);
+        }
+        
+        .stat-value {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+            color: #FD6925;
+        }
+        
+        .stat-label {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            opacity: 1;
+        }
+        
+        .stat-desc {
+            font-size: 0.8rem;
+            opacity: 0.85;
+            line-height: 1.4;
+            margin-top: 6px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .country-info-panel {
+                width: 100%;
+                right: -100%;
+            }
+            
+            .map-main-title {
+                font-size: 1.8rem;
+            }
+            
+            .map-subtitle {
+                font-size: 1rem;
+            }
+            
+            .pin-dot {
+                width: 12px;
+                height: 12px;
+                border: 2px solid white;
+            }
+            
+            .pin-label {
+                font-size: 0.75rem;
+                padding: 4px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="has-dropdown">
+                    <a href="about.html" class="active"><span data-i18n="nav.about">About</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="what-we-believe.html"><span data-i18n="nav.whatWeBelieve">What We Believe</span></a></li>
+                        <li><a href="greeting.html"><span data-i18n="nav.greeting">Greeting</span></a></li>
+                        <li><a href="our-history.html"><span data-i18n="nav.ourHistory">Our History</span></a></li>
+                        <li><a href="where-we-work.html" class="active"><span data-i18n="nav.whereWeWork">Where We Work</span></a></li>
+                        <li><a href="financial-accountability.html"><span data-i18n="nav.financialAccountability">Financial Accountability</span></a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="programs.html"><span data-i18n="nav.whatWeDo">What We Do</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="program-education.html"><span data-i18n="nav.education">Education</span></a></li>
+                        <li><a href="program-healthcare.html"><span data-i18n="nav.healthcare">Health Care</span></a></li>
+                        <li><a href="program-wash.html"><span data-i18n="nav.wash">WASH</span></a></li>
+                        <li><a href="program-community-development.html"><span data-i18n="nav.communityDev">Community Development</span></a></li>
+                        <li><a href="program-emergency-relief.html"><span data-i18n="nav.emergencyRelief">Emergency Relief</span></a></li>
+                        <li><a href="program-dprk.html" data-i18n="nav.dprk">Project for DPRK</a></li>
+                        <li><a href="program-domestic.html" data-i18n="nav.domestic">Domestic Program</a></li>
+                    </ul>
+                </li>
+                <li><a href="stories.html" data-i18n="nav.stories">Stories & News</a></li>
+                <li class="lang-selector-wrapper">
+                    <button class="lang-selector" aria-label="Select Language">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">ENG</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" class="lang-option" data-lang="en">English</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                    </ul>
+                </li>
+                <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-i18n="whereWeWork.hero.title">Where We Work</h1>
+            <p class="page-subtitle" data-i18n="whereWeWork.hero.subtitle">Our global footprint spans 19 countries across Asia, Africa, and the Middle East</p>
+        </div>
+    </section>
+
+    <!-- Global Reach Overview -->
+    <section class="global-reach">
+        <div class="container">
+            <p class="overview-text" data-i18n="whereWeWork.intro.p1">
+                Good People International USA works in some of the world's most vulnerable regions, focusing our efforts where 
+                the need is greatest and where we can create the most significant sustainable impact. Our programs 
+                are implemented through strong partnerships with local communities and organizations.
+            </p>
+        </div>
+    </section>
+
+    <!-- Regional Overview -->
+    <section class="regional-overview">
+        <div class="container">
+            <h2 class="section-title" data-i18n="whereWeWork.regional.title">Our Regional Presence</h2>
+            <div class="region-grid">
+                <div class="region-card">
+                    <div class="region-icon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <h3>Africa</h3>
+                    <p class="region-stats">6 Countries • 15+ Projects</p>
+                    <p>Focus on education, healthcare, and water access in East and West Africa</p>
+                </div>
+                <div class="region-card">
+                    <div class="region-icon">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3>Asia</h3>
+                    <p class="region-stats">11 Countries • 35+ Projects</p>
+                    <p>Community development, education, healthcare, and emergency relief programs</p>
+                </div>
+                <div class="region-card">
+                    <div class="region-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Americas & Middle East</h3>
+                    <p class="region-stats">2 Countries • 5+ Projects</p>
+                    <p>Earthquake relief in Turkey and headquarters operations in USA</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive World Map Section - Leaflet 기반 -->
+    <section class="interactive-map-section">
+        <div class="map-container-wrapper">
+            <h2 class="map-main-title" data-i18n="whereWeWork.mapTitle">Where We Work: Global Presence</h2>
+            <p class="map-subtitle" data-i18n="whereWeWork.mapSubtitle">Operating in 19 countries with 28 project locations worldwide</p>
+            
+            <!-- Leaflet 지도 컨테이너 -->
+            <div id="map-world-projects"></div>
+        </div>
+    </section>
+    
+    <!-- 국가 정보 패널 (오른쪽 슬라이드) -->
+    <div class="country-info-panel" id="countryInfoPanel">
+        <button class="close-panel" id="closePanel">&times;</button>
+        <div class="country-info-content" id="countryInfoContent">
+            <!-- 동적으로 채워질 내용 -->
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Learn About Our Programs</h2>
+                <p>Discover the specific initiatives we implement in these countries and their measurable impact.</p>
+                <div class="cta-buttons">
+                    <a href="programs.html" class="btn btn-primary">View Our Programs</a>
+                    <a href="stories.html" class="btn btn-secondary">Read Impact Stories</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
+                    </div>
+                    <p class="footer-description">
+                        Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
+                    </p>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site">Good People International KOREA</a>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" data-i18n="footer.about">About</a></li>
+                        <li><a href="programs.html" data-i18n="footer.whatWeDo">What We Do</a></li>
+                        <li><a href="stories.html" data-i18n="footer.stories">Stories & News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125<br>McLean, VA 22102</span></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@goodpeopleusa.org">info@goodpeopleusa.org</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Good People International USA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Country Data (JSON) -->
+    <script>
+    const countryData = {
+        korea: {
+            name: "Korea",
+            region: "East Asia",
+            since: "2003",
+            description: "Good People International was founded in Korea in 2003 and maintains its headquarters in Seoul. Our Korean operations focus on raising awareness about global humanitarian issues, mobilizing resources for international programs, and engaging Korean citizens in global development. We coordinate volunteer programs, fundraising campaigns, and partnerships with Korean corporations and foundations to support our worldwide humanitarian work.",
+            programs: ["Global Citizenship Education", "Volunteer Programs", "Corporate Partnerships", "Fundraising Campaigns"],
+            projects: [
+                "Global Citizenship Education Program - Educating Korean youth about international development and global issues",
+                "Volunteer Capacity Building Initiative - Training and deploying Korean volunteers to field offices worldwide",
+                "Corporate Partnership Program - Engaging Korean businesses in CSR and social responsibility initiatives",
+                "Youth Leadership Training - Developing next generation of humanitarian leaders through workshops and field experience",
+                "Awareness Campaigns - Public education on humanitarian crises and development challenges"
+            ],
+            stats: [
+                { label: "Volunteer Programs", value: "25+", description: "Active volunteer programs engaging Korean citizens in global development" },
+                { label: "Annual Participants", value: "5,000+", description: "Korean volunteers participating in our programs each year" },
+                { label: "Partner Organizations", value: "30+", description: "Korean NGOs, corporations, and institutions collaborating with us" }
+            ]
+        },
+        bangladesh: {
+            name: "Bangladesh",
+            region: "South Asia",
+            since: "2008",
+            description: "In Bangladesh, we work in some of the country's most vulnerable regions - the Chittagong Hill Tracts (CHT) and coastal areas. Our integrated development approach addresses education, healthcare, water/sanitation, and livelihood needs. We focus on ethnic minority communities in the CHT who face barriers to accessing basic services, and coastal communities vulnerable to climate change and natural disasters. Our programs emphasize community participation and sustainable development.",
+            programs: ["Education Support", "Healthcare Services", "WASH Infrastructure", "Women's Empowerment", "Disaster Preparedness"],
+            projects: [
+                "Primary School Infrastructure Development - Building and renovating schools in remote CHT communities with limited access to education",
+                "Community Health Clinic Network - Operating 12 health clinics providing maternal/child health, basic treatment, and health education",
+                "Clean Water & Sanitation Initiative - Installing tube wells, latrines, and hygiene education in underserved communities",
+                "Women's Livelihood Skills Training - Providing vocational training in tailoring, handicrafts, and small business management",
+                "Disaster Risk Reduction Program - Training communities in cyclone/flood preparedness and building resilient infrastructure",
+                "School Feeding Program - Nutritious meals for students to improve attendance and learning outcomes"
+            ],
+            stats: [
+                { label: "Schools Supported", value: "45", description: "Primary and secondary schools receiving infrastructure, materials, and teacher training" },
+                { label: "Health Centers", value: "12", description: "Community health clinics providing primary healthcare and maternal/child services" },
+                { label: "Beneficiaries", value: "35,000+", description: "Community members directly benefiting from education, health, and livelihood programs annually" }
+            ]
+        },
+        nepal: {
+            name: "Nepal",
+            region: "South Asia",
+            since: "2010",
+            description: "Our work in Nepal began with education and healthcare programs in remote mountain communities. Following the devastating 2015 earthquake, we significantly expanded our presence to support reconstruction efforts. We focus on building earthquake-resistant infrastructure, improving access to healthcare in remote areas, and ensuring educational continuity. Our programs reach some of Nepal's most isolated communities where geography creates significant barriers to development.",
+            programs: ["Earthquake Reconstruction", "Mountain Education", "Healthcare Access", "Water Systems", "Community Resilience"],
+            projects: [
+                "Earthquake-Resistant School Reconstruction - Rebuilding 18 schools with improved seismic safety standards and modern facilities",
+                "Mobile Health Clinic Services - Operating mobile clinics to reach remote mountain villages with limited healthcare access",
+                "Safe Drinking Water Systems - Installing gravity-fed water systems and protected springs in mountain communities",
+                "Community Resilience Building - Training communities in disaster preparedness, first aid, and emergency response",
+                "Housing Reconstruction Program - Supporting families to rebuild 350+ homes using earthquake-resistant construction techniques",
+                "Teacher Training Initiative - Improving education quality through teacher professional development and resource provision"
+            ],
+            stats: [
+                { label: "Homes Rebuilt", value: "350", description: "Earthquake-resistant homes reconstructed with technical guidance and material support" },
+                { label: "Schools Reconstructed", value: "18", description: "Educational facilities rebuilt with improved safety, sanitation, and learning environment" },
+                { label: "Beneficiaries", value: "25,000+", description: "Community members receiving reconstruction support, healthcare, and education services" }
+            ]
+        },
+        myanmar: {
+            name: "Myanmar",
+            region: "Southeast Asia",
+            since: "2012",
+            description: "Our Myanmar programs target ethnic minority communities in border regions and conflict-affected areas, where populations face ongoing displacement, violence, and humanitarian crises. We provide critical support for education, healthcare, and emergency relief to vulnerable children and families. Since the 2021 political crisis, our focus has intensified on emergency assistance, child protection, and maintaining essential services in extremely challenging circumstances.",
+            programs: ["Education for Displaced Children", "Emergency Healthcare", "Food Security", "Child Protection", "Psychosocial Support"],
+            projects: [
+                "Education Support for Displaced Children - Operating temporary learning centers and supporting community schools in conflict areas",
+                "Emergency Mobile Healthcare - Providing medical care to communities with disrupted access to health facilities",
+                "Food Security and Nutrition Program - Distributing food aid and supporting community nutrition programs for malnourished children",
+                "Child Protection Services - Safe spaces, counseling, and protection mechanisms for at-risk children",
+                "Psychosocial Support Program - Trauma counseling and mental health support for conflict-affected children and families",
+                "Emergency Relief Distribution - Providing shelter materials, hygiene kits, and essential supplies to displaced populations"
+            ],
+            stats: [
+                { label: "Students Supported", value: "8,000+", description: "Children and youth accessing education programs in conflict-affected and displaced communities" },
+                { label: "Healthcare Beneficiaries", value: "15,000+", description: "People receiving emergency medical care, maternal health services, and primary healthcare" },
+                { label: "Relief Distributions", value: "120+", description: "Emergency aid distributions providing food, shelter, and essentials to vulnerable families" }
+            ]
+        },
+        "sri-lanka": {
+            name: "Sri Lanka",
+            region: "South Asia",
+            since: "2009",
+            description: "In Sri Lanka, we support post-conflict communities, particularly in areas affected by the civil war. Our programs focus on education, livelihood development, and community rebuilding to help vulnerable populations recover and rebuild their lives.",
+            programs: ["Education Support", "Livelihood Development", "Community Development"],
+            projects: [
+                "School Support Program - Providing educational materials and support to schools in post-conflict areas",
+                "Vocational Training - Skills training for youth and adults to improve livelihood opportunities",
+                "Community Development - Supporting community infrastructure and social cohesion projects"
+            ],
+            stats: [
+                { label: "Education Programs", value: "Active", description: "Supporting schools and students in post-conflict regions" },
+                { label: "Livelihood Training", value: "Ongoing", description: "Vocational training for community members" },
+                { label: "Focus Areas", value: "3", description: "Education, livelihoods, and community development" }
+            ]
+        },
+        cambodia: {
+            name: "Cambodia",
+            region: "Southeast Asia",
+            since: "2015",
+            description: "In Cambodia, we implement Community-Led Total Sanitation (CLTS) programs in rural villages, addressing critical needs for improved sanitation and hygiene. Our approach empowers communities to take ownership of their sanitation challenges, leading to sustainable behavior change and improved public health outcomes.",
+            programs: ["WASH Development", "Community-Led Total Sanitation (CLTS)", "Hygiene Promotion", "Sanitation Infrastructure"],
+            projects: [
+                "Rural Sanitation Program - Implementing CLTS approach in 45 villages reaching 5,500 households",
+                "Pour-Flush Latrine Construction - Supporting households to build improved sanitation facilities",
+                "Hygiene Behavior Change - Community education on handwashing, water treatment, and sanitation",
+                "School WASH Facilities - Installing toilets and handwashing stations in primary schools",
+                "Health Support Groups - Training community health promoters and hygiene champions",
+                "Household Water Filters - Distributing and training on safe water treatment technologies",
+                "Waste Management - Supporting communities to establish proper waste disposal systems"
+            ],
+            stats: [
+                { label: "Households Reached", value: "5,500", description: "Rural households benefiting from CLTS and sanitation programs" },
+                { label: "Villages", value: "45", description: "Rural communities implementing community-led sanitation initiatives" },
+                { label: "ODF Achievement", value: "78%", description: "Villages achieving Open Defecation Free status, with 58% reduction in diarrheal disease" }
+            ]
+        },
+        philippines: {
+            name: "Philippines",
+            region: "Southeast Asia",
+            since: "2013",
+            description: "In the Philippines, we respond to natural disasters and support affected communities in recovery. Following major typhoons and disasters, we provide emergency relief and help communities rebuild through education and livelihood programs.",
+            programs: ["Emergency Relief", "Disaster Recovery", "Education Support", "Community Development"],
+            projects: [
+                "Emergency Response - Providing immediate relief following typhoons and natural disasters",
+                "School Support - Helping schools recover and resume operations after disasters",
+                "Community Recovery - Supporting communities in rebuilding homes and livelihoods"
+            ],
+            stats: [
+                { label: "Disaster Response", value: "Active", description: "Responding to major typhoons and disasters" },
+                { label: "Relief Operations", value: "Multiple", description: "Emergency relief and recovery programs" },
+                { label: "Focus", value: "Recovery", description: "Post-disaster recovery and rebuilding" }
+            ]
+        },
+        indonesia: {
+            name: "Indonesia",
+            region: "Southeast Asia",
+            since: "2016",
+            description: "In Indonesia, we support education and community development in remote island communities with limited access to basic services. Our programs focus on improving education quality and supporting community infrastructure.",
+            programs: ["Education Support", "Community Development"],
+            projects: [
+                "School Support - Providing educational materials and support to remote island schools",
+                "Community Development - Supporting infrastructure and development projects in isolated areas"
+            ],
+            stats: [
+                { label: "Remote Communities", value: "Active", description: "Working in isolated island communities" },
+                { label: "Education Focus", value: "Primary", description: "Supporting schools in remote areas" },
+                { label: "Status", value: "Ongoing", description: "Continuing education and development programs" }
+            ]
+        },
+        mongolia: {
+            name: "Mongolia",
+            region: "East Asia",
+            since: "2014",
+            description: "In Mongolia, we support vulnerable communities, particularly during harsh winters. Our programs focus on emergency winter relief and supporting education for children in remote areas facing extreme weather conditions.",
+            programs: ["Winter Relief", "Education Support", "Emergency Assistance"],
+            projects: [
+                "Winter Emergency Relief - Providing essential supplies during harsh winter conditions",
+                "Education Support - Supporting schools and students in remote areas",
+                "Community Assistance - Helping vulnerable families during emergency periods"
+            ],
+            stats: [
+                { label: "Winter Relief", value: "Annual", description: "Providing emergency assistance during harsh winters" },
+                { label: "Remote Areas", value: "Active", description: "Supporting communities in isolated regions" },
+                { label: "Focus", value: "Emergency", description: "Winter relief and education support" }
+            ]
+        },
+        tajikistan: {
+            name: "Tajikistan",
+            region: "Central Asia",
+            since: "2017",
+            description: "In Tajikistan, we support remote mountain communities with limited access to services. Our programs focus on education and community development to help vulnerable populations in isolated areas.",
+            programs: ["Education Support", "Community Development"],
+            projects: [
+                "School Support - Providing educational materials and support to mountain schools",
+                "Community Development - Supporting infrastructure and development in remote areas"
+            ],
+            stats: [
+                { label: "Mountain Communities", value: "Active", description: "Supporting isolated mountain villages" },
+                { label: "Education Focus", value: "Primary", description: "School support in remote regions" },
+                { label: "Status", value: "Ongoing", description: "Continuing community support programs" }
+            ]
+        },
+        kenya: {
+            name: "Kenya",
+            region: "East Africa",
+            since: "2005",
+            description: "Kenya is one of our longest-standing program locations in Africa. We work primarily in the rural Rift Valley and Western regions where communities face challenges including limited access to quality education, healthcare, and clean water. Our comprehensive approach combines education infrastructure development, healthcare system strengthening, water and sanitation projects, and agricultural livelihood programs. We emphasize community ownership and sustainability in all our interventions.",
+            programs: ["Education Infrastructure", "Primary Healthcare", "WASH Development", "Agricultural Livelihoods", "Women's Empowerment"],
+            projects: [
+                "Primary School Infrastructure Development - Building classrooms, teacher housing, and sanitation facilities in 35 rural schools",
+                "Community Health Worker Training - Training and supporting village health workers to provide basic healthcare and health education",
+                "Clean Water Borehole Installation - Drilling boreholes and installing water distribution systems for communities without water access",
+                "Agricultural Livelihood Enhancement - Supporting smallholder farmers with training, seeds, tools, and market linkages",
+                "Maternal and Child Health Program - Improving maternal/child healthcare through facility upgrades and community outreach",
+                "Girls' Education Initiative - Scholarships, menstrual hygiene management, and support to keep girls in school"
+            ],
+            stats: [
+                { label: "Schools Supported", value: "35", description: "Primary schools receiving infrastructure, teaching materials, and teacher support" },
+                { label: "Health Centers", value: "8", description: "Community health facilities providing maternal/child healthcare and primary care" },
+                { label: "Beneficiaries", value: "28,000+", description: "Community members benefiting from education, health, water, and livelihood programs" }
+            ]
+        },
+        ethiopia: {
+            name: "Ethiopia",
+            region: "East Africa",
+            since: "2007",
+            description: "In Ethiopia, we work in rural communities to improve access to education and water. Our programs focus on building schools, providing educational support, and developing clean water sources in underserved areas.",
+            programs: ["Education Support", "WASH Development", "Community Development"],
+            projects: [
+                "School Construction - Building and supporting schools in rural areas",
+                "Water Systems - Installing water points for clean drinking water",
+                "Education Quality - Providing materials and teacher support"
+            ],
+            stats: [
+                { label: "Schools", value: "20+", description: "Rural schools receiving support" },
+                { label: "Water Points", value: "30+", description: "Clean water sources installed" },
+                { label: "Communities", value: "Multiple", description: "Rural communities served" }
+            ]
+        },
+
+        tanzania: {
+            name: "Tanzania",
+            region: "East Africa",
+            since: "2013",
+            description: "In Tanzania, we support rural education and water access programs. Our focus is on improving schools and providing clean water in communities with limited access to basic services.",
+            programs: ["Education Support", "WASH Development", "Community Development"],
+            projects: [
+                "School Support - Improving rural schools with materials and infrastructure",
+                "Water Systems - Installing water points in rural villages",
+                "Community Development - Supporting local development initiatives"
+            ],
+            stats: [
+                { label: "Schools", value: "15+", description: "Rural schools receiving support" },
+                { label: "Water Systems", value: "20+", description: "Clean water sources installed" },
+                { label: "Rural Focus", value: "Active", description: "Working in underserved rural areas" }
+            ]
+        },
+
+        niger: {
+            name: "Niger",
+            region: "West Africa",
+            since: "2019",
+            description: "In Niger, we respond to humanitarian crises affecting vulnerable communities. Our programs provide emergency relief, food assistance, and healthcare to populations affected by conflict and food insecurity.",
+            programs: ["Emergency Relief", "Food Security", "Healthcare Services"],
+            projects: [
+                "Emergency Food Assistance - Distributing food aid to food insecure families",
+                "Healthcare Services - Providing medical care in crisis-affected areas",
+                "Emergency Relief - Supporting vulnerable populations with essential supplies"
+            ],
+            stats: [
+                { label: "Emergency Response", value: "Active", description: "Responding to humanitarian crises" },
+                { label: "Food Security", value: "Ongoing", description: "Supporting food insecure families" },
+                { label: "Healthcare", value: "Essential", description: "Providing medical services" }
+            ]
+        },
+        usa: {
+            name: "USA",
+            region: "North America",
+            since: "2022",
+            description: "Good People International USA was established in October 2022 as the U.S. branch of Good People International, headquartered in McLean, Virginia. As a newly established 501(c)(3) nonprofit organization, we currently focus on managing U.S. operations, coordinating international programs, fundraising, and building partnerships with American supporters, corporations, and foundations. We are actively exploring opportunities to develop community-based programs in the United States in the future.",
+            programs: ["Headquarters Operations", "International Program Coordination", "Fundraising & Partnership Development", "Future Program Planning"],
+            projects: [
+                "U.S. Headquarters Management - Operating U.S. headquarters overseeing global program coordination",
+                "International Program Support - Supporting field offices and programs in 19 countries worldwide",
+                "Fundraising Operations - Engaging American donors, corporations, and foundations to support humanitarian work",
+                "Partnership Development - Building relationships with U.S.-based organizations and institutions",
+                "Volunteer Engagement - Connecting American volunteers with international humanitarian opportunities",
+                "Future Programs (In Planning) - Developing community service programs for future implementation in the U.S."
+            ],
+            stats: [
+                { label: "Established", value: "2022", description: "U.S. 501(c)(3) nonprofit organization founded in October 2022" },
+                { label: "Global Programs", value: "19", description: "Countries where we coordinate humanitarian programs from U.S. headquarters" },
+                { label: "Status", value: "Growing", description: "Building partnerships and planning future U.S. programs" }
+            ]
+        },
+
+
+
+        turkey: {
+            name: "Turkey",
+            region: "Middle East",
+            since: "2023",
+            description: "Following the devastating February 2023 earthquakes in Turkey, we launched emergency response operations to support affected communities. Our programs provide emergency relief including shelter, medical care, and essential supplies to earthquake survivors.",
+            programs: ["Emergency Relief", "Shelter Support", "Healthcare Services", "Psychosocial Support"],
+            projects: [
+                "Emergency Shelter - Providing temporary housing and shelter materials to displaced families",
+                "Medical Services - Operating mobile clinics for earthquake survivors",
+                "Emergency Relief Distribution - Distributing food, hygiene kits, and essential supplies",
+                "Psychosocial Support - Providing trauma counseling for affected communities"
+            ],
+            stats: [
+                { label: "Emergency Response", value: "2023", description: "Responding to earthquake crisis" },
+                { label: "Relief Operations", value: "Active", description: "Ongoing emergency assistance" },
+                { label: "Focus", value: "Earthquake", description: "Supporting earthquake survivors" }
+            ]
+        },
+
+        vietnam: {
+            name: "Vietnam",
+            region: "Southeast Asia",
+            since: "2011",
+            description: "In Vietnam, we work with ethnic minority communities in the northern mountains and Central Highlands, focusing on education and community development. Our programs support H'mong, Dao, Khmer, and other ethnic groups who face significant barriers to accessing quality education and basic services due to poverty, language differences, and geographic isolation.",
+            programs: ["Community-Based Education", "Ethnic Minority Support", "Capacity Building", "Youth Development"],
+            projects: [
+                "Community-Based Education Centers - Operating education centers serving over 1,200 ethnic minority students",
+                "Language Instruction - Vietnamese and English language programs for ethnic minority children",
+                "Computer & Digital Literacy - Technology training and digital skills development",
+                "Vocational Training - Skills training for youth and community members",
+                "After-School Programs - Tutoring and homework assistance for students",
+                "Teacher Capacity Building - Professional development for local educators",
+                "School Infrastructure - Improving educational facilities in remote communities"
+            ],
+            stats: [
+                { label: "Students Served", value: "1,200+", description: "Ethnic minority students receiving education support annually" },
+                { label: "Education Centers", value: "Multiple", description: "Community-based learning centers in northern mountains and Central Highlands" },
+                { label: "Ethnic Groups", value: "H'mong, Dao, Khmer", description: "Supporting diverse ethnic minority communities" }
+            ]
+        },
+
+        dprk: {
+            name: "DPRK (North Korea)",
+            region: "East Asia",
+            since: "2000",
+            description: "Good People has been working in the Democratic People's Republic of Korea (DPRK) since 2000, focusing on humanitarian assistance and development programs. Our work addresses critical needs in healthcare, nutrition, and agricultural development, working through approved channels to support vulnerable populations including children, pregnant women, and elderly citizens.",
+            programs: ["Healthcare Support", "Nutrition Programs", "Agricultural Development", "Humanitarian Assistance"],
+            projects: [
+                "Healthcare System Support - Providing medical equipment and supplies to hospitals and clinics",
+                "Nutrition Programs - Supporting nutrition programs for children and vulnerable populations",
+                "Agricultural Development - Assisting with agricultural improvement and food security initiatives",
+                "Medical Training - Capacity building for healthcare professionals",
+                "Humanitarian Assistance - Emergency aid and essential supplies for vulnerable communities"
+            ],
+            stats: [
+                { label: "Operational Since", value: "2000", description: "Over 20 years of humanitarian work in DPRK" },
+                { label: "Focus Areas", value: "Health & Nutrition", description: "Healthcare and nutritional support for vulnerable populations" },
+                { label: "Program Type", value: "Humanitarian", description: "Development and emergency assistance programs" }
+            ]
+        },
+
+        malawi: {
+            name: "Malawi",
+            region: "East Africa",
+            since: "2016",
+            description: "In Malawi, we focus on improving access to clean water and sanitation in rural communities, particularly in southern regions. Our WASH programs address critical needs for safe drinking water, proper sanitation facilities, and hygiene education, significantly reducing waterborne diseases and improving community health and wellbeing.",
+            programs: ["WASH Development", "Borehole Drilling", "Sanitation Programs", "Community Health"],
+            projects: [
+                "Deep Borehole Drilling - Installing 30-40 deep boreholes with hand pumps in rural villages",
+                "VIP Latrine Construction - Building ventilated improved pit latrines for households and schools",
+                "Elephant Pump Installation - Locally maintainable water pumps for community sustainability",
+                "Water Quality Testing - Regular monitoring and testing of water sources",
+                "Hygiene Education - Community health education and behavior change campaigns",
+                "Water Committee Training - Building local capacity for water system management and maintenance",
+                "School WASH Facilities - Improving water and sanitation in primary schools"
+            ],
+            stats: [
+                { label: "Beneficiaries", value: "9,500+", description: "People with improved access to clean water and sanitation" },
+                { label: "Boreholes Installed", value: "30-40", description: "Deep boreholes providing year-round clean water access" },
+                { label: "Health Impact", value: "Significant", description: "Reduced cholera outbreaks and improved school attendance" }
+            ]
+        }
+    };
+    </script>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+    
+    <!-- Interactive Map JavaScript -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('🗺️ Map script started');
+        
+        // Leaflet 라이브러리 확인
+        if (typeof L === 'undefined') {
+            console.error('❌ Leaflet library NOT loaded!');
+            return;
+        }
+        console.log('✅ Leaflet library loaded');
+        
+        // 지도 컨테이너 확인
+        const mapContainer = document.getElementById('map-world-projects');
+        if (!mapContainer) {
+            console.error('❌ Map container #map-world-projects NOT found!');
+            return;
+        }
+        console.log('✅ Map container found');
+        
+        // Leaflet 지도 초기화
+        try {
+            const map = L.map('map-world-projects', {
+                center: [20, 0],
+                zoom: 2,
+                minZoom: 2,
+                maxZoom: 8,
+                scrollWheelZoom: true,
+                zoomControl: true
+            });
+            console.log('✅ Map initialized');
+        
+            // OpenStreetMap 타일 레이어 추가
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+                maxZoom: 19
+            }).addTo(map);
+            console.log('✅ Tile layer added');
+        
+            // 19개국 데이터 (실제 경도/위도)
+            const goodpeopleCountries = [
+                { iso3: 'KOR', name_en: 'Korea', name_ko: '대한민국', lat: 37.5, lon: 127.0, dataKey: 'korea' },
+                { iso3: 'BGD', name_en: 'Bangladesh', name_ko: '방글라데시', lat: 23.8, lon: 90.4, dataKey: 'bangladesh' },
+                { iso3: 'NPL', name_en: 'Nepal', name_ko: '네팔', lat: 27.7, lon: 85.3, dataKey: 'nepal' },
+                { iso3: 'MMR', name_en: 'Myanmar', name_ko: '미얀마', lat: 16.8, lon: 96.2, dataKey: 'myanmar' },
+                { iso3: 'VNM', name_en: 'Vietnam', name_ko: '베트남', lat: 21.0, lon: 105.8, dataKey: 'vietnam' },
+                { iso3: 'LKA', name_en: 'Sri Lanka', name_ko: '스리랑카', lat: 6.9, lon: 79.9, dataKey: 'sri-lanka' },
+                { iso3: 'KHM', name_en: 'Cambodia', name_ko: '캄보디아', lat: 11.6, lon: 104.9, dataKey: 'cambodia' },
+                { iso3: 'PHL', name_en: 'Philippines', name_ko: '필리핀', lat: 14.6, lon: 121.0, dataKey: 'philippines' },
+                { iso3: 'IDN', name_en: 'Indonesia', name_ko: '인도네시아', lat: -6.2, lon: 106.8, dataKey: 'indonesia' },
+                { iso3: 'MNG', name_en: 'Mongolia', name_ko: '몽골', lat: 47.9, lon: 106.9, dataKey: 'mongolia' },
+                { iso3: 'TJK', name_en: 'Tajikistan', name_ko: '타지키스탄', lat: 38.5, lon: 68.8, dataKey: 'tajikistan' },
+                { iso3: 'PRK', name_en: 'DPRK', name_ko: '북한', lat: 39.0, lon: 125.7, dataKey: 'dprk' },
+                { iso3: 'KEN', name_en: 'Kenya', name_ko: '케냐', lat: -1.3, lon: 36.8, dataKey: 'kenya' },
+                { iso3: 'ETH', name_en: 'Ethiopia', name_ko: '에티오피아', lat: 9.0, lon: 38.7, dataKey: 'ethiopia' },
+                { iso3: 'TZA', name_en: 'Tanzania', name_ko: '탄자니아', lat: -6.2, lon: 35.7, dataKey: 'tanzania' },
+                { iso3: 'MWI', name_en: 'Malawi', name_ko: '말라위', lat: -13.9, lon: 33.8, dataKey: 'malawi' },
+                { iso3: 'NER', name_en: 'Niger', name_ko: '니제르', lat: 13.5, lon: 2.1, dataKey: 'niger' },
+                { iso3: 'USA', name_en: 'USA', name_ko: '미국', lat: 38.9, lon: -77.0, dataKey: 'usa' },
+                { iso3: 'TUR', name_en: 'Turkey', name_ko: '터키', lat: 39.9, lon: 32.9, dataKey: 'turkey' }
+            ];
+            console.log(`📍 Countries data loaded: ${goodpeopleCountries.length} countries`);
+        
+            // 커스텀 빨간 마커 아이콘
+            const redIcon = L.divIcon({
+                className: 'custom-marker',
+                html: '<div style="background-color: #FD6925; width: 16px; height: 16px; border-radius: 50%; border: 3px solid white; box-shadow: 0 2px 8px rgba(0,0,0,0.3);"></div>',
+                iconSize: [16, 16],
+                iconAnchor: [8, 8]
+            });
+            console.log('✅ Custom marker icon created');
+        
+            const infoPanel = document.getElementById('countryInfoPanel');
+            const closeBtn = document.getElementById('closePanel');
+        
+            // 각 국가에 마커 추가
+            let markerCount = 0;
+            goodpeopleCountries.forEach(country => {
+                const marker = L.marker([country.lat, country.lon], { icon: redIcon }).addTo(map);
+                markerCount++;
+            
+            // 툴팁 추가 (호버 시 국가명)
+            marker.bindTooltip(country.name_en, {
+                permanent: false,
+                direction: 'top',
+                offset: [0, -10]
+            });
+            
+            // 클릭 이벤트
+            marker.on('click', function() {
+                const data = countryData[country.dataKey];
+                
+                if (data) {
+                    // 패널 내용 업데이트
+                    let content = `
+                        <div class="country-info-header">
+                            <h2>${data.name}</h2>
+                            <p class="country-region">${data.region} • Operational since ${data.since}</p>
+                        </div>
+                        <div class="country-info-body">
+                            <p class="country-description">${data.description}</p>
+                    `;
+                    
+                    if (data.programs) {
+                        content += '<div class="country-programs"><h3>Programs</h3><div class="program-tags">';
+                        data.programs.forEach(program => {
+                            content += `<span class="program-tag">${program}</span>`;
+                        });
+                        content += '</div></div>';
+                    }
+                    
+                    if (data.projects) {
+                        content += '<div class="country-projects"><h3>Current Projects</h3><ul>';
+                        data.projects.forEach(project => {
+                            content += `<li>${project}</li>`;
+                        });
+                        content += '</ul></div>';
+                    }
+                    
+                    if (data.stats) {
+                        content += '<div class="country-stats"><h3>Impact</h3><div class="stats-grid">';
+                        data.stats.forEach(stat => {
+                            content += `
+                                <div class="stat-item">
+                                    <div class="stat-value">${stat.value}</div>
+                                    <div class="stat-label">${stat.label}</div>
+                                    ${stat.description ? `<div class="stat-desc">${stat.description}</div>` : ''}
+                                </div>
+                            `;
+                        });
+                        content += '</div></div>';
+                    }
+                    
+                    content += '</div>'; // close country-info-body
+                    
+                    document.getElementById('countryInfoContent').innerHTML = content;
+                    infoPanel.classList.add('active');
+                }
+            });
+        });
+        console.log(`✅ ${markerCount} markers added to map`);
+        
+        // 패널 닫기 버튼
+        if (closeBtn) {
+            closeBtn.addEventListener('click', function() {
+                infoPanel.classList.remove('active');
+            });
+            console.log('✅ Close button event listener added');
+        }
+        
+        // 패널 외부 클릭 시 닫기
+        if (infoPanel) {
+            infoPanel.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.remove('active');
+                }
+            });
+            console.log('✅ Panel outside click listener added');
+        }
+        
+        console.log('🎉 Map initialization complete!');
+        
+        } catch (error) {
+            console.error('❌ Error initializing map:', error);
+        }
+    });
+    </script>
+
+    <!-- i18n Script -->
+    <script src="js/i18n.js?v=2.9.3" defer></script>
+    
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

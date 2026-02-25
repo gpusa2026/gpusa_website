@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 🔴 CRITICAL: index.html 방문 시 무조건 영어로 리셋 -->
+    <script>
+        // index.html 방문 시 무조건 영어로 강제 설정
+        localStorage.setItem('language', 'en');
+        document.documentElement.lang = 'en';
+    </script>
+    
+    <title>Good People International USA – Creating Sustainable Change Worldwide</title>
+    <meta name="description" content="Good People International USA is dedicated to creating sustainable change in communities worldwide through education, healthcare, and emergency relief programs.">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://goodpeopleusa.org/">
+    <meta property="og:title" content="Good People International USA – Creating Sustainable Change Worldwide">
+    <meta property="og:description" content="Good People International USA is dedicated to creating sustainable change in communities worldwide through education, healthcare, and emergency relief programs.">
+    <meta property="og:image" content="https://goodpeopleusa.org/images/goodpeople-usa-logo.png">
+    <meta property="og:site_name" content="Good People International USA">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://goodpeopleusa.org/">
+    <meta name="twitter:title" content="Good People International USA – Creating Sustainable Change Worldwide">
+    <meta name="twitter:description" content="Good People International USA is dedicated to creating sustainable change in communities worldwide through education, healthcare, and emergency relief programs.">
+    <meta name="twitter:image" content="https://goodpeopleusa.org/images/goodpeople-usa-logo.png">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="keywords" content="Good People International USA, humanitarian aid, nonprofit organization, charity, international development, education programs, healthcare programs, emergency relief, community development">
+    <meta name="author" content="Good People International USA">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://goodpeopleusa.org/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-igusa.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-igusa.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-igusa.png">
+    
+    <!-- JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Good People International USA",
+      "alternateName": ["Good People USA", "GPUSA"],
+      "url": "https://goodpeopleusa.org/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://goodpeopleusa.org/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Organization", "NGO"],
+      "name": "Good People International USA",
+      "alternateName": ["Good People USA", "GPUSA"],
+      "legalName": "Good People International USA",
+      "foundingDate": "2022-10-18",
+      "url": "https://goodpeopleusa.org",
+      "logo": "https://goodpeopleusa.org/images/goodpeople-usa-logo.png",
+      "image": "https://goodpeopleusa.org/images/goodpeople-usa-logo.png",
+      "description": "Good People International USA is a 501(c)(3) nonprofit organization dedicated to creating sustainable change in communities worldwide through education, healthcare, WASH, and emergency relief programs.",
+      "slogan": "Creating Sustainable Change Worldwide",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7927 Jones Branch Dr. Ste 3125",
+        "addressLocality": "McLean",
+        "addressRegion": "VA",
+        "postalCode": "22102",
+        "addressCountry": "US"
+      },
+      "email": "info@goodpeopleusa.org",
+      "telephone": "+1-XXX-XXX-XXXX",
+      "sameAs": [
+        "https://www.facebook.com/GPInternational",
+        "https://www.instagram.com/goodpeoplei/",
+        "https://www.youtube.com/@goodpeoplei",
+        "https://goodpeople.or.kr/eng/main/main.html"
+      ],
+      "parentOrganization": {
+        "@type": "NGO",
+        "name": "Good People International",
+        "url": "https://goodpeople.or.kr/eng/main/main.html",
+        "foundingDate": "2003"
+      },
+      "nonprofitStatus": "Nonprofit501c3",
+      "taxID": "88-3600729",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Worldwide"
+      },
+      "knowsAbout": [
+        "Humanitarian Aid",
+        "International Development",
+        "Education Programs",
+        "Healthcare Services",
+        "WASH Programs",
+        "Emergency Relief",
+        "Community Development"
+      ],
+      "memberOf": {
+        "@type": "Organization",
+        "name": "Good People International Network"
+      }
+    }
+    </script>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="images/goodpeople-usa-logo-white.png" as="image">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lang-dropdown-fix.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap&text=GoodPeopleUSA" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <style>
+        /* Critical: Force header visibility */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        
+        body {
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow-x: hidden;
+        }
+        
+        body.home-page {
+            padding-top: 0 !important;
+            margin-top: 0 !important;
+        }
+        
+        /* CRITICAL: Header must be visible */
+        .header {
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+            width: 100% !important;
+            z-index: 99999 !important;
+            display: block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            background-color: transparent;
+            transition: background-color 0.3s ease;
+        }
+        
+        /* Scrolled state */
+        .header.scrolled {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+        
+        .header.scrolled .nav-menu a {
+            color: #004263 !important;
+        }
+        
+        /* Hero state */
+        .header.hero-header {
+            background-color: transparent !important;
+        }
+        
+        .header.hero-header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+        }
+        
+        /* DROPDOWN MENU - CRITICAL FIX */
+        .dropdown-menu {
+            background-color: #FFFFFF !important;
+            z-index: 99999 !important;
+        }
+        
+        .dropdown-menu a {
+            color: #004263 !important;
+            font-weight: 600 !important;
+            text-shadow: none !important;
+            background-color: transparent !important;
+        }
+        
+        .dropdown-menu a:hover {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+        
+        .header.hero-header .dropdown-menu {
+            background-color: rgba(255, 255, 255, 0.98) !important;
+        }
+        
+        .header.hero-header .dropdown-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+            font-weight: 600 !important;
+        }
+        
+        .header.scrolled .dropdown-menu {
+            background-color: #FFFFFF !important;
+        }
+        
+        .header.scrolled .dropdown-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+            font-weight: 600 !important;
+        }
+        
+        /* Main slider */
+        .main-slider {
+            position: relative;
+            margin: 0 !important;
+            padding: 0 !important;
+            height: 100vh !important;
+            min-height: 100vh !important;
+        }
+        
+        .slide-image,
+        .slide-image img {
+            height: 100vh !important;
+            min-height: 100vh !important;
+        }
+    </style>
+    
+    <!-- Inline Header Script -->
+    <script>
+        console.log('=== INLINE HEADER SCRIPT ===');
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('.header');
+            const logo = document.querySelector('.nav-logo .logo-image');
+            const menuLinks = document.querySelectorAll('.nav-menu a');
+            
+            console.log('Header:', header);
+            console.log('Logo:', logo);
+            console.log('Menu links:', menuLinks.length);
+            
+            if (!header || !logo) {
+                console.error('CRITICAL: Header or logo not found!');
+                return;
+            }
+            
+            // Initial state
+            header.classList.add('hero-header');
+            logo.src = 'images/goodpeople-usa-logo-white.png';
+            console.log('Initial logo set to WHITE');
+            
+            // Scroll handler
+            function handleScroll() {
+                const scroll = window.pageYOffset || document.documentElement.scrollTop;
+                
+                if (scroll > 50) {
+                    if (!header.classList.contains('scrolled')) {
+                        header.classList.add('scrolled');
+                        header.classList.remove('hero-header');
+                        logo.src = 'images/goodpeople-usa-logo.png';
+                        console.log('SCROLLED: White bg, color logo');
+                    }
+                } else {
+                    if (!header.classList.contains('hero-header')) {
+                        header.classList.remove('scrolled');
+                        header.classList.add('hero-header');
+                        logo.src = 'images/goodpeople-usa-logo-white.png';
+                        console.log('HERO: Transparent bg, white logo');
+                    }
+                }
+            }
+            
+            window.addEventListener('scroll', handleScroll);
+            handleScroll(); // Initial call
+            
+            console.log('Scroll listener attached');
+        });
+    </script>
+    
+    <!-- Force Default Language to English on First Visit -->
+    <script>
+        // ⚠️ IMPORTANT: Homepage ALWAYS defaults to English on first load
+        // Users can manually switch to Korean using the language selector
+        (function() {
+            // Only set default language if not explicitly set by user
+            const hasVisitedBefore = sessionStorage.getItem('language_selected');
+            
+            if (!hasVisitedBefore) {
+                // First visit to homepage - force English
+                localStorage.setItem('language', 'en');
+                console.log('🌐 Homepage: Default language set to English');
+            }
+            
+            // Mark that user has visited (for this session)
+            sessionStorage.setItem('language_selected', 'true');
+        })();
+    </script>
+</head>
+<body class="home-page">
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="logo-image">
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="has-dropdown">
+                    <a href="about.html"><span data-i18n="nav.about">About</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="what-we-believe.html" data-i18n="nav.whatWeBelieve">What We Believe</a></li>
+                        <li><a href="greeting.html" data-i18n="nav.greeting">Greeting</a></li>
+                        <li><a href="our-history.html" data-i18n="nav.ourHistory">Our History</a></li>
+                        <li><a href="where-we-work.html" data-i18n="nav.whereWeWork">Where We Work</a></li>
+                        <li><a href="financial-accountability.html" data-i18n="nav.financialAccountability">Financial Accountability</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="programs.html"><span data-i18n="nav.whatWeDo">What We Do</span> <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="program-education.html" data-i18n="nav.education">Education</a></li>
+                        <li><a href="program-healthcare.html" data-i18n="nav.healthcare">Health Care</a></li>
+                        <li><a href="program-wash.html" data-i18n="nav.wash">WASH</a></li>
+                        <li><a href="program-community-development.html" data-i18n="nav.communityDev">Community Development</a></li>
+                        <li><a href="program-emergency-relief.html" data-i18n="nav.emergencyRelief">Emergency Relief</a></li>
+                        <li><a href="program-dprk.html" data-i18n="nav.dprk">Project for DPRK</a></li>
+                        <li><a href="program-domestic.html" data-i18n="nav.domestic">Domestic Program</a></li>
+                    </ul>
+                </li>
+                <li><a href="stories.html" data-i18n="nav.stories">Stories & News</a></li>
+                <li class="lang-selector-wrapper">
+                    <button class="lang-selector" aria-label="Select Language">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">ENG</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li><a href="#" class="lang-option" data-lang="en">English</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                    </ul>
+                </li>
+                <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Hero Slider -->
+    <section class="main-slider">
+        <div class="slider-container">
+            <!-- Slide 1 - Good People T-shirt -->
+            <div class="slide active">
+                <div class="slide-image">
+                    <img src="images/hero-goodpeople-children.jpg" alt="Good People - Creating Hope Together">
+                    <div class="slide-overlay"></div>
+                </div>
+                <div class="slide-content">
+                    <div class="container">
+                        <p class="slide-subtitle" data-i18n="hero.subtitle1">What We Believe</p>
+                        <h1 class="slide-title" data-i18n="hero.title1">Good People Make the Good World</h1>
+                        <p class="slide-text" data-i18n="hero.description1">Together with our global community, we are committed to building a more just and sustainable world. We believe that when people are empowered with love, hope, and opportunity, they become the catalyst for lasting change.</p>
+                        <a href="about.html" class="btn btn-light" data-i18n="btn.learnMore">Read more</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 2 - Malawi WASH Program -->
+            <div class="slide">
+                <div class="slide-image">
+                    <img src="images/malawi-water-borehole.jpg" alt="Malawi WASH Program" loading="lazy">
+                    <div class="slide-overlay"></div>
+                </div>
+                <div class="slide-content">
+                    <div class="container">
+                        <p class="slide-subtitle" data-i18n="hero.subtitle2">Malawi WASH Program</p>
+                        <h1 class="slide-title" data-i18n="hero.title2">Rural Borehole & Sanitation Program</h1>
+                        <p class="slide-text" data-i18n="hero.description2">Over 9,500 people in southern Malawi gaining access to clean water through 30-40 deep boreholes, VIP latrines, and hygiene education</p>
+                        <a href="program-wash.html" class="btn btn-light" data-i18n="btn.learnMore">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 3 - Myanmar After-School Program -->
+            <div class="slide">
+                <div class="slide-image">
+                    <img src="images/hero-education-hope.jpg" alt="Myanmar After-School Program" loading="lazy">
+                    <div class="slide-overlay"></div>
+                </div>
+                <div class="slide-content">
+                    <div class="container">
+                        <p class="slide-subtitle" data-i18n="hero.subtitle3">Myanmar Education Program</p>
+                        <h1 class="slide-title" data-i18n="hero.title3">Poppatiri After-School Program</h1>
+                        <p class="slide-text" data-i18n="hero.description3">Operating an after-school study center in Poppatiri, Myanmar, directly and indirectly benefiting 180 children and families</p>
+                        <a href="programs.html#education" class="btn btn-light" data-i18n="btn.discoverOurWork">Discover Our Work</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 4 - Bangladesh Healthcare Program -->
+            <div class="slide">
+                <div class="slide-image">
+                    <img src="images/hero-healthcare-aid.jpg" alt="Bangladesh Healthcare" loading="lazy">
+                    <div class="slide-overlay"></div>
+                </div>
+                <div class="slide-content">
+                    <div class="container">
+                        <p class="slide-subtitle" data-i18n="hero.subtitle4">Healthcare Program</p>
+                        <h1 class="slide-title" data-i18n="hero.title4">Integrated Eye Care Management in Bangladesh</h1>
+                        <p class="slide-text" data-i18n="hero.description4">Providing comprehensive eye disease prevention, treatment, and rehabilitation services to communities in Bangladesh</p>
+                        <a href="programs.html#healthcare" class="btn btn-light" data-i18n="btn.ourPrograms">Our Programs</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 5 - Türkiye Earthquake Relief -->
+            <div class="slide">
+                <div class="slide-image">
+                    <img src="images/hero-community-support.jpg" alt="Türkiye Earthquake Relief" loading="lazy">
+                    <div class="slide-overlay"></div>
+                </div>
+                <div class="slide-content">
+                    <div class="container">
+                        <p class="slide-subtitle" data-i18n="hero.subtitle5">Humanitarian Aid</p>
+                        <h1 class="slide-title" data-i18n="hero.title5">Türkiye Earthquake Recovery & Reconstruction</h1>
+                        <p class="slide-text" data-i18n="hero.description5">Supporting earthquake-affected communities in Türkiye with emergency relief, shelter, and long-term reconstruction efforts</p>
+                        <a href="programs.html#relief" class="btn btn-light" data-i18n="btn.getInvolved">Get Involved</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slider Navigation -->
+        <div class="slider-controls">
+            <button class="slider-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="slider-dots"></div>
+    </section>
+
+    <!-- Video Showcase Section -->
+    <section class="video-showcase">
+        <div class="container">
+            <div class="section-header-center">
+                <h2 class="section-title" data-i18n="home.video.title">Stories of Hope & Transformation</h2>
+                <div class="title-underline"></div>
+                <p class="section-intro" data-i18n="home.video.subtitle">See the real impact of our work through the eyes of the communities we serve</p>
+            </div>
+            
+            <div class="video-grid">
+                <!-- Video 1: 20th Anniversary Promotion -->
+                <div class="video-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/HhUfbXwFUIY?rel=0" 
+                            title="Good People 20th Anniversary"
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title" data-i18n="home.video.video1.title">Good People 20th Anniversary</h3>
+                        <p class="video-description" data-i18n="home.video.video1.description">Two decades of empowering communities and transforming lives across 25 countries</p>
+                    </div>
+                </div>
+                
+                <!-- Video 2: Patrick's Story -->
+                <div class="video-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/G1Jg0RAcivU?rel=0" 
+                            title="Patrick, 12: The Weight He Carries"
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title" data-i18n="home.video.video2.title">Patrick, 12: The Weight He Carries</h3>
+                        <p class="video-description" data-i18n="home.video.video2.description">A powerful story of hope, resilience, and how education transforms young lives</p>
+                    </div>
+                </div>
+                
+                <!-- Video 3: Main Promotion -->
+                <div class="video-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/jIJ7yQhtas8?rel=0" 
+                            title="Creating Sustainable Change"
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title" data-i18n="home.video.video3.title">Creating Sustainable Change</h3>
+                        <p class="video-description" data-i18n="home.video.video3.description">Discover how our programs in education, healthcare, and community development make lasting impact</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-cta">
+                <a href="stories.html" class="btn btn-primary" data-i18n="btn.moreStories">More Stories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats">
+        <div class="container">
+            <div class="stats-row">
+                <div class="stat-box">
+                    <div class="stat-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label" data-i18n="home.stats.countries">Countries</div>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">150K+</div>
+                        <div class="stat-label" data-i18n="home.stats.livesImpacted">Lives Impacted</div>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">80+</div>
+                        <div class="stat-label" data-i18n="home.stats.activeProjects">Active Projects</div>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label" data-i18n="home.stats.partners">Partners</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="home-about">
+        <div class="container">
+            <div class="section-header-center">
+                <h2 class="section-title" data-i18n="home.about.title">Good People International USA</h2>
+                <div class="title-underline"></div>
+                <p class="section-intro" data-i18n="home.about.subtitle">Creating sustainable change through community partnerships</p>
+            </div>
+            <div class="about-content-row">
+                <div class="about-text-col">
+                    <p class="lead-text" data-i18n="home.about.intro">
+                        Good People International USA is committed to empowering vulnerable communities through sustainable development programs. We believe in creating long-term solutions that address root causes, not just symptoms.
+                    </p>
+                    <p data-i18n="home.about.description">
+                        Since our establishment, we've been working in partnership with local communities, governments, and international organizations to deliver comprehensive programs in education, healthcare, emergency relief, and community development.
+                    </p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-i18n="home.about.feature1">UN ECOSOC Special Consultative Status</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-i18n="home.about.feature2">Evidence-based program design</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-i18n="home.about.feature3">Community-led development</span>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn btn-primary" data-i18n="home.about.learnMore">About Us</a>
+                </div>
+                <div class="about-image-col">
+                    <img src="images/goodpeople-children-volunteers.jpg" alt="Good People community programs - Children with Good People pillows" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Grid -->
+    <section class="home-programs">
+        <div class="container">
+            <div class="section-header-center">
+                <h2 class="section-title" data-i18n="home.programs.title">What We Do</h2>
+                <div class="title-underline"></div>
+                <p class="section-intro" data-i18n="home.programs.subtitle">Comprehensive programs addressing critical needs worldwide</p>
+            </div>
+            <div class="programs-grid-4">
+                <div class="program-card">
+                    <div class="program-card-image">
+                        <img src="images/goodpeople-education-backpack.jpg" alt="Education Programs - Good People Backpacks" loading="lazy">
+                    </div>
+                    <div class="program-card-content">
+                        <div class="program-icon-sm">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 data-i18n="home.programs.education.title">Education</h3>
+                        <p data-i18n="home.programs.education.desc">Building schools, training teachers, and providing quality education to children in underserved communities.</p>
+                        <a href="programs.html#education" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-card-image">
+                        <img src="images/program-healthcare-africa.jpg" alt="Healthcare Programs" loading="lazy">
+                    </div>
+                    <div class="program-card-content">
+                        <div class="program-icon-sm">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3 data-i18n="home.programs.healthcare.title">Healthcare</h3>
+                        <p data-i18n="home.programs.healthcare.desc">Establishing medical facilities, mobile clinics, and health campaigns in remote areas.</p>
+                        <a href="programs.html#healthcare" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-card-image">
+                        <img src="images/africa-classroom.jpg" alt="Emergency Relief" loading="lazy">
+                    </div>
+                    <div class="program-card-content">
+                        <div class="program-icon-sm">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h3 data-i18n="home.programs.emergency.title">Emergency Relief</h3>
+                        <p data-i18n="home.programs.emergency.desc">Rapid response to natural disasters and humanitarian crises with essential aid.</p>
+                        <a href="programs.html#relief" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-card-image">
+                        <img src="images/community-health.jpg" alt="Community Development">
+                    </div>
+                    <div class="program-card-content">
+                        <div class="program-icon-sm">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3 data-i18n="home.programs.community.title">Community Development</h3>
+                        <p data-i18n="home.programs.community.desc">Empowering communities through livelihood programs, clean water, and infrastructure.</p>
+                        <a href="programs.html#development" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section class="home-news">
+        <div class="container">
+            <div class="section-header-flex">
+                <div class="section-header-left">
+                    <h2 class="section-title" data-i18n="home.stories.title">Latest Stories</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="section-header-right">
+                    <a href="stories.html" class="view-all-link" data-i18n="btn.viewAll">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="news-grid-3">
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="images/africa-classroom.jpg" alt="Education in Kenya">
+                        <span class="news-badge">Education</span>
+                    </div>
+                    <div class="news-card-content">
+                        <div class="news-date">January 15, 2024</div>
+                        <h3>Transforming Education in Rural Kenya</h3>
+                        <p>Five years of comprehensive education programs have built 12 schools and trained over 200 teachers.</p>
+                        <a href="stories.html" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="images/community-health.jpg" alt="Healthcare in Bangladesh">
+                        <span class="news-badge">Healthcare</span>
+                    </div>
+                    <div class="news-card-content">
+                        <div class="news-date">January 10, 2024</div>
+                        <h3>Mobile Clinics Reach 10,000 Patients</h3>
+                        <p>Our mobile healthcare units provide essential medical services to underserved communities in Bangladesh.</p>
+                        <a href="stories.html" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-card-image">
+                        <img src="images/children-education.jpg" alt="Emergency Response">
+                        <span class="news-badge">Emergency Relief</span>
+                    </div>
+                    <div class="news-card-content">
+                        <div class="news-date">January 5, 2024</div>
+                        <h3>Rapid Response After Natural Disaster</h3>
+                        <p>Good People's emergency team delivers critical aid within 48 hours of disaster striking.</p>
+                        <a href="stories.html" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
+                    </div>
+                    <p class="footer-description" data-i18n="footer.description">
+                        Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
+                    </p>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" data-i18n="footer.about">About</a></li>
+                        <li><a href="programs.html" data-i18n="footer.whatWeDo">What We Do</a></li>
+                        <li><a href="stories.html" data-i18n="footer.stories">Stories & News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> info@goodpeopleusa.org</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125, McLean, VA 22102</span></li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- i18n Script -->
+    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

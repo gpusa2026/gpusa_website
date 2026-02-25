@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Maintenance - Good People International USA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #004263 0%, #003A54 100%);
+            color: #FFFFFF;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .maintenance-container {
+            max-width: 650px;
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .brand {
+            margin-bottom: 3rem;
+        }
+
+        .brand h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #FFFFFF;
+            margin-bottom: 0.5rem;
+            letter-spacing: -1px;
+        }
+
+        .brand-tagline {
+            font-size: 1rem;
+            color: #FD6925;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .main-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 2rem 0 1rem;
+            color: #FFFFFF;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #FD6925;
+            margin-bottom: 2.5rem;
+        }
+
+        .icon-container {
+            margin: 3rem 0;
+        }
+
+        .icon {
+            display: inline-block;
+            width: 100px;
+            height: 100px;
+            background-color: #FD6925;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            animation: rotate 3s linear infinite;
+            box-shadow: 0 10px 40px rgba(253, 105, 37, 0.3);
+        }
+
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .icon svg {
+            width: 50px;
+            height: 50px;
+            fill: #FFFFFF;
+        }
+
+        .message {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 1.5rem;
+        }
+
+        .estimated-time {
+            display: inline-block;
+            margin: 2.5rem 0;
+            padding: 1.2rem 2.5rem;
+            background-color: rgba(253, 105, 37, 0.15);
+            border-radius: 50px;
+            border: 2px solid #FD6925;
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: #FD6925;
+        }
+
+        .contact-info {
+            margin-top: 3.5rem;
+            padding-top: 2.5rem;
+            border-top: 2px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .contact-info .contact-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .contact-item {
+            font-size: 1.05rem;
+            margin-bottom: 0.8rem;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .contact-item a {
+            color: #FD6925;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item a:hover {
+            color: #FF8A52;
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .brand h1 {
+                font-size: 2.5rem;
+            }
+
+            .main-title {
+                font-size: 1.8rem;
+            }
+
+            .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .message {
+                font-size: 1rem;
+            }
+
+            .icon {
+                width: 80px;
+                height: 80px;
+            }
+
+            .icon svg {
+                width: 40px;
+                height: 40px;
+            }
+
+            .estimated-time {
+                padding: 1rem 2rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="maintenance-container">
+        <div class="brand">
+            <h1>GOOD PEOPLE USA</h1>
+            <div class="brand-tagline">Creating Sustainable Change</div>
+        </div>
+
+        <h2 class="main-title">We'll Be Right Back</h2>
+        <p class="subtitle">Site Under Maintenance</p>
+
+        <div class="icon-container">
+            <div class="icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                    <path d="M78.6 5C69.1-2.4 55.6-1.5 47 7L7 47c-8.5 8.5-9.4 22-2.1 31.6l80 104c4.5 5.9 11.6 9.4 19 9.4h54.1l109 109c-14.7 29-10 65.4 14.3 89.6l112 112c12.5 12.5 32.8 12.5 45.3 0l64-64c12.5-12.5 12.5-32.8 0-45.3l-112-112c-24.2-24.2-60.6-29-89.6-14.3l-109-109V104c0-7.5-3.5-14.5-9.4-19L78.6 5zM19.9 396.1C7.2 408.8 0 426.1 0 444.1C0 481.6 30.4 512 67.9 512c18 0 35.3-7.2 48-19.9L233.7 374.3c-7.8-20.9-9-43.6-3.6-65.1l-61.7-61.7L19.9 396.1zM512 144c0-10.5-1.1-20.7-3.2-30.5c-2.4-11.2-16.1-14.1-24.2-6l-63.9 63.9c-3 3-7.1 4.7-11.3 4.7H352c-8.8 0-16-7.2-16-16V102.6c0-4.2 1.7-8.3 4.7-11.3l63.9-63.9c8.1-8.1 5.2-21.8-6-24.2C388.7 1.1 378.5 0 368 0C288.5 0 224 64.5 224 144l0 .8 85.3 85.3c36-9.1 75.8 .5 104 28.7L429 274.5c49-23 83-72.8 83-130.5zM56 432a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/>
+                </svg>
+            </div>
+        </div>
+
+        <p class="message">
+            We're currently performing scheduled maintenance to improve your experience.
+        </p>
+        <p class="message">
+            Our website will be back online shortly. Thank you for your patience!
+        </p>
+
+        <div class="estimated-time">
+            ⏱️ Expected back soon
+        </div>
+
+        <div class="contact-info">
+            <p class="contact-title">For urgent inquiries, please contact us:</p>
+            <p class="contact-item">📧 <a href="mailto:info@goodpeopleusa.org">info@goodpeopleusa.org</a></p>
+            <p class="contact-item">📍 McLean, VA 22102</p>
+        </div>
+    </div>
+
+    <script>
+        // Optional: Auto-refresh every 5 minutes to check if site is back
+        setTimeout(function() {
+            location.reload();
+        }, 300000); // 5 minutes
+    </script>
+</body>
+</html>
