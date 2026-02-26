@@ -152,6 +152,16 @@ const translations = {
         // Home - Latest Stories
         "home.stories.title": "Latest Stories",
         "home.stories.subtitle": "Real Stories of Hope and Transformation",
+        "home.news.readMore": "Read more",
+        "home.news.card1.date": "January 15, 2024",
+        "home.news.card1.title": "Transforming Education in Rural Kenya",
+        "home.news.card1.desc": "Five years of comprehensive education programs have built 12 schools and trained over 200 teachers.",
+        "home.news.card2.date": "January 10, 2024",
+        "home.news.card2.title": "Mobile Clinics Reach 10,000 Patients",
+        "home.news.card2.desc": "Our mobile healthcare units provide essential medical services to underserved communities in Bangladesh.",
+        "home.news.card3.date": "January 5, 2024",
+        "home.news.card3.title": "Rapid Response After Natural Disaster",
+        "home.news.card3.desc": "Good People's emergency team delivers critical aid within 48 hours of disaster striking.",
         
         // What We Believe Page
         "belief.hero.title": "What We Believe",
@@ -1663,6 +1673,16 @@ const translations = {
         // Home - Latest Stories
         "home.stories.title": "최신 소식",
         "home.stories.subtitle": "희망과 변화의 진정한 이야기",
+        "home.news.readMore": "자세히 보기",
+        "home.news.card1.date": "2024년 1월 15일",
+        "home.news.card1.title": "케냐 농촌 교육의 변화",
+        "home.news.card1.desc": "5년간의 종합 교육 프로그램을 통해 12개 학교를 건립하고 200명 이상의 교사를 양성했습니다.",
+        "home.news.card2.date": "2024년 1월 10일",
+        "home.news.card2.title": "이동진료로 10,000명 환자 지원",
+        "home.news.card2.desc": "모바일 보건의료팀이 방글라데시 소외 지역에 필수 의료 서비스를 제공하고 있습니다.",
+        "home.news.card3.date": "2024년 1월 5일",
+        "home.news.card3.title": "자연재해 이후 긴급 대응",
+        "home.news.card3.desc": "굿피플 긴급대응팀은 재난 발생 후 48시간 이내에 핵심 구호를 전달합니다.",
         
         // What We Believe Page
         "belief.hero.title": "우리의 신념",
