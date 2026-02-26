@@ -1111,6 +1111,33 @@ section {
     flex-wrap: wrap;
 }
 
+/* What We Do submenu pages: bottom CTA readability on white background */
+body.what-sub-page .cta-section {
+    background: #FFFFFF;
+    color: #1F2A37;
+    border-top: 1px solid #E5EDF3;
+}
+
+body.what-sub-page .cta-section .cta-content h2 {
+    color: #004263;
+}
+
+body.what-sub-page .cta-section .cta-content p {
+    color: #334155;
+    opacity: 1;
+}
+
+body.what-sub-page .cta-section .btn-secondary {
+    background-color: #FFFFFF;
+    color: #004263;
+    border: 2px solid #004263;
+}
+
+body.what-sub-page .cta-section .btn-secondary:hover {
+    background-color: #004263;
+    color: #FFFFFF;
+}
+
 /* ===== About Page Styles ===== */
 /* Chairman's Message Section */
 .chairman-message {
