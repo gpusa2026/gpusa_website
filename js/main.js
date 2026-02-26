@@ -4,6 +4,40 @@
 document.addEventListener('DOMContentLoaded', function() {
     
     // ==========================================
+    // Global Header Size Tuning
+    // Slightly enlarge logo/menu text across all pages.
+    // ==========================================
+    function tuneHeaderSizes() {
+        const logoScale = window.innerWidth <= 968 ? 1.14 : 1.18;
+        const menuScale = window.innerWidth <= 968 ? 1.06 : 1.08;
+
+        const logos = document.querySelectorAll('.header .nav-logo .logo-image');
+        logos.forEach(logo => {
+            logo.style.removeProperty('height');
+            const baseHeight = parseFloat(window.getComputedStyle(logo).height);
+            if (!Number.isNaN(baseHeight) && baseHeight > 0) {
+                logo.style.setProperty('height', `${Math.round(baseHeight * logoScale)}px`, 'important');
+            }
+        });
+
+        const topMenuLinks = document.querySelectorAll('.header .nav-menu > li > a, .header .lang-selector');
+        topMenuLinks.forEach(link => {
+            link.style.removeProperty('font-size');
+            const baseFontSize = parseFloat(window.getComputedStyle(link).fontSize);
+            if (!Number.isNaN(baseFontSize) && baseFontSize > 0) {
+                link.style.setProperty('font-size', `${(baseFontSize * menuScale).toFixed(2)}px`, 'important');
+            }
+        });
+    }
+
+    tuneHeaderSizes();
+    let headerResizeTimer = null;
+    window.addEventListener('resize', function() {
+        window.clearTimeout(headerResizeTimer);
+        headerResizeTimer = window.setTimeout(tuneHeaderSizes, 120);
+    });
+
+    // ==========================================
     // Mobile Navigation Toggle
     // ==========================================
     const navToggle = document.getElementById('navToggle');

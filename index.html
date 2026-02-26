@@ -162,8 +162,39 @@
             display: block !important;
             visibility: visible !important;
             opacity: 1 !important;
-            background-color: transparent;
-            transition: background-color 0.3s ease;
+            background-color: transparent !important;
+            box-shadow: none !important;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .header .nav-container {
+            height: 98px !important;
+            padding: 0 clamp(24px, 3.8vw, 56px) !important;
+        }
+
+        .header .nav-logo .logo-image {
+            height: 74px !important;
+            filter: none !important;
+        }
+
+        .header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        .header .nav-menu a:hover,
+        .header .nav-menu a.active {
+            color: #FFFFFF !important;
+            background-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        .header .lang-selector {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        .header .lang-selector:hover {
+            background-color: rgba(255, 255, 255, 0.14) !important;
         }
         
         /* Scrolled state */
@@ -180,10 +211,10 @@
         .header.hero-header {
             background-color: transparent !important;
         }
-        
+
         .header.hero-header .nav-menu a {
             color: #FFFFFF !important;
-            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
         }
         
         /* DROPDOWN MENU - CRITICAL FIX */
@@ -231,12 +262,34 @@
             padding: 0 !important;
             height: 100vh !important;
             min-height: 100vh !important;
+            background-color: #FFFFFF !important;
         }
         
         .slide-image,
         .slide-image img {
             height: 100vh !important;
             min-height: 100vh !important;
+        }
+
+        @media (max-width: 968px) {
+            body.home-page {
+                padding-top: 0 !important;
+            }
+
+            .header .nav-container {
+                height: 86px !important;
+            }
+
+            .header .nav-logo .logo-image {
+                height: 60px !important;
+            }
+
+            .main-slider,
+            .slide-image,
+            .slide-image img {
+                height: 100vh !important;
+                min-height: 100vh !important;
+            }
         }
     </style>
     
@@ -247,47 +300,32 @@
         document.addEventListener('DOMContentLoaded', function() {
             const header = document.querySelector('.header');
             const logo = document.querySelector('.nav-logo .logo-image');
-            const menuLinks = document.querySelectorAll('.nav-menu a');
-            
             console.log('Header:', header);
             console.log('Logo:', logo);
-            console.log('Menu links:', menuLinks.length);
             
             if (!header || !logo) {
                 console.error('CRITICAL: Header or logo not found!');
                 return;
             }
             
-            // Initial state
-            header.classList.add('hero-header');
-            logo.src = 'images/goodpeople-usa-logo-white.png';
-            console.log('Initial logo set to WHITE');
-            
-            // Scroll handler
-            function handleScroll() {
+            const handleScroll = function() {
                 const scroll = window.pageYOffset || document.documentElement.scrollTop;
-                
                 if (scroll > 50) {
-                    if (!header.classList.contains('scrolled')) {
-                        header.classList.add('scrolled');
-                        header.classList.remove('hero-header');
-                        logo.src = 'images/goodpeople-usa-logo.png';
-                        console.log('SCROLLED: White bg, color logo');
-                    }
+                    header.classList.add('scrolled');
+                    header.classList.remove('hero-header');
+                    logo.src = 'images/goodpeople-usa-logo.png';
                 } else {
-                    if (!header.classList.contains('hero-header')) {
-                        header.classList.remove('scrolled');
-                        header.classList.add('hero-header');
-                        logo.src = 'images/goodpeople-usa-logo-white.png';
-                        console.log('HERO: Transparent bg, white logo');
-                    }
+                    header.classList.remove('scrolled');
+                    header.classList.add('hero-header');
+                    logo.src = 'images/goodpeople-usa-logo-white.png';
                 }
-            }
-            
-            window.addEventListener('scroll', handleScroll);
-            handleScroll(); // Initial call
-            
-            console.log('Scroll listener attached');
+            };
+
+            handleScroll();
+            window.addEventListener('scroll', handleScroll, { passive: true });
+            window.addEventListener('resize', handleScroll);
+
+            console.log('Hero overlay header mode enabled');
         });
     </script>
     
@@ -629,7 +667,7 @@
                         </div>
                         <h3 data-i18n="home.programs.education.title">Education</h3>
                         <p data-i18n="home.programs.education.desc">Building schools, training teachers, and providing quality education to children in underserved communities.</p>
-                        <a href="programs.html#education" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                        <a href="program-education.html" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="program-card">
@@ -642,25 +680,25 @@
                         </div>
                         <h3 data-i18n="home.programs.healthcare.title">Healthcare</h3>
                         <p data-i18n="home.programs.healthcare.desc">Establishing medical facilities, mobile clinics, and health campaigns in remote areas.</p>
-                        <a href="programs.html#healthcare" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                        <a href="program-healthcare.html" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="program-card">
                     <div class="program-card-image">
-                        <img src="images/africa-classroom.jpg" alt="Emergency Relief" loading="lazy">
+                        <img src="images/wash-clean-water-program.jpg" alt="WASH Programs" loading="lazy">
                     </div>
                     <div class="program-card-content">
                         <div class="program-icon-sm">
-                            <i class="fas fa-hand-holding-heart"></i>
+                            <i class="fas fa-tint"></i>
                         </div>
-                        <h3 data-i18n="home.programs.emergency.title">Emergency Relief</h3>
-                        <p data-i18n="home.programs.emergency.desc">Rapid response to natural disasters and humanitarian crises with essential aid.</p>
-                        <a href="programs.html#relief" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                        <h3 data-i18n="home.programs.wash.title">WASH</h3>
+                        <p data-i18n="home.programs.wash.desc">Providing clean water, sanitation facilities, and hygiene education for healthier communities.</p>
+                        <a href="program-wash.html" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="program-card">
                     <div class="program-card-image">
-                        <img src="images/community-health.jpg" alt="Community Development">
+                        <img src="images/community-development-skills-training.jpg" alt="Community Development" loading="lazy">
                     </div>
                     <div class="program-card-content">
                         <div class="program-icon-sm">
@@ -668,7 +706,59 @@
                         </div>
                         <h3 data-i18n="home.programs.community.title">Community Development</h3>
                         <p data-i18n="home.programs.community.desc">Empowering communities through livelihood programs, clean water, and infrastructure.</p>
-                        <a href="programs.html#development" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                        <a href="program-community-development.html" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-card-image">
+                        <img src="images/goodpeople-earthquake-relief.jpg" alt="Emergency Relief Programs" loading="lazy">
+                    </div>
+                    <div class="program-card-content">
+                        <div class="program-icon-sm">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h3 data-i18n="home.programs.emergency.title">Emergency Relief</h3>
+                        <p data-i18n="home.programs.emergency.desc">Rapid response to natural disasters and humanitarian crises with essential aid.</p>
+                        <a href="program-emergency-relief.html" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-card-image">
+                        <img src="images/dprk-children-community.jpg" alt="Project for DPRK" loading="lazy">
+                    </div>
+                    <div class="program-card-content">
+                        <div class="program-icon-sm">
+                            <i class="fas fa-dove"></i>
+                        </div>
+                        <h3 data-i18n="home.programs.dprk.title">Project for DPRK</h3>
+                        <p data-i18n="home.programs.dprk.desc">Supporting vulnerable children and families through healthcare, nutrition, and humanitarian cooperation.</p>
+                        <a href="program-dprk.html" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-card-image">
+                        <img src="images/ngo-forum-conference.jpg" alt="Domestic Programs" loading="lazy">
+                    </div>
+                    <div class="program-card-content">
+                        <div class="program-icon-sm">
+                            <i class="fas fa-flag-usa"></i>
+                        </div>
+                        <h3 data-i18n="home.programs.domestic.title">Domestic Programs</h3>
+                        <p data-i18n="home.programs.domestic.desc">Developing U.S.-based programs for local communities through partnerships, outreach, and social services.</p>
+                        <a href="program-domestic.html" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-card-image">
+                        <img src="images/story-global-impact.jpg" alt="All Programs Overview" loading="lazy">
+                    </div>
+                    <div class="program-card-content">
+                        <div class="program-icon-sm">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3 data-i18n="home.programs.overview.title">All Programs</h3>
+                        <p data-i18n="home.programs.overview.desc">Explore the full What We Do portfolio across all program areas and countries.</p>
+                        <a href="programs.html" class="program-link" data-i18n="btn.learnMore">Learn more <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>
