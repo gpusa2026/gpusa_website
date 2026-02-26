@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -49,21 +49,77 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
     <style>
-        /* HEADER - Always show with white background and dark text */
-        .header {
-            background-color: #FFFFFF !important;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        /* About hero mode: transparent header over image, solid header after scroll */
+        body.about-hero-page {
+            padding-top: 0;
+        }
+
+        body.about-hero-page .header {
+            background-color: transparent !important;
+            box-shadow: none !important;
         }
         
-        .header .nav-menu a {
+        body.about-hero-page .header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+        
+        body.about-hero-page .header .nav-menu a:hover,
+        body.about-hero-page .header .nav-menu a.active {
+            color: #FFFFFF !important;
+            background-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        body.about-hero-page .header .lang-selector {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.about-hero-page .header .lang-selector:hover {
+            background-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.about-hero-page .header .nav-toggle span {
+            background: #FFFFFF !important;
+        }
+        body.about-hero-page .header .dropdown-menu a {
             color: #004263 !important;
             text-shadow: none !important;
         }
-        
-        .header .nav-menu a:hover,
-        .header .nav-menu a.active {
+
+        body.about-hero-page .header .dropdown-menu a:hover,
+        body.about-hero-page .header .dropdown-menu a.active {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+
+        body.about-hero-page .header.hero-solid {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-menu a:hover,
+        body.about-hero-page .header.hero-solid .nav-menu a.active {
             color: #FD6925 !important;
             background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .lang-selector {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.about-hero-page .header.hero-solid .lang-selector:hover {
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-toggle span {
+            background: #004263 !important;
         }
         
         /* DROPDOWN MENU FIX */
@@ -82,6 +138,241 @@
             color: #FD6925 !important;
             background-color: #F9F6F6 !important;
         }
+
+        .page-header.about-hero {
+            position: relative;
+            min-height: clamp(420px, 58vh, 620px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 180px 0 90px;
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.28) 40%, rgba(0, 0, 0, 0.34) 100%),
+                url('images/b0_1.png?v=202602261439') center center / cover no-repeat,
+                url('images/intro-hero-children.jpg') center center / cover no-repeat;
+        }
+
+        .page-header.about-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .page-header.about-hero .page-title {
+            color: #FFFFFF !important;
+            font-size: clamp(1.8rem, 3.4vw, 3.2rem);
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
+            margin-bottom: 16px;
+            white-space: nowrap;
+        }
+
+        .page-header.about-hero .page-subtitle {
+            color: rgba(255, 255, 255, 0.96);
+            font-size: clamp(1rem, 1.9vw, 1.45rem);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+            margin: 0 auto;
+            max-width: 900px;
+        }
+
+        @media (max-width: 968px) {
+            body.about-hero-page .header .nav-menu a {
+                color: #004263 !important;
+                text-shadow: none !important;
+            }
+
+            body.about-hero-page .header .nav-menu a:hover,
+            body.about-hero-page .header .nav-menu a.active {
+                color: #FD6925 !important;
+                background-color: rgba(253, 105, 37, 0.1) !important;
+            }
+
+            body.about-hero-page .header.hero-solid .nav-menu a {
+                color: #004263 !important;
+            }
+
+            .page-header.about-hero {
+                min-height: 390px;
+                padding: 145px 0 70px;
+                background-position: center center;
+            }
+        }
+
+        /* About content readability */
+        body.about-hero-page .chairman-message,
+        body.about-hero-page .about-intro,
+        body.about-hero-page .mvv-section,
+        body.about-hero-page .approach-section,
+        body.about-hero-page .recognition-section,
+        body.about-hero-page .commitment-section,
+        body.about-hero-page .stats-section {
+            background: #FFFFFF !important;
+            color: #24384A;
+        }
+
+        body.about-hero-page .about-intro {
+            position: relative;
+            background: #F8FBFD !important;
+            border-top: 1px solid #E3ECF2;
+        }
+
+        body.about-hero-page .about-intro::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(1120px, calc(100% - 48px));
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #D3DEE8, transparent);
+        }
+
+        body.about-hero-page .mvv-section,
+        body.about-hero-page .approach-section,
+        body.about-hero-page .recognition-section,
+        body.about-hero-page .commitment-section,
+        body.about-hero-page .stats-section {
+            position: relative;
+            border-top: 1px solid #E3ECF2;
+        }
+
+        body.about-hero-page .mvv-section,
+        body.about-hero-page .recognition-section,
+        body.about-hero-page .stats-section {
+            background: #FFFFFF !important;
+        }
+
+        body.about-hero-page .approach-section,
+        body.about-hero-page .commitment-section {
+            background: #F8FBFD !important;
+        }
+
+        body.about-hero-page .mvv-section::before,
+        body.about-hero-page .approach-section::before,
+        body.about-hero-page .recognition-section::before,
+        body.about-hero-page .commitment-section::before,
+        body.about-hero-page .stats-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(1120px, calc(100% - 48px));
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #D3DEE8, transparent);
+        }
+
+        body.about-hero-page .section-title {
+            color: #123651;
+            letter-spacing: -0.2px;
+        }
+
+        body.about-hero-page .section-subtitle,
+        body.about-hero-page .section-intro,
+        body.about-hero-page .overview-text,
+        body.about-hero-page .about-text p,
+        body.about-hero-page .mvv-card p,
+        body.about-hero-page .approach-step p,
+        body.about-hero-page .recognition-item p,
+        body.about-hero-page .commitment-card p {
+            color: #3B4F60 !important;
+            line-height: 1.9;
+        }
+
+        body.about-hero-page .message-header .section-title {
+            color: #123651 !important;
+        }
+
+        body.about-hero-page .chairman-name {
+            color: #FD6925;
+        }
+
+        body.about-hero-page .message-text p {
+            color: #3B4F60 !important;
+            text-align: left;
+        }
+
+        body.about-hero-page .message-text p:first-child {
+            color: #24384A !important;
+        }
+
+        body.about-hero-page .message-text p.signature {
+            color: #24384A !important;
+            border-top: 1px solid #E6EDF2;
+            padding-top: 20px;
+        }
+
+        body.about-hero-page .chairman-photo img {
+            border: 1px solid #E6EDF2;
+            box-shadow: 0 10px 28px rgba(17, 55, 82, 0.12);
+        }
+
+        body.about-hero-page .photo-caption {
+            color: #4F6271;
+        }
+
+        body.about-hero-page .mvv-card,
+        body.about-hero-page .approach-step,
+        body.about-hero-page .recognition-item,
+        body.about-hero-page .commitment-card,
+        body.about-hero-page .stat-card {
+            border: 1px solid #E7EDF3;
+            box-shadow: 0 8px 26px rgba(17, 55, 82, 0.08);
+        }
+
+        body.about-hero-page .approach-step .step-number {
+            color: #F7C1A4;
+        }
+
+        body.about-hero-page .approach-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+            max-width: 1080px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        body.about-hero-page .approach-grid .approach-step {
+            height: 100%;
+            padding: 32px;
+        }
+
+        body.about-hero-page .stats-section .section-title {
+            color: #123651 !important;
+        }
+
+        body.about-hero-page .stat-card:hover,
+        body.about-hero-page .mvv-card:hover,
+        body.about-hero-page .approach-step:hover,
+        body.about-hero-page .recognition-item:hover,
+        body.about-hero-page .commitment-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(17, 55, 82, 0.12);
+        }
+
+        @media (max-width: 768px) {
+            .page-header.about-hero .page-title {
+                white-space: normal;
+            }
+
+            body.about-hero-page .approach-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            body.about-hero-page .approach-grid .approach-step {
+                padding: 24px;
+            }
+
+            body.about-hero-page .message-text p,
+            body.about-hero-page .about-text p,
+            body.about-hero-page .mvv-card p,
+            body.about-hero-page .approach-step p,
+            body.about-hero-page .recognition-item p,
+            body.about-hero-page .commitment-card p {
+                line-height: 1.8;
+            }
+        }
         
         /* MVV CTA Button */
         .mvv-cta {
@@ -92,6 +383,16 @@
         .mvv-cta .btn {
             font-size: 1.1rem;
             padding: 16px 40px;
+        }
+
+        .mvv-cta .btn-secondary {
+            color: #FD6925;
+            border-color: #FD6925;
+        }
+
+        .mvv-cta .btn-secondary:hover {
+            background-color: #FD6925;
+            color: #FFFFFF;
         }
         
         .mvv-cta .btn i {
@@ -148,13 +449,13 @@
         }
     </style>
 </head>
-<body>
+<body class="about-hero-page">
     <!-- Header / Navigation -->
     <header class="header">
         <nav class="nav-container">
             <div class="nav-logo">
                 <a href="index.html">
-                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                    <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="logo-image">
                 </a>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -194,7 +495,7 @@
                     </button>
                     <ul class="lang-dropdown">
                         <li><a href="#" class="lang-option" data-lang="en">English</a></li>
-                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">?쒓뎅??/a></li>
                     </ul>
                 </li>
                 <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
@@ -203,7 +504,7 @@
     </header>
 
     <!-- Page Header -->
-    <section class="page-header">
+    <section class="page-header about-hero">
         <div class="container">
             <h1 class="page-title" data-i18n="about.pageTitle">About Good People International USA</h1>
             <p class="page-subtitle" data-i18n="about.pageSubtitle">Building a more equitable world through sustainable humanitarian programs</p>
@@ -225,7 +526,7 @@
                 <div class="message-text">
                     <p>Dear Friends and Supporters,</p>
                     <p>Good People is a global humanitarian organization that works to create a world where everyone can live with dignity and hope. Since our founding in 2003, we have been dedicated to supporting vulnerable communities worldwide through education, healthcare, and emergency relief programs.</p>
-                    <p>Our work is rooted in the belief that every person deserves the opportunity to live a healthy and fulfilling life. We provide not only physical support—such as food, medical care, and educational resources—but also emotional and psychological support to help individuals overcome trauma and build resilience.</p>
+                    <p>Our work is rooted in the belief that every person deserves the opportunity to live a healthy and fulfilling life. We provide not only physical support?봲uch as food, medical care, and educational resources?봟ut also emotional and psychological support to help individuals overcome trauma and build resilience.</p>
                     <p>Starting from Korea, Good People has grown into a global NGO operating in 20 countries with 32 field offices worldwide. Good People International USA, based in Virginia, serves as the American branch of this global network, playing a vital role in international fundraising, advocacy, and program coordination.</p>
                     <p>We believe that sustainable change comes from empowering communities to become self-reliant. Through partnerships with local organizations, governments, and international bodies, we work hand-in-hand with communities to identify their needs and develop solutions that create lasting impact.</p>
                     <p>Thank you for your continued support and partnership. Together, we are building a world where good people create good change.</p>
@@ -265,7 +566,7 @@
                         <i class="fas fa-bullseye"></i>
                     </div>
                     <h3>Our Mission</h3>
-                    <p>Empowering vulnerable communities worldwide through holistic support—addressing both physical needs and emotional well-being to build sustainable, dignified lives.</p>
+                    <p>Empowering vulnerable communities worldwide through holistic support?봞ddressing both physical needs and emotional well-being to build sustainable, dignified lives.</p>
                 </div>
                 <div class="mvv-card">
                     <div class="mvv-icon">
@@ -480,10 +781,10 @@
                     <div class="footer-logo">
                         <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
                     </div>
-                    <p class="footer-description">
+                    <p class="footer-description" data-i18n="footer.description">
                         Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
                     </p>
-                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site">Good People International KOREA</a>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
                 </div>
                 <div class="footer-column">
                     <h4 data-i18n="footer.quickLinks">Quick Links</h4>
@@ -513,17 +814,42 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Good People International USA. All rights reserved.</p>
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
                 <div class="footer-legal">
-                    <a href="privacy-policy.html">Privacy Policy</a>
-                    <a href="terms-of-service.html">Terms of Service</a>
+                    <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
                 </div>
             </div>
         </div>
     </footer>
 
+    <script>
+    (function () {
+        const header = document.querySelector('.header');
+        const logo = document.querySelector('.nav-logo .logo-image');
+        const hero = document.querySelector('.page-header.about-hero');
+        if (!header || !logo || !hero) return;
+
+        const lightLogo = 'images/goodpeople-usa-logo-white.png';
+        const darkLogo = 'images/goodpeople-usa-logo.png';
+
+        const syncHeader = function () {
+            const triggerY = Math.max(80, hero.offsetHeight - 140);
+            const useSolid = window.scrollY > triggerY;
+            header.classList.toggle('hero-solid', useSolid);
+            logo.src = useSolid ? darkLogo : lightLogo;
+        };
+
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        window.addEventListener('resize', syncHeader);
+    })();
+    </script>
+
     <!-- i18n Script -->
-    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/i18n.js?v=2.9.4" defer></script>
     <script src="js/main.js" defer></script>
 </body>
 </html>
+
+

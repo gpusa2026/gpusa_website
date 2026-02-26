@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -80,21 +80,77 @@
           crossorigin="" />
     
     <style>
-        /* HEADER - Always show with white background and dark text */
-        .header {
-            background-color: #FFFFFF !important;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        /* About hero mode: transparent header over image, solid header after scroll */
+        body.about-hero-page {
+            padding-top: 0;
+        }
+
+        body.about-hero-page .header {
+            background-color: transparent !important;
+            box-shadow: none !important;
         }
         
-        .header .nav-menu a {
+        body.about-hero-page .header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+        
+        body.about-hero-page .header .nav-menu a:hover,
+        body.about-hero-page .header .nav-menu a.active {
+            color: #FFFFFF !important;
+            background-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        body.about-hero-page .header .lang-selector {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.about-hero-page .header .lang-selector:hover {
+            background-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.about-hero-page .header .nav-toggle span {
+            background: #FFFFFF !important;
+        }
+        body.about-hero-page .header .dropdown-menu a {
             color: #004263 !important;
             text-shadow: none !important;
         }
-        
-        .header .nav-menu a:hover,
-        .header .nav-menu a.active {
+
+        body.about-hero-page .header .dropdown-menu a:hover,
+        body.about-hero-page .header .dropdown-menu a.active {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+
+        body.about-hero-page .header.hero-solid {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-menu a:hover,
+        body.about-hero-page .header.hero-solid .nav-menu a.active {
             color: #FD6925 !important;
             background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .lang-selector {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.about-hero-page .header.hero-solid .lang-selector:hover {
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-toggle span {
+            background: #004263 !important;
         }
         
         /* DROPDOWN MENU FIX */
@@ -113,12 +169,71 @@
             color: #FD6925 !important;
             background-color: #F9F6F6 !important;
         }
+
+        .about-sub-hero {
+            position: relative;
+            min-height: clamp(420px, 58vh, 620px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 180px 0 90px !important;
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.28) 40%, rgba(0, 0, 0, 0.34) 100%),
+                url('images/b0_1.png?v=202602261439') center center / cover no-repeat !important;
+        }
+
+        .about-sub-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-sub-hero h1,
+        .about-sub-hero .page-title {
+            color: #FFFFFF !important;
+            font-size: clamp(2.2rem, 4.8vw, 4.2rem) !important;
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
+            margin-bottom: 16px !important;
+        }
+
+        .about-sub-hero .subtitle,
+        .about-sub-hero .page-subtitle {
+            color: rgba(255, 255, 255, 0.96) !important;
+            font-size: clamp(1rem, 1.9vw, 1.45rem) !important;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+            margin: 0 auto !important;
+            max-width: 900px;
+        }
+
+        @media (max-width: 968px) {
+            body.about-hero-page .header .nav-menu a {
+                color: #004263 !important;
+                text-shadow: none !important;
+            }
+
+            body.about-hero-page .header .nav-menu a:hover,
+            body.about-hero-page .header .nav-menu a.active {
+                color: #FD6925 !important;
+                background-color: rgba(253, 105, 37, 0.1) !important;
+            }
+
+            body.about-hero-page .header.hero-solid .nav-menu a {
+                color: #004263 !important;
+            }
+
+            .about-sub-hero {
+                min-height: 390px;
+                padding: 145px 0 70px !important;
+                background-position: center center !important;
+            }
+        }
         
         /* =========================================
            LEAFLET INTERACTIVE MAP STYLES
            ========================================= */
         
-        /* Leaflet 지도 컨테이너 */
+        /* Leaflet 吏??而⑦뀒?대꼫 */
         #map-world-projects {
             height: 600px;
             width: 100%;
@@ -152,7 +267,7 @@
             margin-bottom: 2rem;
         }
         
-        /* 정보 패널 스타일 */
+        /* ?뺣낫 ?⑤꼸 ?ㅽ???*/
         .country-info-panel {
             position: fixed;
             right: -450px;
@@ -240,7 +355,7 @@
             color: #333;
         }
         
-        /* 패널 내부 컨텐츠 스타일 */
+        /* ?⑤꼸 ?대? 而⑦뀗痢??ㅽ???*/
         .country-info-content h2 {
             font-size: 2rem;
             color: #FFFFFF;
@@ -352,7 +467,7 @@
         }
         
         .country-projects li::before {
-            content: '✓';
+            content: '??;
             position: absolute;
             left: 12px;
             top: 50%;
@@ -420,7 +535,7 @@
             line-height: 1.6;
         }
         
-        /* Leaflet 커스텀 툴팁 */
+        /* Leaflet 而ㅼ뒪? ?댄똻 */
         .leaflet-tooltip {
             background-color: #004263;
             color: white;
@@ -659,7 +774,7 @@
         }
         
         .country-projects li:before {
-            content: '→';
+            content: '??;
             position: absolute;
             left: 0;
             color: var(--primary-color);
@@ -783,13 +898,13 @@
         }
     </style>
 </head>
-<body>
+<body class="about-hero-page">
     <!-- Header / Navigation -->
     <header class="header">
         <nav class="nav-container">
             <div class="nav-logo">
                 <a href="index.html">
-                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                    <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="logo-image">
                 </a>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -829,7 +944,7 @@
                     </button>
                     <ul class="lang-dropdown">
                         <li><a href="#" class="lang-option" data-lang="en">English</a></li>
-                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">?쒓뎅??/a></li>
                     </ul>
                 </li>
                 <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
@@ -838,7 +953,7 @@
     </header>
 
     <!-- Page Header -->
-    <section class="page-header">
+    <section class="page-header about-sub-hero">
         <div class="container">
             <h1 class="page-title" data-i18n="whereWeWork.hero.title">Where We Work</h1>
             <p class="page-subtitle" data-i18n="whereWeWork.hero.subtitle">Our global footprint spans 19 countries across Asia, Africa, and the Middle East</p>
@@ -866,7 +981,7 @@
                         <i class="fas fa-globe-africa"></i>
                     </div>
                     <h3>Africa</h3>
-                    <p class="region-stats">6 Countries • 15+ Projects</p>
+                    <p class="region-stats">6 Countries ??15+ Projects</p>
                     <p>Focus on education, healthcare, and water access in East and West Africa</p>
                 </div>
                 <div class="region-card">
@@ -874,7 +989,7 @@
                         <i class="fas fa-globe-asia"></i>
                     </div>
                     <h3>Asia</h3>
-                    <p class="region-stats">11 Countries • 35+ Projects</p>
+                    <p class="region-stats">11 Countries ??35+ Projects</p>
                     <p>Community development, education, healthcare, and emergency relief programs</p>
                 </div>
                 <div class="region-card">
@@ -882,29 +997,29 @@
                         <i class="fas fa-globe"></i>
                     </div>
                     <h3>Americas & Middle East</h3>
-                    <p class="region-stats">2 Countries • 5+ Projects</p>
+                    <p class="region-stats">2 Countries ??5+ Projects</p>
                     <p>Earthquake relief in Turkey and headquarters operations in USA</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Interactive World Map Section - Leaflet 기반 -->
+    <!-- Interactive World Map Section - Leaflet 湲곕컲 -->
     <section class="interactive-map-section">
         <div class="map-container-wrapper">
             <h2 class="map-main-title" data-i18n="whereWeWork.mapTitle">Where We Work: Global Presence</h2>
             <p class="map-subtitle" data-i18n="whereWeWork.mapSubtitle">Operating in 19 countries with 28 project locations worldwide</p>
             
-            <!-- Leaflet 지도 컨테이너 -->
+            <!-- Leaflet 吏??而⑦뀒?대꼫 -->
             <div id="map-world-projects"></div>
         </div>
     </section>
     
-    <!-- 국가 정보 패널 (오른쪽 슬라이드) -->
+    <!-- 援?? ?뺣낫 ?⑤꼸 (?ㅻⅨ履??щ씪?대뱶) -->
     <div class="country-info-panel" id="countryInfoPanel">
         <button class="close-panel" id="closePanel">&times;</button>
         <div class="country-info-content" id="countryInfoContent">
-            <!-- 동적으로 채워질 내용 -->
+            <!-- ?숈쟻?쇰줈 梨꾩썙吏??댁슜 -->
         </div>
     </div>
 
@@ -930,21 +1045,10 @@
                     <div class="footer-logo">
                         <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
                     </div>
-                    <p class="footer-description">
+                    <p class="footer-description" data-i18n="footer.description">
                         Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
                     </p>
-                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site">Good People International KOREA</a>
-                    <div class="footer-social">
-                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
-                            <img src="images/social-youtube-icon.png" alt="YouTube" />
-                        </a>
-                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
-                            <img src="images/social-facebook-icon.png" alt="Facebook" />
-                        </a>
-                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
-                            <img src="images/social-instagram-icon.png" alt="Instagram" />
-                        </a>
-                    </div>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
                 </div>
                 <div class="footer-column">
                     <h4 data-i18n="footer.quickLinks">Quick Links</h4>
@@ -957,16 +1061,27 @@
                 <div class="footer-column">
                     <h4 data-i18n="footer.contact">Contact</h4>
                     <ul class="footer-contact">
-                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125<br>McLean, VA 22102</span></li>
-                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@goodpeopleusa.org">info@goodpeopleusa.org</a></li>
+                        <li><i class="fas fa-envelope"></i> info@goodpeopleusa.org</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125, McLean, VA 22102</span></li>
                     </ul>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Good People International USA. All rights reserved.</p>
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
                 <div class="footer-legal">
-                    <a href="privacy-policy.html">Privacy Policy</a>
-                    <a href="terms-of-service.html">Terms of Service</a>
+                    <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
                 </div>
             </div>
         </div>
@@ -1347,24 +1462,24 @@
     <!-- Interactive Map JavaScript -->
     <script>
     document.addEventListener('DOMContentLoaded', function() {
-        console.log('🗺️ Map script started');
+        console.log('?뿺截?Map script started');
         
-        // Leaflet 라이브러리 확인
+        // Leaflet ?쇱씠釉뚮윭由??뺤씤
         if (typeof L === 'undefined') {
-            console.error('❌ Leaflet library NOT loaded!');
+            console.error('??Leaflet library NOT loaded!');
             return;
         }
-        console.log('✅ Leaflet library loaded');
+        console.log('??Leaflet library loaded');
         
-        // 지도 컨테이너 확인
+        // 吏??而⑦뀒?대꼫 ?뺤씤
         const mapContainer = document.getElementById('map-world-projects');
         if (!mapContainer) {
-            console.error('❌ Map container #map-world-projects NOT found!');
+            console.error('??Map container #map-world-projects NOT found!');
             return;
         }
-        console.log('✅ Map container found');
+        console.log('??Map container found');
         
-        // Leaflet 지도 초기화
+        // Leaflet 吏??珥덇린??
         try {
             const map = L.map('map-world-projects', {
                 center: [20, 0],
@@ -1374,74 +1489,74 @@
                 scrollWheelZoom: true,
                 zoomControl: true
             });
-            console.log('✅ Map initialized');
+            console.log('??Map initialized');
         
-            // OpenStreetMap 타일 레이어 추가
+            // OpenStreetMap ????덉씠??異붽?
             L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
                 attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
                 maxZoom: 19
             }).addTo(map);
-            console.log('✅ Tile layer added');
+            console.log('??Tile layer added');
         
-            // 19개국 데이터 (실제 경도/위도)
+            // 19媛쒓뎅 ?곗씠??(?ㅼ젣 寃쎈룄/?꾨룄)
             const goodpeopleCountries = [
-                { iso3: 'KOR', name_en: 'Korea', name_ko: '대한민국', lat: 37.5, lon: 127.0, dataKey: 'korea' },
-                { iso3: 'BGD', name_en: 'Bangladesh', name_ko: '방글라데시', lat: 23.8, lon: 90.4, dataKey: 'bangladesh' },
-                { iso3: 'NPL', name_en: 'Nepal', name_ko: '네팔', lat: 27.7, lon: 85.3, dataKey: 'nepal' },
-                { iso3: 'MMR', name_en: 'Myanmar', name_ko: '미얀마', lat: 16.8, lon: 96.2, dataKey: 'myanmar' },
-                { iso3: 'VNM', name_en: 'Vietnam', name_ko: '베트남', lat: 21.0, lon: 105.8, dataKey: 'vietnam' },
-                { iso3: 'LKA', name_en: 'Sri Lanka', name_ko: '스리랑카', lat: 6.9, lon: 79.9, dataKey: 'sri-lanka' },
-                { iso3: 'KHM', name_en: 'Cambodia', name_ko: '캄보디아', lat: 11.6, lon: 104.9, dataKey: 'cambodia' },
-                { iso3: 'PHL', name_en: 'Philippines', name_ko: '필리핀', lat: 14.6, lon: 121.0, dataKey: 'philippines' },
-                { iso3: 'IDN', name_en: 'Indonesia', name_ko: '인도네시아', lat: -6.2, lon: 106.8, dataKey: 'indonesia' },
-                { iso3: 'MNG', name_en: 'Mongolia', name_ko: '몽골', lat: 47.9, lon: 106.9, dataKey: 'mongolia' },
-                { iso3: 'TJK', name_en: 'Tajikistan', name_ko: '타지키스탄', lat: 38.5, lon: 68.8, dataKey: 'tajikistan' },
-                { iso3: 'PRK', name_en: 'DPRK', name_ko: '북한', lat: 39.0, lon: 125.7, dataKey: 'dprk' },
-                { iso3: 'KEN', name_en: 'Kenya', name_ko: '케냐', lat: -1.3, lon: 36.8, dataKey: 'kenya' },
-                { iso3: 'ETH', name_en: 'Ethiopia', name_ko: '에티오피아', lat: 9.0, lon: 38.7, dataKey: 'ethiopia' },
-                { iso3: 'TZA', name_en: 'Tanzania', name_ko: '탄자니아', lat: -6.2, lon: 35.7, dataKey: 'tanzania' },
-                { iso3: 'MWI', name_en: 'Malawi', name_ko: '말라위', lat: -13.9, lon: 33.8, dataKey: 'malawi' },
-                { iso3: 'NER', name_en: 'Niger', name_ko: '니제르', lat: 13.5, lon: 2.1, dataKey: 'niger' },
-                { iso3: 'USA', name_en: 'USA', name_ko: '미국', lat: 38.9, lon: -77.0, dataKey: 'usa' },
-                { iso3: 'TUR', name_en: 'Turkey', name_ko: '터키', lat: 39.9, lon: 32.9, dataKey: 'turkey' }
+                { iso3: 'KOR', name_en: 'Korea', name_ko: '??쒕?援?, lat: 37.5, lon: 127.0, dataKey: 'korea' },
+                { iso3: 'BGD', name_en: 'Bangladesh', name_ko: '諛⑷??쇰뜲??, lat: 23.8, lon: 90.4, dataKey: 'bangladesh' },
+                { iso3: 'NPL', name_en: 'Nepal', name_ko: '?ㅽ뙏', lat: 27.7, lon: 85.3, dataKey: 'nepal' },
+                { iso3: 'MMR', name_en: 'Myanmar', name_ko: '誘몄?留?, lat: 16.8, lon: 96.2, dataKey: 'myanmar' },
+                { iso3: 'VNM', name_en: 'Vietnam', name_ko: '踰좏듃??, lat: 21.0, lon: 105.8, dataKey: 'vietnam' },
+                { iso3: 'LKA', name_en: 'Sri Lanka', name_ko: '?ㅻ━?묒뭅', lat: 6.9, lon: 79.9, dataKey: 'sri-lanka' },
+                { iso3: 'KHM', name_en: 'Cambodia', name_ko: '罹꾨낫?붿븘', lat: 11.6, lon: 104.9, dataKey: 'cambodia' },
+                { iso3: 'PHL', name_en: 'Philippines', name_ko: '?꾨━?', lat: 14.6, lon: 121.0, dataKey: 'philippines' },
+                { iso3: 'IDN', name_en: 'Indonesia', name_ko: '?몃룄?ㅼ떆??, lat: -6.2, lon: 106.8, dataKey: 'indonesia' },
+                { iso3: 'MNG', name_en: 'Mongolia', name_ko: '紐쎄낏', lat: 47.9, lon: 106.9, dataKey: 'mongolia' },
+                { iso3: 'TJK', name_en: 'Tajikistan', name_ko: '?吏?ㅼ뒪??, lat: 38.5, lon: 68.8, dataKey: 'tajikistan' },
+                { iso3: 'PRK', name_en: 'DPRK', name_ko: '遺곹븳', lat: 39.0, lon: 125.7, dataKey: 'dprk' },
+                { iso3: 'KEN', name_en: 'Kenya', name_ko: '耳??, lat: -1.3, lon: 36.8, dataKey: 'kenya' },
+                { iso3: 'ETH', name_en: 'Ethiopia', name_ko: '?먰떚?ㅽ뵾??, lat: 9.0, lon: 38.7, dataKey: 'ethiopia' },
+                { iso3: 'TZA', name_en: 'Tanzania', name_ko: '?꾩옄?덉븘', lat: -6.2, lon: 35.7, dataKey: 'tanzania' },
+                { iso3: 'MWI', name_en: 'Malawi', name_ko: '留먮씪??, lat: -13.9, lon: 33.8, dataKey: 'malawi' },
+                { iso3: 'NER', name_en: 'Niger', name_ko: '?덉젣瑜?, lat: 13.5, lon: 2.1, dataKey: 'niger' },
+                { iso3: 'USA', name_en: 'USA', name_ko: '誘멸뎅', lat: 38.9, lon: -77.0, dataKey: 'usa' },
+                { iso3: 'TUR', name_en: 'Turkey', name_ko: '?고궎', lat: 39.9, lon: 32.9, dataKey: 'turkey' }
             ];
-            console.log(`📍 Countries data loaded: ${goodpeopleCountries.length} countries`);
+            console.log(`?뱧 Countries data loaded: ${goodpeopleCountries.length} countries`);
         
-            // 커스텀 빨간 마커 아이콘
+            // 而ㅼ뒪? 鍮④컙 留덉빱 ?꾩씠肄?
             const redIcon = L.divIcon({
                 className: 'custom-marker',
                 html: '<div style="background-color: #FD6925; width: 16px; height: 16px; border-radius: 50%; border: 3px solid white; box-shadow: 0 2px 8px rgba(0,0,0,0.3);"></div>',
                 iconSize: [16, 16],
                 iconAnchor: [8, 8]
             });
-            console.log('✅ Custom marker icon created');
+            console.log('??Custom marker icon created');
         
             const infoPanel = document.getElementById('countryInfoPanel');
             const closeBtn = document.getElementById('closePanel');
         
-            // 각 국가에 마커 추가
+            // 媛?援????留덉빱 異붽?
             let markerCount = 0;
             goodpeopleCountries.forEach(country => {
                 const marker = L.marker([country.lat, country.lon], { icon: redIcon }).addTo(map);
                 markerCount++;
             
-            // 툴팁 추가 (호버 시 국가명)
+            // ?댄똻 異붽? (?몃쾭 ??援??紐?
             marker.bindTooltip(country.name_en, {
                 permanent: false,
                 direction: 'top',
                 offset: [0, -10]
             });
             
-            // 클릭 이벤트
+            // ?대┃ ?대깽??
             marker.on('click', function() {
                 const data = countryData[country.dataKey];
                 
                 if (data) {
-                    // 패널 내용 업데이트
+                    // ?⑤꼸 ?댁슜 ?낅뜲?댄듃
                     let content = `
                         <div class="country-info-header">
                             <h2>${data.name}</h2>
-                            <p class="country-region">${data.region} • Operational since ${data.since}</p>
+                            <p class="country-region">${data.region} ??Operational since ${data.since}</p>
                         </div>
                         <div class="country-info-body">
                             <p class="country-description">${data.description}</p>
@@ -1484,38 +1599,63 @@
                 }
             });
         });
-        console.log(`✅ ${markerCount} markers added to map`);
+        console.log(`??${markerCount} markers added to map`);
         
-        // 패널 닫기 버튼
+        // ?⑤꼸 ?リ린 踰꾪듉
         if (closeBtn) {
             closeBtn.addEventListener('click', function() {
                 infoPanel.classList.remove('active');
             });
-            console.log('✅ Close button event listener added');
+            console.log('??Close button event listener added');
         }
         
-        // 패널 외부 클릭 시 닫기
+        // ?⑤꼸 ?몃? ?대┃ ???リ린
         if (infoPanel) {
             infoPanel.addEventListener('click', function(e) {
                 if (e.target === this) {
                     this.classList.remove('active');
                 }
             });
-            console.log('✅ Panel outside click listener added');
+            console.log('??Panel outside click listener added');
         }
         
-        console.log('🎉 Map initialization complete!');
+        console.log('?럦 Map initialization complete!');
         
         } catch (error) {
-            console.error('❌ Error initializing map:', error);
+            console.error('??Error initializing map:', error);
         }
     });
     </script>
 
+    <script>
+    (function () {
+        const header = document.querySelector('.header');
+        const logo = document.querySelector('.nav-logo .logo-image');
+        const hero = document.querySelector('.about-sub-hero');
+        if (!header || !logo || !hero) return;
+
+        const lightLogo = 'images/goodpeople-usa-logo-white.png';
+        const darkLogo = 'images/goodpeople-usa-logo.png';
+
+        const syncHeader = function () {
+            const triggerY = Math.max(80, hero.offsetHeight - 140);
+            const useSolid = window.scrollY > triggerY;
+            header.classList.toggle('hero-solid', useSolid);
+            logo.src = useSolid ? darkLogo : lightLogo;
+        };
+
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        window.addEventListener('resize', syncHeader);
+    })();
+    </script>
+
     <!-- i18n Script -->
-    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/i18n.js?v=2.9.4" defer></script>
     
     <!-- Main JavaScript -->
     <script src="js/main.js"></script>
 </body>
 </html>
+
+

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -57,21 +57,77 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
     <style>
-        /* HEADER - Always show with white background and dark text */
-        .header {
-            background-color: #FFFFFF !important;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        /* About hero mode: transparent header over image, solid header after scroll */
+        body.about-hero-page {
+            padding-top: 0;
+        }
+
+        body.about-hero-page .header {
+            background-color: transparent !important;
+            box-shadow: none !important;
         }
         
-        .header .nav-menu a {
+        body.about-hero-page .header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+        
+        body.about-hero-page .header .nav-menu a:hover,
+        body.about-hero-page .header .nav-menu a.active {
+            color: #FFFFFF !important;
+            background-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        body.about-hero-page .header .lang-selector {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.about-hero-page .header .lang-selector:hover {
+            background-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.about-hero-page .header .nav-toggle span {
+            background: #FFFFFF !important;
+        }
+        body.about-hero-page .header .dropdown-menu a {
             color: #004263 !important;
             text-shadow: none !important;
         }
-        
-        .header .nav-menu a:hover,
-        .header .nav-menu a.active {
+
+        body.about-hero-page .header .dropdown-menu a:hover,
+        body.about-hero-page .header .dropdown-menu a.active {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+
+        body.about-hero-page .header.hero-solid {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-menu a:hover,
+        body.about-hero-page .header.hero-solid .nav-menu a.active {
             color: #FD6925 !important;
             background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .lang-selector {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.about-hero-page .header.hero-solid .lang-selector:hover {
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.about-hero-page .header.hero-solid .nav-toggle span {
+            background: #004263 !important;
         }
         
         /* DROPDOWN MENU FIX */
@@ -89,6 +145,65 @@
         .dropdown-menu a:hover {
             color: #FD6925 !important;
             background-color: #F9F6F6 !important;
+        }
+
+        .about-sub-hero {
+            position: relative;
+            min-height: clamp(420px, 58vh, 620px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 180px 0 90px !important;
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.28) 40%, rgba(0, 0, 0, 0.34) 100%),
+                url('images/b0_1.png?v=202602261439') center center / cover no-repeat !important;
+        }
+
+        .about-sub-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .about-sub-hero h1,
+        .about-sub-hero .page-title {
+            color: #FFFFFF !important;
+            font-size: clamp(2.2rem, 4.8vw, 4.2rem) !important;
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
+            margin-bottom: 16px !important;
+        }
+
+        .about-sub-hero .subtitle,
+        .about-sub-hero .page-subtitle {
+            color: rgba(255, 255, 255, 0.96) !important;
+            font-size: clamp(1rem, 1.9vw, 1.45rem) !important;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+            margin: 0 auto !important;
+            max-width: 900px;
+        }
+
+        @media (max-width: 968px) {
+            body.about-hero-page .header .nav-menu a {
+                color: #004263 !important;
+                text-shadow: none !important;
+            }
+
+            body.about-hero-page .header .nav-menu a:hover,
+            body.about-hero-page .header .nav-menu a.active {
+                color: #FD6925 !important;
+                background-color: rgba(253, 105, 37, 0.1) !important;
+            }
+
+            body.about-hero-page .header.hero-solid .nav-menu a {
+                color: #004263 !important;
+            }
+
+            .about-sub-hero {
+                min-height: 390px;
+                padding: 145px 0 70px !important;
+                background-position: center center !important;
+            }
         }
         
         .financial-section {
@@ -173,13 +288,13 @@
         }
     </style>
 </head>
-<body>
+<body class="about-hero-page">
     <!-- Header / Navigation -->
     <header class="header">
         <nav class="nav-container">
             <div class="nav-logo">
                 <a href="index.html">
-                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                    <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="logo-image">
                 </a>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -219,7 +334,7 @@
                     </button>
                     <ul class="lang-dropdown">
                         <li><a href="#" class="lang-option" data-lang="en">English</a></li>
-                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">?쒓뎅??/a></li>
                     </ul>
                 </li>
                 <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
@@ -228,7 +343,7 @@
     </header>
 
     <!-- Page Header -->
-    <section class="page-header">
+    <section class="page-header about-sub-hero">
         <div class="container">
             <h1 class="page-title" data-i18n="financial.hero.title">Financial Accountability</h1>
             <p class="page-subtitle" data-i18n="financial.hero.subtitle">Maintaining the highest standards of financial transparency and responsible stewardship</p>
@@ -289,7 +404,7 @@
                 <h3><i class="fas fa-globe"></i> Korean Financial Information</h3>
                 <p>Good People International USA operates as part of the Good People International network. For Korean language financial information and detailed audit reports:</p>
                 <a href="https://goodpeople.or.kr/kor/goodpeople/management__true.html" target="_blank" rel="noopener" class="btn-korea">
-                    <i class="fas fa-language"></i> 재정 보고서 보기 (한국어)
+                    <i class="fas fa-language"></i> ?ъ젙 蹂닿퀬??蹂닿린 (?쒓뎅??
                 </a>
             </div>
 
@@ -322,21 +437,10 @@
                     <div class="footer-logo">
                         <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="footer-logo-image">
                     </div>
-                    <p class="footer-description">
+                    <p class="footer-description" data-i18n="footer.description">
                         Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
                     </p>
-                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site">Good People International KOREA</a>
-                    <div class="footer-social">
-                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
-                            <img src="images/social-youtube-icon.png" alt="YouTube" />
-                        </a>
-                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
-                            <img src="images/social-facebook-icon.png" alt="Facebook" />
-                        </a>
-                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
-                            <img src="images/social-instagram-icon.png" alt="Instagram" />
-                        </a>
-                    </div>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
                 </div>
                 <div class="footer-column">
                     <h4 data-i18n="footer.quickLinks">Quick Links</h4>
@@ -352,20 +456,56 @@
                         <li><i class="fas fa-envelope"></i> info@goodpeopleusa.org</li>
                         <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">7927 Jones Branch Dr. Ste 3125, McLean, VA 22102</span></li>
                     </ul>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@goodpeoplei" target="_blank" rel="noopener" aria-label="YouTube">
+                            <img src="images/social-youtube-icon.png" alt="YouTube" />
+                        </a>
+                        <a href="https://www.facebook.com/GPInternational" target="_blank" rel="noopener" aria-label="Facebook">
+                            <img src="images/social-facebook-icon.png" alt="Facebook" />
+                        </a>
+                        <a href="https://www.instagram.com/goodpeoplei/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="images/social-instagram-icon.png" alt="Instagram" />
+                        </a>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Good People International USA. All rights reserved.</p>
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
                 <div class="footer-legal">
-                    <a href="privacy-policy.html">Privacy Policy</a>
-                    <a href="terms-of-service.html">Terms of Service</a>
+                    <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
                 </div>
             </div>
         </div>
     </footer>
 
+    <script>
+    (function () {
+        const header = document.querySelector('.header');
+        const logo = document.querySelector('.nav-logo .logo-image');
+        const hero = document.querySelector('.about-sub-hero');
+        if (!header || !logo || !hero) return;
+
+        const lightLogo = 'images/goodpeople-usa-logo-white.png';
+        const darkLogo = 'images/goodpeople-usa-logo.png';
+
+        const syncHeader = function () {
+            const triggerY = Math.max(80, hero.offsetHeight - 140);
+            const useSolid = window.scrollY > triggerY;
+            header.classList.toggle('hero-solid', useSolid);
+            logo.src = useSolid ? darkLogo : lightLogo;
+        };
+
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        window.addEventListener('resize', syncHeader);
+    })();
+    </script>
+
     <!-- i18n Script -->
-    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/i18n.js?v=2.9.4" defer></script>
     <script src="js/main.js" defer></script>
 </body>
 </html>
+
+

@@ -1706,9 +1706,15 @@ section {
 
 .approach-diagram {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--spacing-lg);
     margin-top: var(--spacing-lg);
+}
+
+@media (max-width: 968px) {
+    .approach-diagram {
+        grid-template-columns: 1fr;
+    }
 }
 
 .approach-item {
@@ -2012,6 +2018,17 @@ section {
 .load-more {
     text-align: center;
     margin-top: var(--spacing-xl);
+}
+
+/* Stories page: ensure the load-more button text is visible on light background */
+.stories-grid-section .load-more .btn-secondary {
+    color: #FD6925;
+    border-color: #FD6925;
+}
+
+.stories-grid-section .load-more .btn-secondary:hover {
+    background-color: #FD6925;
+    color: #FFFFFF;
 }
 
 /* ===== Newsletter Section ===== */

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -331,15 +331,159 @@
                 padding: 20px;
             }
         }
+            /* Menu Hero Mode */
+        body.menu-hero-page {
+            padding-top: 0;
+        }
+
+        body.menu-what-page {
+            --menu-hero-image: url('images/001.png?v=202602261439');
+        }
+
+        body.menu-stories-page {
+            --menu-hero-image: url('images/aa0.png?v=202602261439');
+        }
+
+        body.menu-hero-page .header {
+            background-color: transparent !important;
+            box-shadow: none !important;
+        }
+
+        body.menu-hero-page .header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.menu-hero-page .header .nav-menu a:hover,
+        body.menu-hero-page .header .nav-menu a.active {
+            color: #FFFFFF !important;
+            background-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        body.menu-hero-page .header .lang-selector {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.menu-hero-page .header .lang-selector:hover {
+            background-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.menu-hero-page .header .nav-toggle span {
+            background: #FFFFFF !important;
+        }
+        body.menu-hero-page .header .dropdown-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header .dropdown-menu a:hover,
+        body.menu-hero-page .header .dropdown-menu a.active {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+
+        body.menu-hero-page .header.hero-solid {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-menu a:hover,
+        body.menu-hero-page .header.hero-solid .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .lang-selector {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .lang-selector:hover {
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-toggle span {
+            background: #004263 !important;
+        }
+
+        .menu-hero-banner {
+            position: relative;
+            min-height: clamp(420px, 58vh, 620px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 180px 0 90px !important;
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.28) 40%, rgba(0, 0, 0, 0.34) 100%),
+                var(--menu-hero-image) center center / cover no-repeat !important;
+        }
+
+        .menu-hero-banner .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        body.menu-hero-page .menu-hero-banner .program-hero-icon {
+            display: none;
+        }
+
+        body.menu-hero-page .menu-hero-banner h1,
+        body.menu-hero-page .menu-hero-banner .page-title {
+            color: #FFFFFF !important;
+            font-size: clamp(2rem, 4.2vw, 3.6rem) !important;
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
+            margin-bottom: 16px !important;
+        }
+
+        body.menu-hero-page .menu-hero-banner .page-subtitle,
+        body.menu-hero-page .menu-hero-banner .subtitle,
+        body.menu-hero-page .menu-hero-banner .intro-text {
+            color: rgba(255, 255, 255, 0.96) !important;
+            font-size: clamp(1rem, 1.9vw, 1.35rem) !important;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+            max-width: 900px !important;
+            margin: 0 auto !important;
+        }
+
+        @media (max-width: 968px) {
+            body.menu-hero-page .header .nav-menu a {
+                color: #004263 !important;
+                text-shadow: none !important;
+            }
+
+            body.menu-hero-page .header .nav-menu a:hover,
+            body.menu-hero-page .header .nav-menu a.active {
+                color: #FD6925 !important;
+                background-color: rgba(253, 105, 37, 0.1) !important;
+            }
+
+            body.menu-hero-page .header.hero-solid .nav-menu a {
+                color: #004263 !important;
+            }
+
+            .menu-hero-banner {
+                min-height: 390px;
+                padding: 145px 0 70px !important;
+                background-position: center center !important;
+            }
+        }
     </style>
 </head>
-<body>
+<body class="menu-hero-page menu-what-page">
     <!-- Header / Navigation -->
     <header class="header">
         <nav class="nav-container">
             <div class="nav-logo">
                 <a href="index.html">
-                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                    <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="logo-image">
                 </a>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -379,7 +523,7 @@
                     </button>
                     <ul class="lang-dropdown">
                         <li><a href="#" class="lang-option" data-lang="en">English</a></li>
-                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">?쒓뎅??/a></li>
                     </ul>
                 </li>
                 <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
@@ -388,7 +532,7 @@
     </header>
 
     <!-- Program Hero -->
-    <section class="program-hero">
+    <section class="program-hero menu-hero-banner">
         <div class="container">
             <div class="program-hero-icon">
                 <i class="fas fa-hands-helping"></i>
@@ -444,11 +588,11 @@
                     <img src="images/goodpeople-earthquake-relief.jpg" alt="Turkey Earthquake Relief 2023 - Emergency aid distribution" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
                 </div>
                 <div class="project-card-content">
-                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.emergency.turkey.location">Türkiye (Turkey)</span></span>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.emergency.turkey.location">T체rkiye (Turkey)</span></span>
                     <h3 data-i18n="program.emergency.turkey.title">Earthquake Relief & Reconstruction</h3>
                     <p><strong data-i18n="program.emergency.turkey.crisis">Crisis:</strong> <span data-i18n="program.emergency.turkey.crisis.text">February 2023 devastating earthquake (7.8 magnitude)</span></p>
                     <p><strong data-i18n="program.emergency.turkey.beneficiaries">Beneficiaries:</strong> <span data-i18n="program.emergency.turkey.beneficiaries.text">Over 8,000 families in affected regions</span></p>
-                    <p><strong data-i18n="program.emergency.turkey.locations">Locations:</strong> <span data-i18n="program.emergency.turkey.locations.text">Kahramanmaraş, Hatay, Adıyaman, and surrounding provinces</span></p>
+                    <p><strong data-i18n="program.emergency.turkey.locations">Locations:</strong> <span data-i18n="program.emergency.turkey.locations.text">Kahramanmara힊, Hatay, Ad캇yaman, and surrounding provinces</span></p>
                     <p><strong data-i18n="program.emergency.turkey.response">Response:</strong></p>
                     <ul style="margin-left: 20px; line-height: 1.8;">
                         <li data-i18n="program.emergency.turkey.comp1"><strong>Immediate Relief Phase:</strong> Emergency supplies, food, water, and temporary shelter for affected families</li>
@@ -591,71 +735,71 @@
             <!-- Myanmar Earthquake -->
             <div class="project-card">
                 <div class="project-card-content">
-                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Myanmar</span>
-                    <h3>Largest Earthquake Emergency Response</h3>
-                    <p><strong>Crisis:</strong> Myanmar's most powerful earthquake affecting vulnerable communities</p>
-                    <p><strong>Response:</strong></p>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.emergency.myanmarEq.location">Myanmar</span></span>
+                    <h3 data-i18n="program.emergency.myanmarEq.title">Largest Earthquake Emergency Response</h3>
+                    <p><strong data-i18n="program.emergency.myanmarEq.crisis">Crisis:</strong> <span data-i18n="program.emergency.myanmarEq.crisis.text">Myanmar's most powerful earthquake affecting vulnerable communities</span></p>
+                    <p><strong data-i18n="program.emergency.myanmarEq.response">Response:</strong></p>
                     <ul style="margin-left: 20px; line-height: 1.8;">
-                        <li><strong>Emergency Shelter:</strong> Tarpaulins and emergency shelter materials for families who lost homes</li>
-                        <li><strong>Food & Water Distribution:</strong> Essential food packages and clean water</li>
-                        <li><strong>Medical Assistance:</strong> First aid supplies and medical care for injured survivors</li>
-                        <li><strong>Trauma Support:</strong> Psychological first aid for earthquake-affected families, especially children</li>
+                        <li><strong data-i18n="program.emergency.myanmarEq.comp1">Emergency Shelter:</strong> <span data-i18n="program.emergency.myanmarEq.comp1.text">Tarpaulins and emergency shelter materials for families who lost homes</span></li>
+                        <li><strong data-i18n="program.emergency.myanmarEq.comp2">Food & Water Distribution:</strong> <span data-i18n="program.emergency.myanmarEq.comp2.text">Essential food packages and clean water</span></li>
+                        <li><strong data-i18n="program.emergency.myanmarEq.comp3">Medical Assistance:</strong> <span data-i18n="program.emergency.myanmarEq.comp3.text">First aid supplies and medical care for injured survivors</span></li>
+                        <li><strong data-i18n="program.emergency.myanmarEq.comp4">Trauma Support:</strong> <span data-i18n="program.emergency.myanmarEq.comp4.text">Psychological first aid for earthquake-affected families, especially children</span></li>
                     </ul>
-                    <p><strong>Impact:</strong> Rapid emergency response provided life-saving assistance to communities affected by Myanmar's largest earthquake, addressing immediate survival needs and trauma.</p>
-                    <p><strong>Status:</strong> Completed</p>
+                    <p><strong data-i18n="program.emergency.myanmarEq.impact">Impact:</strong> <span data-i18n="program.emergency.myanmarEq.impact.text">Rapid emergency response provided life-saving assistance to communities affected by Myanmar's largest earthquake, addressing immediate survival needs and trauma.</span></p>
+                    <p><strong data-i18n="program.emergency.myanmarEq.status">Status:</strong> <span data-i18n="program.emergency.myanmarEq.status.text">Completed</span></p>
                 </div>
             </div>
 
             <!-- Madagascar Rice Support -->
             <div class="project-card">
                 <div class="project-card-content">
-                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Madagascar</span>
-                    <h3>Emergency Rice Distribution - Southern Region Food Crisis</h3>
-                    <p><strong>Crisis:</strong> Severe drought and food insecurity threatening lives in southern Madagascar</p>
-                    <p><strong>Response:</strong></p>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.emergency.madagascarFood.location">Madagascar</span></span>
+                    <h3 data-i18n="program.emergency.madagascarFood.title">Emergency Rice Distribution - Southern Region Food Crisis</h3>
+                    <p><strong data-i18n="program.emergency.madagascarFood.crisis">Crisis:</strong> <span data-i18n="program.emergency.madagascarFood.crisis.text">Severe drought and food insecurity threatening lives in southern Madagascar</span></p>
+                    <p><strong data-i18n="program.emergency.madagascarFood.response">Response:</strong></p>
                     <ul style="margin-left: 20px; line-height: 1.8;">
-                        <li><strong>Emergency Rice Distribution:</strong> Essential rice supplies for food-insecure households</li>
-                        <li><strong>Nutrition Support:</strong> Supplementary foods for malnourished children and pregnant women</li>
-                        <li><strong>Livelihood Protection:</strong> Support to maintain basic livelihoods during crisis</li>
+                        <li><strong data-i18n="program.emergency.madagascarFood.comp1">Emergency Rice Distribution:</strong> <span data-i18n="program.emergency.madagascarFood.comp1.text">Essential rice supplies for food-insecure households</span></li>
+                        <li><strong data-i18n="program.emergency.madagascarFood.comp2">Nutrition Support:</strong> <span data-i18n="program.emergency.madagascarFood.comp2.text">Supplementary foods for malnourished children and pregnant women</span></li>
+                        <li><strong data-i18n="program.emergency.madagascarFood.comp3">Livelihood Protection:</strong> <span data-i18n="program.emergency.madagascarFood.comp3.text">Support to maintain basic livelihoods during crisis</span></li>
                     </ul>
-                    <p><strong>Impact:</strong> Emergency food assistance provided "a miracle like the baobab tree" to drought-affected communities, preventing starvation and maintaining hope during severe crisis.</p>
-                    <p><strong>Status:</strong> Completed</p>
+                    <p><strong data-i18n="program.emergency.madagascarFood.impact">Impact:</strong> <span data-i18n="program.emergency.madagascarFood.impact.text">Emergency food assistance provided "a miracle like the baobab tree" to drought-affected communities, preventing starvation and maintaining hope during severe crisis.</span></p>
+                    <p><strong data-i18n="program.emergency.madagascarFood.status">Status:</strong> <span data-i18n="program.emergency.madagascarFood.status.text">Completed</span></p>
                 </div>
             </div>
 
             <!-- Flood Relief -->
             <div class="project-card">
                 <div class="project-card-content">
-                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Bangladesh</span>
-                    <h3>Monsoon Flood Emergency Response</h3>
-                    <p><strong>Crisis:</strong> Annual monsoon flooding affecting vulnerable communities</p>
-                    <p><strong>Response:</strong></p>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.emergency.bangladeshFlood.location">Bangladesh</span></span>
+                    <h3 data-i18n="program.emergency.bangladeshFlood.title">Monsoon Flood Emergency Response</h3>
+                    <p><strong data-i18n="program.emergency.bangladeshFlood.crisis">Crisis:</strong> <span data-i18n="program.emergency.bangladeshFlood.crisis.text">Annual monsoon flooding affecting vulnerable communities</span></p>
+                    <p><strong data-i18n="program.emergency.bangladeshFlood.response">Response:</strong></p>
                     <ul style="margin-left: 20px; line-height: 1.8;">
-                        <li><strong>Emergency Food Distribution:</strong> Rice, lentils, and essential food packages for isolated communities</li>
-                        <li><strong>Clean Water Supply:</strong> Water purification tablets and temporary water systems</li>
-                        <li><strong>Hygiene Kits:</strong> Preventing disease outbreak with sanitation supplies</li>
-                        <li><strong>Temporary Shelter:</strong> Tarpaulins, blankets, and emergency shelter materials</li>
-                        <li><strong>Livelihood Recovery:</strong> Seeds, tools, and support to restart farming after floods recede</li>
+                        <li><strong data-i18n="program.emergency.bangladeshFlood.comp1">Emergency Food Distribution:</strong> <span data-i18n="program.emergency.bangladeshFlood.comp1.text">Rice, lentils, and essential food packages for isolated communities</span></li>
+                        <li><strong data-i18n="program.emergency.bangladeshFlood.comp2">Clean Water Supply:</strong> <span data-i18n="program.emergency.bangladeshFlood.comp2.text">Water purification tablets and temporary water systems</span></li>
+                        <li><strong data-i18n="program.emergency.bangladeshFlood.comp3">Hygiene Kits:</strong> <span data-i18n="program.emergency.bangladeshFlood.comp3.text">Preventing disease outbreak with sanitation supplies</span></li>
+                        <li><strong data-i18n="program.emergency.bangladeshFlood.comp4">Temporary Shelter:</strong> <span data-i18n="program.emergency.bangladeshFlood.comp4.text">Tarpaulins, blankets, and emergency shelter materials</span></li>
+                        <li><strong data-i18n="program.emergency.bangladeshFlood.comp5">Livelihood Recovery:</strong> <span data-i18n="program.emergency.bangladeshFlood.comp5.text">Seeds, tools, and support to restart farming after floods recede</span></li>
                     </ul>
-                    <p><strong>Impact:</strong> Rapid response teams reach affected areas within 48 hours, providing life-saving assistance to over 10,000 families annually.</p>
+                    <p><strong data-i18n="program.emergency.bangladeshFlood.impact">Impact:</strong> <span data-i18n="program.emergency.bangladeshFlood.impact.text">Rapid response teams reach affected areas within 48 hours, providing life-saving assistance to over 10,000 families annually.</span></p>
                 </div>
             </div>
 
             <!-- Myanmar Crisis -->
             <div class="project-card">
                 <div class="project-card-content">
-                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Myanmar Border Areas</span>
-                    <h3>Humanitarian Aid for Displaced Populations</h3>
-                    <p><strong>Crisis:</strong> Ongoing conflict and displacement</p>
-                    <p><strong>Response:</strong></p>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="program.emergency.myanmarBorder.location">Myanmar Border Areas</span></span>
+                    <h3 data-i18n="program.emergency.myanmarBorder.title">Humanitarian Aid for Displaced Populations</h3>
+                    <p><strong data-i18n="program.emergency.myanmarBorder.crisis">Crisis:</strong> <span data-i18n="program.emergency.myanmarBorder.crisis.text">Ongoing conflict and displacement</span></p>
+                    <p><strong data-i18n="program.emergency.myanmarBorder.response">Response:</strong></p>
                     <ul style="margin-left: 20px; line-height: 1.8;">
-                        <li><strong>Emergency Food Aid:</strong> Monthly food rations for displaced families</li>
-                        <li><strong>Medical Care:</strong> Basic healthcare and medicines in underserved areas</li>
-                        <li><strong>Protection Support:</strong> Safe spaces and services for vulnerable populations</li>
-                        <li><strong>Education Continuity:</strong> Temporary learning spaces for displaced children</li>
-                        <li><strong>Cash Assistance:</strong> Emergency cash grants for urgent needs</li>
+                        <li><strong data-i18n="program.emergency.myanmarBorder.comp1">Emergency Food Aid:</strong> <span data-i18n="program.emergency.myanmarBorder.comp1.text">Monthly food rations for displaced families</span></li>
+                        <li><strong data-i18n="program.emergency.myanmarBorder.comp2">Medical Care:</strong> <span data-i18n="program.emergency.myanmarBorder.comp2.text">Basic healthcare and medicines in underserved areas</span></li>
+                        <li><strong data-i18n="program.emergency.myanmarBorder.comp3">Protection Support:</strong> <span data-i18n="program.emergency.myanmarBorder.comp3.text">Safe spaces and services for vulnerable populations</span></li>
+                        <li><strong data-i18n="program.emergency.myanmarBorder.comp4">Education Continuity:</strong> <span data-i18n="program.emergency.myanmarBorder.comp4.text">Temporary learning spaces for displaced children</span></li>
+                        <li><strong data-i18n="program.emergency.myanmarBorder.comp5">Cash Assistance:</strong> <span data-i18n="program.emergency.myanmarBorder.comp5.text">Emergency cash grants for urgent needs</span></li>
                     </ul>
-                    <p><strong>Impact:</strong> Ongoing support reaching 3,000+ displaced families with essential services and protection.</p>
+                    <p><strong data-i18n="program.emergency.myanmarBorder.impact">Impact:</strong> <span data-i18n="program.emergency.myanmarBorder.impact.text">Ongoing support reaching 3,000+ displaced families with essential services and protection.</span></p>
                 </div>
             </div>
         </div>
@@ -664,12 +808,12 @@
     <!-- Overseas Humanitarian Aid Program -->
     <section class="section humanitarian-aid-section">
         <div class="container">
-            <h2 class="section-title">Overseas Humanitarian Aid Program</h2>
-            <p class="section-subtitle">Responding to global emergencies since 2016</p>
+            <h2 class="section-title" data-i18n="program.emergency.overseas.title">Overseas Humanitarian Aid Program</h2>
+            <p class="section-subtitle" data-i18n="program.emergency.overseas.subtitle">Responding to global emergencies since 2016</p>
             
             <div class="humanitarian-aid-content">
                 <div class="humanitarian-aid-text">
-                    <p>We prepare for unpredictable disasters by mobilizing human and material resources to quickly respond and strive for early recovery to secure the survival rights of victims or refugees and facilitating their swift return to daily life. Post-disaster, we implement long-term restoration and reconstruction projects and offer emotional and psychological support to help local communities regain self-reliance and recovery.</p>
+                    <p data-i18n="program.emergency.overseas.text">We prepare for unpredictable disasters by mobilizing human and material resources to quickly respond and strive for early recovery to secure the survival rights of victims or refugees and facilitating their swift return to daily life. Post-disaster, we implement long-term restoration and reconstruction projects and offer emotional and psychological support to help local communities regain self-reliance and recovery.</p>
                 </div>
                 
                 <div class="humanitarian-aid-timeline">
@@ -682,33 +826,33 @@
     <!-- Our Approach -->
     <section class="section" style="background-color: #F8F9FA;">
         <div class="container">
-            <h2 class="section-title">Our Emergency Response Approach</h2>
-            <p class="section-subtitle">Rapid, effective, and dignified humanitarian assistance</p>
+            <h2 class="section-title" data-i18n="program.emergency.approach.title">Our Emergency Response Approach</h2>
+            <p class="section-subtitle" data-i18n="program.emergency.approach.subtitle">Rapid, effective, and dignified humanitarian assistance</p>
             
             <div class="approach-grid">
                 <div class="approach-item">
-                    <h4><i class="fas fa-bolt"></i> Rapid Deployment</h4>
-                    <p>Pre-positioned supplies and trained rapid response teams deploy within 48 hours of disaster, delivering immediate life-saving assistance.</p>
+                    <h4><i class="fas fa-bolt"></i> <span data-i18n="program.emergency.approach.rapid.title">Rapid Deployment</span></h4>
+                    <p data-i18n="program.emergency.approach.rapid.desc">Pre-positioned supplies and trained rapid response teams deploy within 48 hours of disaster, delivering immediate life-saving assistance.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-hands-helping"></i> Needs-Based Response</h4>
-                    <p>Comprehensive assessments identify specific needs, ensuring aid packages address the most critical gaps for affected populations.</p>
+                    <h4><i class="fas fa-hands-helping"></i> <span data-i18n="program.emergency.approach.needs.title">Needs-Based Response</span></h4>
+                    <p data-i18n="program.emergency.approach.needs.desc">Comprehensive assessments identify specific needs, ensuring aid packages address the most critical gaps for affected populations.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-people-carry"></i> Local Partnerships</h4>
-                    <p>Collaborating with local organizations and communities ensures culturally appropriate aid and builds local capacity for resilience.</p>
+                    <h4><i class="fas fa-people-carry"></i> <span data-i18n="program.emergency.approach.local.title">Local Partnerships</span></h4>
+                    <p data-i18n="program.emergency.approach.local.desc">Collaborating with local organizations and communities ensures culturally appropriate aid and builds local capacity for resilience.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-heartbeat"></i> Comprehensive Care</h4>
-                    <p>Beyond immediate needs, we provide medical care, psychosocial support, and protection services for holistic recovery.</p>
+                    <h4><i class="fas fa-heartbeat"></i> <span data-i18n="program.emergency.approach.comprehensive.title">Comprehensive Care</span></h4>
+                    <p data-i18n="program.emergency.approach.comprehensive.desc">Beyond immediate needs, we provide medical care, psychosocial support, and protection services for holistic recovery.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-home"></i> Recovery & Reconstruction</h4>
-                    <p>Long-term commitment to help communities rebuild stronger, with disaster-resistant infrastructure and renewed livelihoods.</p>
+                    <h4><i class="fas fa-home"></i> <span data-i18n="program.emergency.approach.recovery.title">Recovery & Reconstruction</span></h4>
+                    <p data-i18n="program.emergency.approach.recovery.desc">Long-term commitment to help communities rebuild stronger, with disaster-resistant infrastructure and renewed livelihoods.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-chart-line"></i> Accountability & Transparency</h4>
-                    <p>Regular reporting, community feedback mechanisms, and efficient use of resources ensure donor trust and effective impact.</p>
+                    <h4><i class="fas fa-chart-line"></i> <span data-i18n="program.emergency.approach.accountability.title">Accountability & Transparency</span></h4>
+                    <p data-i18n="program.emergency.approach.accountability.desc">Regular reporting, community feedback mechanisms, and efficient use of resources ensure donor trust and effective impact.</p>
                 </div>
             </div>
         </div>
@@ -718,11 +862,11 @@
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Support Education Programs</h2>
-                <p>Your donation can provide a child with education, nutrition, and hope for a brighter future.</p>
+                <h2 data-i18n="program.emergency.cta.title">Support Emergency Relief Programs</h2>
+                <p data-i18n="program.emergency.cta.text">Your donation helps us provide rapid, life-saving assistance to families affected by disasters.</p>
                 <div class="cta-buttons">
-                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
-                    <a href="programs.html" class="btn btn-secondary" style="color: #fff;">View All Programs</a>
+                    <a href="donate.html" class="btn btn-primary" data-i18n="btn.donate">Donate Now</a>
+                    <a href="programs.html" class="btn btn-secondary" data-i18n="btn.viewPrograms">View All Programs</a>
                 </div>
             </div>
         </div>
@@ -739,7 +883,7 @@
                     <p class="footer-description" data-i18n="footer.description">
                         Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
                     </p>
-                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaSite">Good People International KOREA</a>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
                 </div>
                 <div class="footer-column">
                     <h4 data-i18n="footer.quickLinks">Quick Links</h4>
@@ -769,7 +913,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p><span data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</span></p>
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
                 <div class="footer-legal">
                     <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
                     <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
@@ -778,8 +922,34 @@
         </div>
     </footer>
 
+    <script>
+    (function () {
+        const header = document.querySelector('.header');
+        const logo = document.querySelector('.nav-logo .logo-image');
+        const hero = document.querySelector('.menu-hero-banner');
+        if (!header || !logo || !hero) return;
+
+        const lightLogo = 'images/goodpeople-usa-logo-white.png';
+        const darkLogo = 'images/goodpeople-usa-logo.png';
+
+        const syncHeader = function () {
+            const triggerY = Math.max(80, hero.offsetHeight - 140);
+            const useSolid = window.scrollY > triggerY;
+            header.classList.toggle('hero-solid', useSolid);
+            logo.src = useSolid ? darkLogo : lightLogo;
+        };
+
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        window.addEventListener('resize', syncHeader);
+    })();
+    </script>
     <!-- i18n Script -->
-    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/i18n.js?v=2.9.4" defer></script>
     <script src="js/main.js" defer></script>
 </body>
 </html>
+
+
+
+

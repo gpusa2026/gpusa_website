@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -244,15 +244,159 @@
                 margin-bottom: 30px;
             }
         }
+            /* Menu Hero Mode */
+        body.menu-hero-page {
+            padding-top: 0;
+        }
+
+        body.menu-what-page {
+            --menu-hero-image: url('images/001.png?v=202602261439');
+        }
+
+        body.menu-stories-page {
+            --menu-hero-image: url('images/aa0.png?v=202602261439');
+        }
+
+        body.menu-hero-page .header {
+            background-color: transparent !important;
+            box-shadow: none !important;
+        }
+
+        body.menu-hero-page .header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.menu-hero-page .header .nav-menu a:hover,
+        body.menu-hero-page .header .nav-menu a.active {
+            color: #FFFFFF !important;
+            background-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        body.menu-hero-page .header .lang-selector {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.menu-hero-page .header .lang-selector:hover {
+            background-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.menu-hero-page .header .nav-toggle span {
+            background: #FFFFFF !important;
+        }
+        body.menu-hero-page .header .dropdown-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header .dropdown-menu a:hover,
+        body.menu-hero-page .header .dropdown-menu a.active {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+
+        body.menu-hero-page .header.hero-solid {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-menu a:hover,
+        body.menu-hero-page .header.hero-solid .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .lang-selector {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .lang-selector:hover {
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-toggle span {
+            background: #004263 !important;
+        }
+
+        .menu-hero-banner {
+            position: relative;
+            min-height: clamp(420px, 58vh, 620px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 180px 0 90px !important;
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.28) 40%, rgba(0, 0, 0, 0.34) 100%),
+                var(--menu-hero-image) center center / cover no-repeat !important;
+        }
+
+        .menu-hero-banner .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        body.menu-hero-page .menu-hero-banner .program-hero-icon {
+            display: none;
+        }
+
+        body.menu-hero-page .menu-hero-banner h1,
+        body.menu-hero-page .menu-hero-banner .page-title {
+            color: #FFFFFF !important;
+            font-size: clamp(2rem, 4.2vw, 3.6rem) !important;
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
+            margin-bottom: 16px !important;
+        }
+
+        body.menu-hero-page .menu-hero-banner .page-subtitle,
+        body.menu-hero-page .menu-hero-banner .subtitle,
+        body.menu-hero-page .menu-hero-banner .intro-text {
+            color: rgba(255, 255, 255, 0.96) !important;
+            font-size: clamp(1rem, 1.9vw, 1.35rem) !important;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+            max-width: 900px !important;
+            margin: 0 auto !important;
+        }
+
+        @media (max-width: 968px) {
+            body.menu-hero-page .header .nav-menu a {
+                color: #004263 !important;
+                text-shadow: none !important;
+            }
+
+            body.menu-hero-page .header .nav-menu a:hover,
+            body.menu-hero-page .header .nav-menu a.active {
+                color: #FD6925 !important;
+                background-color: rgba(253, 105, 37, 0.1) !important;
+            }
+
+            body.menu-hero-page .header.hero-solid .nav-menu a {
+                color: #004263 !important;
+            }
+
+            .menu-hero-banner {
+                min-height: 390px;
+                padding: 145px 0 70px !important;
+                background-position: center center !important;
+            }
+        }
     </style>
 </head>
-<body>
+<body class="menu-hero-page menu-what-page">
     <!-- Header / Navigation -->
     <header class="header">
         <nav class="nav-container">
             <div class="nav-logo">
                 <a href="index.html">
-                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                    <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="logo-image">
                 </a>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -292,7 +436,7 @@
                     </button>
                     <ul class="lang-dropdown">
                         <li><a href="#" class="lang-option" data-lang="en">English</a></li>
-                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">?쒓뎅??/a></li>
                     </ul>
                 </li>
                 <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
@@ -301,7 +445,7 @@
     </header>
 
     <!-- Program Hero -->
-    <section class="program-hero">
+    <section class="program-hero menu-hero-banner">
         <div class="container">
             <div class="program-hero-icon">
                 <i class="fas fa-hands-helping"></i>
@@ -410,12 +554,12 @@
                     </ul>
                     <p><strong data-i18n="program.community.kenya.impact">Impact:</strong></p>
                     <ul style="margin-left: 20px; line-height: 1.8;">
-                        <li data-i18n="program.community.kenya.impact1">✅ <strong>+35% farming efficiency increase</strong> through improved techniques and equipment</li>
-                        <li data-i18n="program.community.kenya.impact2">✅ Sustainable income generation for vulnerable rural households</li>
-                        <li data-i18n="program.community.kenya.impact3">✅ Cash crop diversification reducing poverty and food insecurity</li>
-                        <li data-i18n="program.community.kenya.impact4">✅ Strengthened agricultural value chains benefiting entire communities</li>
+                        <li data-i18n="program.community.kenya.impact1">??<strong>+35% farming efficiency increase</strong> through improved techniques and equipment</li>
+                        <li data-i18n="program.community.kenya.impact2">??Sustainable income generation for vulnerable rural households</li>
+                        <li data-i18n="program.community.kenya.impact3">??Cash crop diversification reducing poverty and food insecurity</li>
+                        <li data-i18n="program.community.kenya.impact4">??Strengthened agricultural value chains benefiting entire communities</li>
                     </ul>
-                    <p><strong data-i18n="program.community.kenya.status">Status:</strong> <span data-i18n="program.community.kenya.status.text">Ongoing</span> • <strong data-i18n="program.community.kenya.partnership">Partnership:</strong> <span data-i18n="program.community.kenya.partnership.text">KOICA</span></p>
+                    <p><strong data-i18n="program.community.kenya.status">Status:</strong> <span data-i18n="program.community.kenya.status.text">Ongoing</span> ??<strong data-i18n="program.community.kenya.partnership">Partnership:</strong> <span data-i18n="program.community.kenya.partnership.text">KOICA</span></p>
                 </div>
             </div>
 
@@ -470,7 +614,7 @@
                         <li data-i18n="program.community.ethiopia.comp4"><strong>Community Dialogue:</strong> Facilitating inter-group dialogue and reconciliation initiatives</li>
                     </ul>
                     <p><strong data-i18n="program.community.ethiopia.impact">Impact:</strong> <span data-i18n="program.community.ethiopia.impact.text">Empowered youth become peace ambassadors in their communities, reducing inter-group tensions and creating pathways for social cohesion and sustainable development.</span></p>
-                    <p><strong data-i18n="program.community.ethiopia.status">Status:</strong> <span data-i18n="program.community.ethiopia.status.text">Ongoing</span> • <strong data-i18n="program.community.ethiopia.partnership">Partnership:</strong> <span data-i18n="program.community.ethiopia.partnership.text">KOICA</span></p>
+                    <p><strong data-i18n="program.community.ethiopia.status">Status:</strong> <span data-i18n="program.community.ethiopia.status.text">Ongoing</span> ??<strong data-i18n="program.community.ethiopia.partnership">Partnership:</strong> <span data-i18n="program.community.ethiopia.partnership.text">KOICA</span></p>
                 </div>
             </div>
         </div>
@@ -479,33 +623,33 @@
     <!-- Our Approach -->
     <section class="section" style="background-color: #F8F9FA;">
         <div class="container">
-            <h2 class="section-title">Our Community Development Approach</h2>
-            <p class="section-subtitle">Comprehensive strategies for sustainable community empowerment</p>
+            <h2 class="section-title" data-i18n="program.community.approach.title">Our Community Development Approach</h2>
+            <p class="section-subtitle" data-i18n="program.community.approach.subtitle">Comprehensive strategies for sustainable community empowerment</p>
             
             <div class="approach-grid">
                 <div class="approach-item">
-                    <h4><i class="fas fa-seedling"></i> Participatory Planning</h4>
-                    <p>Communities identify their own needs and priorities, ensuring programs are locally relevant and owned.</p>
+                    <h4><i class="fas fa-seedling"></i> <span data-i18n="program.community.approach.participatory.title">Participatory Planning</span></h4>
+                    <p data-i18n="program.community.approach.participatory.desc">Communities identify their own needs and priorities, ensuring programs are locally relevant and owned.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-coins"></i> Economic Empowerment</h4>
-                    <p>Training and resources to generate income, save money, and build financial resilience for families.</p>
+                    <h4><i class="fas fa-coins"></i> <span data-i18n="program.community.approach.economic.title">Economic Empowerment</span></h4>
+                    <p data-i18n="program.community.approach.economic.desc">Training and resources to generate income, save money, and build financial resilience for families.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-tools"></i> Skills Development</h4>
-                    <p>Vocational training in marketable skills that create employment and self-employment opportunities.</p>
+                    <h4><i class="fas fa-tools"></i> <span data-i18n="program.community.approach.skills.title">Skills Development</span></h4>
+                    <p data-i18n="program.community.approach.skills.desc">Vocational training in marketable skills that create employment and self-employment opportunities.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-building"></i> Infrastructure Development</h4>
-                    <p>Physical structures like community centers, roads, and energy systems that enable development.</p>
+                    <h4><i class="fas fa-building"></i> <span data-i18n="program.community.approach.infrastructure.title">Infrastructure Development</span></h4>
+                    <p data-i18n="program.community.approach.infrastructure.desc">Physical structures like community centers, roads, and energy systems that enable development.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-user-tie"></i> Leadership & Governance</h4>
-                    <p>Strengthening local leadership, democratic processes, and transparent resource management.</p>
+                    <h4><i class="fas fa-user-tie"></i> <span data-i18n="program.community.approach.leadership.title">Leadership & Governance</span></h4>
+                    <p data-i18n="program.community.approach.leadership.desc">Strengthening local leadership, democratic processes, and transparent resource management.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-sync-alt"></i> Sustainability Focus</h4>
-                    <p>Programs designed for long-term continuation by communities themselves after external support ends.</p>
+                    <h4><i class="fas fa-sync-alt"></i> <span data-i18n="program.community.approach.sustainability.title">Sustainability Focus</span></h4>
+                    <p data-i18n="program.community.approach.sustainability.desc">Programs designed for long-term continuation by communities themselves after external support ends.</p>
                 </div>
             </div>
         </div>
@@ -515,11 +659,11 @@
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Support Community Development</h2>
-                <p>Your donation helps communities build sustainable livelihoods and create lasting change from within.</p>
+                <h2 data-i18n="program.community.cta.title">Support Community Development</h2>
+                <p data-i18n="program.community.cta.text">Your donation helps communities build sustainable livelihoods and create lasting change from within.</p>
                 <div class="cta-buttons">
-                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
-                    <a href="programs.html" class="btn btn-secondary" style="color: #fff;">View All Programs</a>
+                    <a href="donate.html" class="btn btn-primary" data-i18n="btn.donate">Donate Now</a>
+                    <a href="programs.html" class="btn btn-secondary" data-i18n="btn.viewPrograms">View All Programs</a>
                 </div>
             </div>
         </div>
@@ -536,7 +680,7 @@
                     <p class="footer-description" data-i18n="footer.description">
                         Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
                     </p>
-                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaSite">Good People International KOREA</a>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
                 </div>
                 <div class="footer-column">
                     <h4 data-i18n="footer.quickLinks">Quick Links</h4>
@@ -566,7 +710,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p><span data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</span></p>
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
                 <div class="footer-legal">
                     <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
                     <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
@@ -575,8 +719,34 @@
         </div>
     </footer>
 
+    <script>
+    (function () {
+        const header = document.querySelector('.header');
+        const logo = document.querySelector('.nav-logo .logo-image');
+        const hero = document.querySelector('.menu-hero-banner');
+        if (!header || !logo || !hero) return;
+
+        const lightLogo = 'images/goodpeople-usa-logo-white.png';
+        const darkLogo = 'images/goodpeople-usa-logo.png';
+
+        const syncHeader = function () {
+            const triggerY = Math.max(80, hero.offsetHeight - 140);
+            const useSolid = window.scrollY > triggerY;
+            header.classList.toggle('hero-solid', useSolid);
+            logo.src = useSolid ? darkLogo : lightLogo;
+        };
+
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        window.addEventListener('resize', syncHeader);
+    })();
+    </script>
     <!-- i18n Script -->
-    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/i18n.js?v=2.9.4" defer></script>
     <script src="js/main.js" defer></script>
 </body>
 </html>
+
+
+
+

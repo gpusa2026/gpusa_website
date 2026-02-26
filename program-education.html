@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -244,15 +244,159 @@
                 margin-bottom: 30px;
             }
         }
+            /* Menu Hero Mode */
+        body.menu-hero-page {
+            padding-top: 0;
+        }
+
+        body.menu-what-page {
+            --menu-hero-image: url('images/001.png?v=202602261439');
+        }
+
+        body.menu-stories-page {
+            --menu-hero-image: url('images/aa0.png?v=202602261439');
+        }
+
+        body.menu-hero-page .header {
+            background-color: transparent !important;
+            box-shadow: none !important;
+        }
+
+        body.menu-hero-page .header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.menu-hero-page .header .nav-menu a:hover,
+        body.menu-hero-page .header .nav-menu a.active {
+            color: #FFFFFF !important;
+            background-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        body.menu-hero-page .header .lang-selector {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.menu-hero-page .header .lang-selector:hover {
+            background-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.menu-hero-page .header .nav-toggle span {
+            background: #FFFFFF !important;
+        }
+        body.menu-hero-page .header .dropdown-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header .dropdown-menu a:hover,
+        body.menu-hero-page .header .dropdown-menu a.active {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+
+        body.menu-hero-page .header.hero-solid {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-menu a:hover,
+        body.menu-hero-page .header.hero-solid .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .lang-selector {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .lang-selector:hover {
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-toggle span {
+            background: #004263 !important;
+        }
+
+        .menu-hero-banner {
+            position: relative;
+            min-height: clamp(420px, 58vh, 620px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 180px 0 90px !important;
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.28) 40%, rgba(0, 0, 0, 0.34) 100%),
+                var(--menu-hero-image) center center / cover no-repeat !important;
+        }
+
+        .menu-hero-banner .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        body.menu-hero-page .menu-hero-banner .program-hero-icon {
+            display: none;
+        }
+
+        body.menu-hero-page .menu-hero-banner h1,
+        body.menu-hero-page .menu-hero-banner .page-title {
+            color: #FFFFFF !important;
+            font-size: clamp(2rem, 4.2vw, 3.6rem) !important;
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
+            margin-bottom: 16px !important;
+        }
+
+        body.menu-hero-page .menu-hero-banner .page-subtitle,
+        body.menu-hero-page .menu-hero-banner .subtitle,
+        body.menu-hero-page .menu-hero-banner .intro-text {
+            color: rgba(255, 255, 255, 0.96) !important;
+            font-size: clamp(1rem, 1.9vw, 1.35rem) !important;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+            max-width: 900px !important;
+            margin: 0 auto !important;
+        }
+
+        @media (max-width: 968px) {
+            body.menu-hero-page .header .nav-menu a {
+                color: #004263 !important;
+                text-shadow: none !important;
+            }
+
+            body.menu-hero-page .header .nav-menu a:hover,
+            body.menu-hero-page .header .nav-menu a.active {
+                color: #FD6925 !important;
+                background-color: rgba(253, 105, 37, 0.1) !important;
+            }
+
+            body.menu-hero-page .header.hero-solid .nav-menu a {
+                color: #004263 !important;
+            }
+
+            .menu-hero-banner {
+                min-height: 390px;
+                padding: 145px 0 70px !important;
+                background-position: center center !important;
+            }
+        }
     </style>
 </head>
-<body>
+<body class="menu-hero-page menu-what-page">
     <!-- Header / Navigation -->
     <header class="header">
         <nav class="nav-container">
             <div class="nav-logo">
                 <a href="index.html">
-                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                    <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="logo-image">
                 </a>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -292,7 +436,7 @@
                     </button>
                     <ul class="lang-dropdown">
                         <li><a href="#" class="lang-option" data-lang="en">English</a></li>
-                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">?쒓뎅??/a></li>
                     </ul>
                 </li>
                 <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
@@ -301,7 +445,7 @@
     </header>
 
     <!-- Program Hero -->
-    <section class="program-hero">
+    <section class="program-hero menu-hero-banner">
         <div class="container">
             <div class="program-hero-icon">
                 <i class="fas fa-graduation-cap"></i>
@@ -341,7 +485,7 @@
             <h2 class="section-title" data-i18n="program.education.video.title">Education in Action</h2>
             <p class="section-subtitle" data-i18n="program.education.video.subtitle">See our education programs making a difference in Kenya and Tanzania</p>
             <div class="video-container">
-                <iframe src="https://www.youtube.com/embed/uRIXBGL9eLI" title="스물다섯 굿피플이 케냐와 탄자니아에 전한 진심 Ep.1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/uRIXBGL9eLI" title="?ㅻЪ?ㅼ꽢 援욱뵾?뚯씠 耳?먯? ?꾩옄?덉븘???꾪븳 吏꾩떖 Ep.1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
     </section>
@@ -581,33 +725,33 @@
     <!-- Our Approach -->
     <section class="section" style="background-color: #F8F9FA;">
         <div class="container">
-            <h2 class="section-title">Our Education Approach</h2>
-            <p class="section-subtitle">Comprehensive strategies for sustainable educational impact</p>
+            <h2 class="section-title" data-i18n="program.education.approach.title">Our Education Approach</h2>
+            <p class="section-subtitle" data-i18n="program.education.approach.subtitle">Comprehensive strategies for sustainable educational impact</p>
             
             <div class="approach-grid">
                 <div class="approach-item">
-                    <h4><i class="fas fa-chalkboard-teacher"></i> Quality Teaching</h4>
-                    <p>Trained educators deliver curricula that meet local and international standards while addressing community-specific needs.</p>
+                    <h4><i class="fas fa-chalkboard-teacher"></i> <span data-i18n="program.education.approach.quality.title">Quality Teaching</span></h4>
+                    <p data-i18n="program.education.approach.quality.desc">Trained educators deliver curricula that meet local and international standards while addressing community-specific needs.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-book-reader"></i> Holistic Learning</h4>
-                    <p>Beyond academics, we provide character education, life skills, and values training for well-rounded development.</p>
+                    <h4><i class="fas fa-book-reader"></i> <span data-i18n="program.education.approach.holistic.title">Holistic Learning</span></h4>
+                    <p data-i18n="program.education.approach.holistic.desc">Beyond academics, we provide character education, life skills, and values training for well-rounded development.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-users"></i> Community Partnership</h4>
-                    <p>We engage parents, local leaders, and communities to create a supportive ecosystem for children's education.</p>
+                    <h4><i class="fas fa-users"></i> <span data-i18n="program.education.approach.community.title">Community Partnership</span></h4>
+                    <p data-i18n="program.education.approach.community.desc">We engage parents, local leaders, and communities to create a supportive ecosystem for children's education.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-apple-alt"></i> Nutrition Support</h4>
-                    <p>Recognizing that hungry children cannot learn, we provide meals and nutrition programs alongside education.</p>
+                    <h4><i class="fas fa-apple-alt"></i> <span data-i18n="program.education.approach.nutrition.title">Nutrition Support</span></h4>
+                    <p data-i18n="program.education.approach.nutrition.desc">Recognizing that hungry children cannot learn, we provide meals and nutrition programs alongside education.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-shield-alt"></i> Child Protection</h4>
-                    <p>Safe learning environments with protection measures against exploitation, abuse, and harmful practices.</p>
+                    <h4><i class="fas fa-shield-alt"></i> <span data-i18n="program.education.approach.protection.title">Child Protection</span></h4>
+                    <p data-i18n="program.education.approach.protection.desc">Safe learning environments with protection measures against exploitation, abuse, and harmful practices.</p>
                 </div>
                 <div class="approach-item">
-                    <h4><i class="fas fa-chart-line"></i> Monitoring & Evaluation</h4>
-                    <p>Regular assessment of student progress, program effectiveness, and long-term educational outcomes.</p>
+                    <h4><i class="fas fa-chart-line"></i> <span data-i18n="program.education.approach.evaluation.title">Monitoring & Evaluation</span></h4>
+                    <p data-i18n="program.education.approach.evaluation.desc">Regular assessment of student progress, program effectiveness, and long-term educational outcomes.</p>
                 </div>
             </div>
         </div>
@@ -617,11 +761,11 @@
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Support Education Programs</h2>
-                <p>Your donation can provide a child with education, nutrition, and hope for a brighter future.</p>
+                <h2 data-i18n="program.education.cta.title">Support Education Programs</h2>
+                <p data-i18n="program.education.cta.text">Your donation can provide a child with education, nutrition, and hope for a brighter future.</p>
                 <div class="cta-buttons">
-                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
-                    <a href="programs.html" class="btn btn-secondary" style="color: #fff;">View All Programs</a>
+                    <a href="donate.html" class="btn btn-primary" data-i18n="btn.donate">Donate Now</a>
+                    <a href="programs.html" class="btn btn-secondary" data-i18n="btn.viewPrograms">View All Programs</a>
                 </div>
             </div>
         </div>
@@ -638,7 +782,7 @@
                     <p class="footer-description" data-i18n="footer.description">
                         Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
                     </p>
-                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaSite">Good People International KOREA</a>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
                 </div>
                 <div class="footer-column">
                     <h4 data-i18n="footer.quickLinks">Quick Links</h4>
@@ -668,7 +812,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p><span data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</span></p>
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
                 <div class="footer-legal">
                     <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
                     <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
@@ -677,8 +821,34 @@
         </div>
     </footer>
 
+    <script>
+    (function () {
+        const header = document.querySelector('.header');
+        const logo = document.querySelector('.nav-logo .logo-image');
+        const hero = document.querySelector('.menu-hero-banner');
+        if (!header || !logo || !hero) return;
+
+        const lightLogo = 'images/goodpeople-usa-logo-white.png';
+        const darkLogo = 'images/goodpeople-usa-logo.png';
+
+        const syncHeader = function () {
+            const triggerY = Math.max(80, hero.offsetHeight - 140);
+            const useSolid = window.scrollY > triggerY;
+            header.classList.toggle('hero-solid', useSolid);
+            logo.src = useSolid ? darkLogo : lightLogo;
+        };
+
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        window.addEventListener('resize', syncHeader);
+    })();
+    </script>
     <!-- i18n Script -->
-    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/i18n.js?v=2.9.4" defer></script>
     <script src="js/main.js" defer></script>
 </body>
 </html>
+
+
+
+

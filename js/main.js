@@ -463,9 +463,10 @@ document.addEventListener('DOMContentLoaded', function() {
     // Dynamic Copyright Year
     // ==========================================
     const copyrightYear = document.querySelector('.footer-bottom p');
-    if (copyrightYear) {
+    // Do not override translated footer text when i18n is active.
+    if (copyrightYear && !copyrightYear.hasAttribute('data-i18n')) {
         const currentYear = new Date().getFullYear();
-        copyrightYear.textContent = `© ${currentYear} Good People International USA. All rights reserved.`;
+        copyrightYear.innerHTML = '&copy; ' + currentYear + ' Good People International USA. All rights reserved.';
     }
     
     

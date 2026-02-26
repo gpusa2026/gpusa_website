@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -214,7 +214,7 @@
         
         /* Vertical line */
         .timeline::before {
-            content: '';
+            content: ';
             position: absolute;
             left: 50%;
             transform: translateX(-50%);
@@ -365,15 +365,159 @@
                 font-size: 0.95rem;
             }
         }
+            /* Menu Hero Mode */
+        body.menu-hero-page {
+            padding-top: 0;
+        }
+
+        body.menu-what-page {
+            --menu-hero-image: url('images/001.png?v=202602261439');
+        }
+
+        body.menu-stories-page {
+            --menu-hero-image: url('images/aa0.png?v=202602261439');
+        }
+
+        body.menu-hero-page .header {
+            background-color: transparent !important;
+            box-shadow: none !important;
+        }
+
+        body.menu-hero-page .header .nav-menu a {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.menu-hero-page .header .nav-menu a:hover,
+        body.menu-hero-page .header .nav-menu a.active {
+            color: #FFFFFF !important;
+            background-color: rgba(255, 255, 255, 0.18) !important;
+        }
+
+        body.menu-hero-page .header .lang-selector {
+            color: #FFFFFF !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+        }
+
+        body.menu-hero-page .header .lang-selector:hover {
+            background-color: rgba(255, 255, 255, 0.14) !important;
+        }
+
+        body.menu-hero-page .header .nav-toggle span {
+            background: #FFFFFF !important;
+        }
+        body.menu-hero-page .header .dropdown-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header .dropdown-menu a:hover,
+        body.menu-hero-page .header .dropdown-menu a.active {
+            color: #FD6925 !important;
+            background-color: #F9F6F6 !important;
+        }
+
+        body.menu-hero-page .header.hero-solid {
+            background-color: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-menu a {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-menu a:hover,
+        body.menu-hero-page .header.hero-solid .nav-menu a.active {
+            color: #FD6925 !important;
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .lang-selector {
+            color: #004263 !important;
+            text-shadow: none !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .lang-selector:hover {
+            background-color: rgba(253, 105, 37, 0.1) !important;
+        }
+
+        body.menu-hero-page .header.hero-solid .nav-toggle span {
+            background: #004263 !important;
+        }
+
+        .menu-hero-banner {
+            position: relative;
+            min-height: clamp(420px, 58vh, 620px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 180px 0 90px !important;
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.28) 40%, rgba(0, 0, 0, 0.34) 100%),
+                var(--menu-hero-image) center center / cover no-repeat !important;
+        }
+
+        .menu-hero-banner .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        body.menu-hero-page .menu-hero-banner .program-hero-icon {
+            display: none;
+        }
+
+        body.menu-hero-page .menu-hero-banner h1,
+        body.menu-hero-page .menu-hero-banner .page-title {
+            color: #FFFFFF !important;
+            font-size: clamp(2rem, 4.2vw, 3.6rem) !important;
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.35);
+            margin-bottom: 16px !important;
+        }
+
+        body.menu-hero-page .menu-hero-banner .page-subtitle,
+        body.menu-hero-page .menu-hero-banner .subtitle,
+        body.menu-hero-page .menu-hero-banner .intro-text {
+            color: rgba(255, 255, 255, 0.96) !important;
+            font-size: clamp(1rem, 1.9vw, 1.35rem) !important;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+            max-width: 900px !important;
+            margin: 0 auto !important;
+        }
+
+        @media (max-width: 968px) {
+            body.menu-hero-page .header .nav-menu a {
+                color: #004263 !important;
+                text-shadow: none !important;
+            }
+
+            body.menu-hero-page .header .nav-menu a:hover,
+            body.menu-hero-page .header .nav-menu a.active {
+                color: #FD6925 !important;
+                background-color: rgba(253, 105, 37, 0.1) !important;
+            }
+
+            body.menu-hero-page .header.hero-solid .nav-menu a {
+                color: #004263 !important;
+            }
+
+            .menu-hero-banner {
+                min-height: 390px;
+                padding: 145px 0 70px !important;
+                background-position: center center !important;
+            }
+        }
     </style>
 </head>
-<body>
+<body class="menu-hero-page menu-what-page">
     <!-- Header / Navigation -->
     <header class="header">
         <nav class="nav-container">
             <div class="nav-logo">
                 <a href="index.html">
-                    <img src="images/goodpeople-usa-logo.png" alt="Good People International USA" class="logo-image">
+                    <img src="images/goodpeople-usa-logo-white.png" alt="Good People International USA" class="logo-image">
                 </a>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -413,7 +557,7 @@
                     </button>
                     <ul class="lang-dropdown">
                         <li><a href="#" class="lang-option" data-lang="en">English</a></li>
-                        <li><a href="#" class="lang-option" data-lang="ko">한국어</a></li>
+                        <li><a href="#" class="lang-option" data-lang="ko">?쒓뎅??/a></li>
                     </ul>
                 </li>
                 <li><a href="donate.html" class="nav-cta donate-btn"><img src="images/donate-button-new.png" alt="Donate Now" class="donate-button-image"></a></li>
@@ -422,7 +566,7 @@
     </header>
 
     <!-- Program Hero -->
-    <section class="program-hero">
+    <section class="program-hero menu-hero-banner">
         <div class="container">
             <div class="program-hero-icon">
                 <i class="fas fa-dove"></i>
@@ -460,7 +604,7 @@
     <section class="section" style="padding: 0;">
         <div class="container" style="max-width: 100%; padding: 0;">
             <div style="width: 100%; height: 500px; overflow: hidden;">
-                <img src="images/dprk-children-community.jpg" 
+                <img src="images/dprk-children-community.jpg?v=20260226" 
                      alt="DPRK Humanitarian Support - Children in rural community" 
                      style="width: 100%; height: 100%; object-fit: cover;" 
                      loading="lazy">
@@ -472,7 +616,7 @@
     <section class="section timeline-section">
         <div class="container">
             <h2 class="section-title" data-i18n="program.dprk.history.title">Project for DPRK History</h2>
-            <p class="section-subtitle" data-i18n="program.dprk.history.subtitle">25 years of humanitarian assistance to North Korea (Total Investment: ₩6.1 billion)</p>
+            <p class="section-subtitle" data-i18n="program.dprk.history.subtitle">25 years of humanitarian assistance to North Korea (Total Investment: ??.1 billion)</p>
             
             <div class="timeline">
                 <!-- 1999-2003 -->
@@ -587,7 +731,7 @@
             <div class="approach-grid">
                 <div class="approach-item">
                     <h4><i class="fas fa-balance-scale"></i> <span data-i18n="program.dprk.approach1.title">Humanitarian Principles</span></h4>
-                    <p data-i18n="program.dprk.approach1.text">Guided by humanity, neutrality, impartiality, and independence—ensuring aid reaches those most in need regardless of politics.</p>
+                    <p data-i18n="program.dprk.approach1.text">Guided by humanity, neutrality, impartiality, and independence?봢nsuring aid reaches those most in need regardless of politics.</p>
                 </div>
                 <div class="approach-item">
                     <h4><i class="fas fa-users-cog"></i> <span data-i18n="program.dprk.approach2.title">Needs-Based Programming</span></h4>
@@ -613,11 +757,11 @@
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Support Education Programs</h2>
-                <p>Your donation can provide a child with education, nutrition, and hope for a brighter future.</p>
+                <h2 data-i18n="program.dprk.cta.title">Support DPRK Humanitarian Programs</h2>
+                <p data-i18n="program.dprk.cta.text">Your donation helps provide essential health, nutrition, and humanitarian assistance to vulnerable people in DPRK.</p>
                 <div class="cta-buttons">
-                    <a href="donate.html" class="btn btn-primary">Donate Now</a>
-                    <a href="programs.html" class="btn btn-secondary" style="color: #fff;">View All Programs</a>
+                    <a href="donate.html" class="btn btn-primary" data-i18n="btn.donate">Donate Now</a>
+                    <a href="programs.html" class="btn btn-secondary" data-i18n="btn.viewPrograms">View All Programs</a>
                 </div>
             </div>
         </div>
@@ -634,7 +778,7 @@
                     <p class="footer-description" data-i18n="footer.description">
                         Good People International USA is a registered 501(c)(3) nonprofit organization (EIN/ tax ID number: 88-3600729). All donations are tax deductible in full or in part under IRS regulations.
                     </p>
-                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaSite">Good People International KOREA</a>
+                    <a href="https://goodpeople.or.kr/eng/main/main.html" target="_blank" rel="noopener" class="btn-korea-site" data-i18n="footer.koreaLink">Good People International KOREA</a>
                 </div>
                 <div class="footer-column">
                     <h4 data-i18n="footer.quickLinks">Quick Links</h4>
@@ -664,7 +808,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p><span data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</span></p>
+                <p data-i18n="footer.copyright">&copy; 2026 Good People International USA. All rights reserved.</p>
                 <div class="footer-legal">
                     <a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
                     <a href="terms-of-service.html" data-i18n="footer.terms">Terms of Service</a>
@@ -673,8 +817,34 @@
         </div>
     </footer>
 
+    <script>
+    (function () {
+        const header = document.querySelector('.header');
+        const logo = document.querySelector('.nav-logo .logo-image');
+        const hero = document.querySelector('.menu-hero-banner');
+        if (!header || !logo || !hero) return;
+
+        const lightLogo = 'images/goodpeople-usa-logo-white.png';
+        const darkLogo = 'images/goodpeople-usa-logo.png';
+
+        const syncHeader = function () {
+            const triggerY = Math.max(80, hero.offsetHeight - 140);
+            const useSolid = window.scrollY > triggerY;
+            header.classList.toggle('hero-solid', useSolid);
+            logo.src = useSolid ? darkLogo : lightLogo;
+        };
+
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        window.addEventListener('resize', syncHeader);
+    })();
+    </script>
     <!-- i18n Script -->
-    <script src="js/i18n.js?v=2.9.3" defer></script>
+    <script src="js/i18n.js?v=2.9.4" defer></script>
     <script src="js/main.js" defer></script>
 </body>
 </html>
+
+
+
+
