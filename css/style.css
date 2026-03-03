@@ -4031,3 +4031,82 @@ html {
         height: 40px;
     }
 }
+
+/* ==========================================
+   DESIGN ENHANCEMENTS (2026-03-03)
+   ========================================== */
+
+/* 1. Donate Button Animation (Heartbeat) */
+@keyframes heartbeat {
+    0% { transform: scale(1); filter: drop-shadow(0 2px 6px rgba(253, 105, 37, 0.25)); }
+    50% { transform: scale(1.05); filter: drop-shadow(0 4px 12px rgba(253, 105, 37, 0.5)); }
+    100% { transform: scale(1); filter: drop-shadow(0 2px 6px rgba(253, 105, 37, 0.25)); }
+}
+
+/* Apply to header donate button image */
+.donate-btn .donate-button-image {
+    animation: heartbeat 2s infinite ease-in-out;
+    will-change: transform, filter;
+}
+
+.donate-btn:hover .donate-button-image {
+    animation: none;
+    transform: scale(1.1);
+    filter: drop-shadow(0 6px 16px rgba(253, 105, 37, 0.6));
+}
+
+/* Apply to primary CTA buttons */
+@keyframes heartbeat-btn {
+    0% { transform: scale(1); box-shadow: 0 4px 15px rgba(253, 105, 37, 0.3); }
+    50% { transform: scale(1.03); box-shadow: 0 8px 25px rgba(253, 105, 37, 0.5); }
+    100% { transform: scale(1); box-shadow: 0 4px 15px rgba(253, 105, 37, 0.3); }
+}
+
+.btn-primary {
+    animation: heartbeat-btn 2s infinite ease-in-out;
+}
+
+.btn-primary:hover {
+    animation: none;
+    transform: translateY(-2px) scale(1.03);
+}
+
+/* 2. Card UI Hover Effects (Elevation & Zoom) */
+.program-card, .story-card, .news-card, .video-card {
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), 
+                box-shadow 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.program-card:hover, .story-card:hover, .news-card:hover, .video-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Image Zoom */
+.program-card .program-card-image img, 
+.story-card .story-image img, 
+.news-card .news-card-image img {
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.program-card:hover .program-card-image img, 
+.story-card:hover .story-image img, 
+.news-card:hover .news-card-image img {
+    transform: scale(1.08);
+}
+
+/* 3. Korean Typography Improvements */
+:lang(ko) {
+    word-break: keep-all;
+    font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", var(--font-primary);
+}
+
+:lang(ko) h1, :lang(ko) h2, :lang(ko) h3, :lang(ko) h4 {
+    letter-spacing: -0.03em;
+    line-height: 1.35;
+}
+
+:lang(ko) p {
+    line-height: 1.7;
+    letter-spacing: -0.01em;
+}
