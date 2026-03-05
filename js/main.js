@@ -164,7 +164,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const sliderContainer = document.querySelector('.main-slider');
         if (sliderContainer) {
             sliderContainer.addEventListener('mouseenter', () => clearInterval(slideInterval));
-            sliderContainer.addEventListener('mouseleave', () => slideInterval = setInterval(nextSlide, 7000));
+            sliderContainer.addEventListener('mouseleave', () => resetInterval());
         }
     }
     

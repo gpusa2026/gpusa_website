@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git pull)",
+      "Bash(git fetch --all)",
+      "Bash(git clone https://github.com/gumodolee-lgtm/4th_dimension.git d:/Ai_aigent/4th_dimension)"
+    ]
+  }
+}

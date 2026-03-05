@@ -1,0 +1,734 @@
+/* ============================================================
+   Good People International USA — Design Tokens
+   Version: 1.0 | 2026
+
+   사용법: index.html <head>에 style.css 이전에 로드하세요.
+     <link rel="stylesheet" href="css/design-tokens.css">
+     <link rel="stylesheet" href="css/style.css">
+
+   이 파일은 사이트 전체에서 재사용 가능한
+   컬러 · 타이포 · 여백 · 반경 · 그림자 변수를 정의합니다.
+   ============================================================ */
+
+:root {
+
+  /* --------------------------------------------------
+     COLOR PALETTE (4색 제한)
+     --------------------------------------------------
+     1. Brand Orange  — 주요 CTA, 강조
+     2. Navy          — 제목, 본문 텍스트
+     3. Cream         — 섹션 배경 (밝은)
+     4. White         — 카드, 기본 배경
+  -------------------------------------------------- */
+
+  /* Primary */
+  --c-brand:        #FD6925;   /* 메인 오렌지 */
+  --c-brand-dark:   #D4541A;   /* 호버 / 눌림 상태 */
+  --c-brand-light:  #FEE4D4;   /* 배지, 아이콘 배경 */
+
+  /* Neutral */
+  --c-navy:         #004263;   /* 제목·헤더·링크 */
+  --c-navy-mid:     #2A5C78;   /* 부제목 */
+  --c-text:         #334155;   /* 본문 텍스트 */
+  --c-muted:        #64748B;   /* 부가 텍스트, 날짜 */
+  --c-border:       #E2E8F0;   /* 구분선 */
+  --c-cream:        #F8F5F2;   /* 섹션 배경 */
+  --c-white:        #FFFFFF;
+
+  /* Semantic */
+  --c-overlay:      rgba(0, 28, 48, 0.52); /* 히어로 이미지 위 오버레이 */
+
+  /* --------------------------------------------------
+     TYPOGRAPHY SCALE (유동형 fluid)
+     clamp(최소, 뷰포트비례, 최대)
+  -------------------------------------------------- */
+
+  /* Display — 히어로 H1 */
+  --fs-display:     clamp(2.4rem, 5.5vw, 4rem);
+
+  /* Heading */
+  --fs-h1:          clamp(2rem,   4.5vw, 3rem);
+  --fs-h2:          clamp(1.6rem, 3vw,   2.4rem);
+  --fs-h3:          clamp(1.15rem, 1.8vw, 1.5rem);
+  --fs-h4:          clamp(1rem,   1.4vw, 1.15rem);
+
+  /* Body */
+  --fs-lead:        clamp(1.05rem, 1.5vw, 1.2rem);
+  --fs-body:        1rem;          /* 16px */
+  --fs-sm:          0.875rem;      /* 14px */
+  --fs-xs:          0.75rem;       /* 12px */
+
+  /* Button */
+  --fs-btn:         1rem;
+  --fs-btn-lg:      1.05rem;
+
+  /* Font weights */
+  --fw-normal:      400;
+  --fw-medium:      500;
+  --fw-semibold:    600;
+  --fw-bold:        700;
+  --fw-extrabold:   800;
+
+  /* Line heights */
+  --lh-tight:       1.15;
+  --lh-snug:        1.35;
+  --lh-normal:      1.6;
+  --lh-relaxed:     1.75;
+  --lh-loose:       1.9;
+
+  /* Letter spacing */
+  --ls-tight:       -0.02em;
+  --ls-normal:      0;
+  --ls-wide:        0.04em;
+  --ls-wider:       0.08em;
+
+  /* Font families */
+  --ff-heading:     'Poppins', 'Inter', sans-serif;
+  --ff-body:        'Inter', 'Helvetica Neue', sans-serif;
+
+  /* --------------------------------------------------
+     SPACING SCALE (4px base)
+  -------------------------------------------------- */
+
+  --sp-1:   0.25rem;   /*  4px */
+  --sp-2:   0.5rem;    /*  8px */
+  --sp-3:   0.75rem;   /* 12px */
+  --sp-4:   1rem;      /* 16px */
+  --sp-5:   1.25rem;   /* 20px */
+  --sp-6:   1.5rem;    /* 24px */
+  --sp-8:   2rem;      /* 32px */
+  --sp-10:  2.5rem;    /* 40px */
+  --sp-12:  3rem;      /* 48px */
+  --sp-16:  4rem;      /* 64px */
+  --sp-20:  5rem;      /* 80px */
+  --sp-24:  6rem;      /* 96px */
+
+  /* Section vertical padding (fluid) */
+  --section-py:    clamp(4rem, 8vw, 7rem);
+  --section-py-sm: clamp(2.5rem, 5vw, 4.5rem);
+
+  /* Container */
+  --container-max: 1200px;
+  --container-px:  clamp(1.25rem, 4vw, 3rem);
+
+  /* --------------------------------------------------
+     BORDER RADIUS
+  -------------------------------------------------- */
+
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-pill: 9999px;
+
+  /* --------------------------------------------------
+     SHADOWS (light, subtle)
+     과한 그림자를 줄이고 미묘한 깊이만 유지
+  -------------------------------------------------- */
+
+  --shadow-xs:  0 1px 3px  rgba(0,0,0,0.06);
+  --shadow-sm:  0 2px 8px  rgba(0,0,0,0.08);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.09);
+  --shadow-lg:  0 8px 28px rgba(0,0,0,0.10);
+  --shadow-card: 0 2px 12px rgba(0,66,99,0.08);
+  --shadow-card-hover: 0 6px 24px rgba(0,66,99,0.13);
+
+  /* --------------------------------------------------
+     TRANSITIONS
+  -------------------------------------------------- */
+
+  --ease:        cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out:    cubic-bezier(0, 0, 0.2, 1);
+  --dur-fast:    180ms;
+  --dur-normal:  260ms;
+  --dur-slow:    400ms;
+
+  --transition-base: var(--dur-normal) var(--ease);
+
+  /* --------------------------------------------------
+     Z-INDEX LAYERS
+  -------------------------------------------------- */
+
+  --z-base:    1;
+  --z-above:   10;
+  --z-modal:   100;
+  --z-header:  1000;
+  --z-tooltip: 2000;
+}
+
+/* ============================================================
+   HOMEPAGE-SPECIFIC DESIGN TOKENS
+   홈페이지 섹션별 타겟 스타일
+   ============================================================ */
+
+/* --- Hero Overlay Slider --- */
+.slide-overlay {
+  background: var(--c-overlay) !important;
+}
+
+.slide-subtitle {
+  font-family: var(--ff-body) !important;
+  font-size: var(--fs-sm) !important;
+  font-weight: var(--fw-semibold) !important;
+  letter-spacing: var(--ls-wider) !important;
+  text-transform: uppercase !important;
+  color: rgba(255,255,255,0.85) !important;
+  margin-bottom: var(--sp-4) !important;
+}
+
+.slide-title {
+  font-family: var(--ff-heading) !important;
+  font-size: var(--fs-display) !important;
+  font-weight: var(--fw-extrabold) !important;
+  line-height: var(--lh-tight) !important;
+  letter-spacing: var(--ls-tight) !important;
+  color: var(--c-white) !important;
+  margin-bottom: var(--sp-6) !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.25) !important;
+  max-width: 780px !important;
+}
+
+.slide-text {
+  font-family: var(--ff-body) !important;
+  font-size: var(--fs-lead) !important;
+  line-height: var(--lh-relaxed) !important;
+  color: rgba(255,255,255,0.92) !important;
+  max-width: 640px !important;
+  margin-bottom: var(--sp-10) !important;
+  font-weight: var(--fw-normal) !important;
+}
+
+/* --- Section Common --- */
+.section-title {
+  font-family: var(--ff-heading) !important;
+  font-size: var(--fs-h2) !important;
+  font-weight: var(--fw-bold) !important;
+  letter-spacing: var(--ls-tight) !important;
+  color: var(--c-navy) !important;
+  line-height: var(--lh-snug) !important;
+  margin-bottom: var(--sp-3) !important;
+}
+
+/* Dark-background sections: override section-title / intro to white */
+[class*="dark-bg"] .section-title,
+[class*="dark-bg"] .section-intro,
+.approach-philosophy-section .section-title,
+.approach-philosophy-section .section-intro,
+.home-donate-cta .section-title,
+.home-donate-cta .section-intro {
+  color: var(--c-white) !important;
+}
+
+.section-intro {
+  font-family: var(--ff-body) !important;
+  font-size: var(--fs-lead) !important;
+  line-height: var(--lh-relaxed) !important;
+  color: var(--c-text) !important;
+  max-width: 640px !important;
+  margin: var(--sp-4) auto 0 !important;
+}
+
+.title-underline {
+  width: 48px !important;
+  height: 3px !important;
+  background-color: var(--c-brand) !important;
+  border-radius: var(--radius-pill) !important;
+  margin: var(--sp-4) auto 0 !important;
+}
+
+/* --- Video Showcase --- */
+.video-showcase {
+  padding: var(--section-py) 0 !important;
+  background-color: var(--c-white) !important;
+}
+
+/* --- Quick Stats --- */
+.quick-stats {
+  padding: var(--section-py-sm) 0 !important;
+  background-color: var(--c-cream) !important;
+  border-top: 1px solid var(--c-border) !important;
+  border-bottom: 1px solid var(--c-border) !important;
+}
+
+.stat-box {
+  background-color: var(--c-white) !important;
+  border-radius: var(--radius-lg) !important;
+  border: 1px solid var(--c-border) !important;
+  box-shadow: var(--shadow-card) !important;
+  padding: var(--sp-6) !important;
+  transition: box-shadow var(--transition-base),
+              transform var(--transition-base) !important;
+}
+
+.stat-box:hover {
+  box-shadow: var(--shadow-card-hover) !important;
+  transform: translateY(-4px) !important;
+}
+
+.stat-icon {
+  background: var(--c-brand-light) !important;
+  color: var(--c-brand) !important;
+  font-size: 1.4rem !important;
+}
+
+.stat-number {
+  font-family: var(--ff-heading) !important;
+  font-size: 2rem !important;
+  font-weight: var(--fw-extrabold) !important;
+  color: var(--c-navy) !important;
+  letter-spacing: var(--ls-tight) !important;
+}
+
+.stat-label {
+  font-size: var(--fs-sm) !important;
+  font-weight: var(--fw-medium) !important;
+  color: var(--c-muted) !important;
+}
+
+/* --- Home About --- */
+.home-about {
+  padding: var(--section-py) 0 !important;
+  background-color: var(--c-white) !important;
+}
+
+.lead-text {
+  font-size: var(--fs-lead) !important;
+  line-height: var(--lh-relaxed) !important;
+  color: var(--c-navy) !important;
+  font-weight: var(--fw-medium) !important;
+}
+
+.feature-item {
+  color: var(--c-navy) !important;
+  font-weight: var(--fw-medium) !important;
+  font-size: var(--fs-body) !important;
+}
+
+.feature-item i {
+  color: var(--c-brand) !important;
+}
+
+/* --- Programs Grid --- */
+.home-programs {
+  padding: var(--section-py) 0 !important;
+  background-color: var(--c-cream) !important;
+}
+
+.program-card {
+  background-color: var(--c-white) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-card) !important;
+  border: 1px solid var(--c-border) !important;
+  transition: box-shadow var(--transition-base),
+              transform var(--transition-base) !important;
+  overflow: hidden !important;
+}
+
+.program-card:hover {
+  box-shadow: var(--shadow-card-hover) !important;
+  transform: translateY(-6px) !important;
+}
+
+.program-card-content {
+  padding: var(--sp-8) !important;
+}
+
+.program-card h3 {
+  font-family: var(--ff-heading) !important;
+  font-size: var(--fs-h3) !important;
+  font-weight: var(--fw-bold) !important;
+  color: var(--c-navy) !important;
+  margin-bottom: var(--sp-3) !important;
+  letter-spacing: var(--ls-tight) !important;
+}
+
+.program-card p {
+  font-size: var(--fs-sm) !important;
+  line-height: var(--lh-relaxed) !important;
+  color: var(--c-text) !important;
+  margin-bottom: var(--sp-5) !important;
+}
+
+.program-icon-sm {
+  background: var(--c-brand-light) !important;
+  color: var(--c-brand) !important;
+  border-radius: var(--radius-md) !important;
+  margin-bottom: var(--sp-5) !important;
+  width: 44px !important;
+  height: 44px !important;
+  font-size: 1.15rem !important;
+}
+
+.program-link {
+  font-size: var(--fs-sm) !important;
+  font-weight: var(--fw-semibold) !important;
+  color: var(--c-brand) !important;
+}
+
+.program-link:hover {
+  color: var(--c-brand-dark) !important;
+}
+
+/* --- Latest News --- */
+.home-news {
+  padding: var(--section-py) 0 !important;
+  background-color: var(--c-white) !important;
+}
+
+.news-card {
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-card) !important;
+  border: 1px solid var(--c-border) !important;
+}
+
+.news-card:hover {
+  box-shadow: var(--shadow-card-hover) !important;
+  transform: translateY(-4px) !important;
+}
+
+.news-card-content {
+  padding: var(--sp-6) !important;
+}
+
+.news-card h3 {
+  font-family: var(--ff-heading) !important;
+  font-size: 1.05rem !important;
+  font-weight: var(--fw-bold) !important;
+  line-height: var(--lh-snug) !important;
+  color: var(--c-navy) !important;
+  margin-bottom: var(--sp-3) !important;
+}
+
+.news-card p {
+  font-size: var(--fs-sm) !important;
+  color: var(--c-text) !important;
+  line-height: var(--lh-relaxed) !important;
+}
+
+.news-date {
+  font-size: var(--fs-xs) !important;
+  font-weight: var(--fw-semibold) !important;
+  color: var(--c-muted) !important;
+  letter-spacing: var(--ls-wide) !important;
+  text-transform: uppercase !important;
+  margin-bottom: var(--sp-3) !important;
+}
+
+.news-badge {
+  font-size: var(--fs-xs) !important;
+  font-weight: var(--fw-semibold) !important;
+  letter-spacing: var(--ls-wide) !important;
+}
+
+.read-more {
+  font-size: var(--fs-sm) !important;
+  font-weight: var(--fw-semibold) !important;
+  color: var(--c-brand) !important;
+}
+
+.read-more:hover {
+  color: var(--c-brand-dark) !important;
+}
+
+/* ============================================================
+   DONATE / CTA BANNER
+   시각적으로 확실히 눈에 띄는 후원 섹션
+   ============================================================ */
+
+.home-donate-cta {
+  position: relative;
+  padding: var(--section-py) 0;
+  background-color: var(--c-navy);
+  overflow: hidden;
+  text-align: center;
+}
+
+/* 배경 장식 원 */
+.home-donate-cta::before,
+.home-donate-cta::after {
+  content: '';
+  position: absolute;
+  border-radius: var(--radius-pill);
+  background: rgba(253, 105, 37, 0.12);
+  pointer-events: none;
+}
+
+.home-donate-cta::before {
+  width: 500px;
+  height: 500px;
+  top: -180px;
+  right: -120px;
+}
+
+.home-donate-cta::after {
+  width: 340px;
+  height: 340px;
+  bottom: -120px;
+  left: -80px;
+}
+
+.home-donate-cta .donate-cta-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 var(--container-px);
+}
+
+.home-donate-cta .donate-cta-label {
+  display: inline-block;
+  background: var(--c-brand);
+  color: var(--c-white);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+  padding: var(--sp-2) var(--sp-5);
+  border-radius: var(--radius-pill);
+  margin-bottom: var(--sp-6);
+}
+
+.home-donate-cta .donate-cta-title {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-extrabold);
+  color: var(--c-white);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  margin-bottom: var(--sp-5);
+}
+
+.home-donate-cta .donate-cta-desc {
+  font-family: var(--ff-body);
+  font-size: var(--fs-lead);
+  color: rgba(255, 255, 255, 0.82);
+  line-height: var(--lh-relaxed);
+  margin-bottom: var(--sp-10);
+}
+
+.home-donate-cta .btn-donate-main {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-3);
+  background: var(--c-brand);
+  color: var(--c-white);
+  font-family: var(--ff-body);
+  font-size: var(--fs-btn-lg);
+  font-weight: var(--fw-semibold);
+  padding: var(--sp-5) var(--sp-12);
+  border-radius: var(--radius-pill);
+  text-decoration: none;
+  transition: background var(--transition-base),
+              transform var(--transition-base),
+              box-shadow var(--transition-base);
+  box-shadow: 0 4px 20px rgba(253, 105, 37, 0.40);
+  letter-spacing: var(--ls-wide);
+}
+
+.home-donate-cta .btn-donate-main:hover {
+  background: var(--c-brand-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(253, 105, 37, 0.50);
+}
+
+.home-donate-cta .donate-cta-trust {
+  margin-top: var(--sp-6);
+  font-size: var(--fs-xs);
+  color: rgba(255,255,255,0.5);
+  letter-spacing: var(--ls-wide);
+}
+
+/* ============================================================
+   HERO PRIMARY CTA BUTTON
+   히어로 섹션 메인 CTA — 진한 오렌지 + 흰 텍스트
+   ============================================================ */
+
+.slide-cta-wrap {
+  margin-top: var(--sp-2);
+}
+
+.btn-hero-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-3);
+  background: var(--c-brand);
+  color: var(--c-white);
+  font-family: var(--ff-body);
+  font-size: var(--fs-btn-lg);
+  font-weight: var(--fw-semibold);
+  padding: var(--sp-4) var(--sp-10);
+  border-radius: var(--radius-pill);
+  text-decoration: none;
+  letter-spacing: var(--ls-wide);
+  transition: background var(--transition-base),
+              transform var(--transition-base),
+              box-shadow var(--transition-base);
+  box-shadow: 0 4px 20px rgba(253, 105, 37, 0.45);
+}
+
+.btn-hero-primary:hover {
+  background: var(--c-brand-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(253, 105, 37, 0.55);
+  color: var(--c-white);
+}
+
+@media (max-width: 600px) {
+  .btn-hero-primary {
+    width: 100%;
+    justify-content: center;
+    padding: var(--sp-4) var(--sp-6);
+  }
+}
+
+/* ============================================================
+   BUTTON OVERRIDES (design-token 기준)
+   ============================================================ */
+
+.btn {
+  font-family: var(--ff-body) !important;
+  font-size: var(--fs-btn) !important;
+  font-weight: var(--fw-semibold) !important;
+  letter-spacing: var(--ls-wide) !important;
+  border-radius: var(--radius-pill) !important;
+  padding: var(--sp-4) var(--sp-10) !important;
+  transition: background var(--transition-base),
+              transform var(--transition-base),
+              box-shadow var(--transition-base) !important;
+  box-shadow: none !important;
+}
+
+.btn-primary {
+  background-color: var(--c-brand) !important;
+  color: var(--c-white) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--c-brand-dark) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 16px rgba(253,105,37,0.35) !important;
+}
+
+.btn-light {
+  background-color: transparent !important;
+  border: 2px solid rgba(255,255,255,0.7) !important;
+  color: var(--c-white) !important;
+  font-size: var(--fs-sm) !important;
+  padding: var(--sp-3) var(--sp-8) !important;
+}
+
+.btn-light:hover {
+  background-color: var(--c-white) !important;
+  border-color: var(--c-white) !important;
+  color: var(--c-brand) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* ============================================================
+   VIDEO CARD (video-showcase 내부)
+   ============================================================ */
+
+.video-card {
+  border-radius: var(--radius-lg) !important;
+  overflow: hidden;
+  box-shadow: var(--shadow-card) !important;
+  border: 1px solid var(--c-border) !important;
+  background: var(--c-white);
+  transition: box-shadow var(--transition-base),
+              transform var(--transition-base);
+}
+
+.video-card:hover {
+  box-shadow: var(--shadow-card-hover) !important;
+  transform: translateY(-4px);
+}
+
+.video-info {
+  padding: var(--sp-6) !important;
+}
+
+.video-title {
+  font-family: var(--ff-heading) !important;
+  font-size: 1.05rem !important;
+  font-weight: var(--fw-bold) !important;
+  color: var(--c-navy) !important;
+  margin-bottom: var(--sp-2) !important;
+}
+
+.video-description {
+  font-size: var(--fs-sm) !important;
+  color: var(--c-text) !important;
+  line-height: var(--lh-relaxed) !important;
+}
+
+.video-cta {
+  text-align: center;
+  margin-top: var(--sp-12) !important;
+}
+
+/* ============================================================
+   MOBILE RESPONSIVE (< 768px)
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+  .quick-stats .stats-row {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: var(--sp-4) !important;
+  }
+
+  .home-programs .programs-grid-4 {
+    grid-template-columns: 1fr !important;
+    gap: var(--sp-5) !important;
+  }
+
+  .home-about .about-content-row {
+    grid-template-columns: 1fr !important;
+    gap: var(--sp-8) !important;
+  }
+
+  .home-about .about-text-col {
+    padding-right: 0 !important;
+  }
+
+  .home-news .news-grid-3 {
+    grid-template-columns: 1fr !important;
+    gap: var(--sp-5) !important;
+  }
+
+  .home-donate-cta .donate-cta-title {
+    font-size: clamp(1.6rem, 5vw, 2rem) !important;
+  }
+
+  .home-donate-cta .btn-donate-main {
+    width: 100%;
+    justify-content: center;
+    padding: var(--sp-5) var(--sp-6) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .quick-stats .stats-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  .home-programs .programs-grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .home-programs .programs-grid-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: var(--sp-6) !important;
+  }
+
+  .home-news .news-grid-3 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .quick-stats .stats-row {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
