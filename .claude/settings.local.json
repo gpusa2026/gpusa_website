@@ -3,7 +3,19 @@
     "allow": [
       "Bash(git pull)",
       "Bash(git fetch --all)",
-      "Bash(git clone https://github.com/gumodolee-lgtm/4th_dimension.git d:/Ai_aigent/4th_dimension)"
+      "Bash(git clone https://github.com/gumodolee-lgtm/4th_dimension.git d:/Ai_aigent/4th_dimension)",
+      "Bash(powershell -Command \":*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File apply-tokens.ps1)",
+      "Bash(powershell -ExecutionPolicy Bypass -File fix-versions.ps1)",
+      "Bash(powershell -ExecutionPolicy Bypass -File verify.ps1)",
+      "Bash(for f in about.html country-programs.html donate-one-time.html donate-recurring.html donate.html financial-accountability.html greeting.html our-history.html program-community-development.html program-domestic.html program-dprk.html program-education.html program-emergency-relief.html program-healthcare.html program-wash.html programs.html stories.html where-we-work.html)",
+      "Bash(do)",
+      "Bash(echo \"=== $f ===\")",
+      "Read(//d/Ai_aigent/goodpeople-usa/**)",
+      "Bash(done)",
+      "Bash(for f in about.html country-programs.html donate.html donate-one-time.html donate-recurring.html financial-accountability.html greeting.html our-history.html programs.html stories.html where-we-work.html program-community-development.html program-domestic.html program-dprk.html program-education.html program-emergency-relief.html program-healthcare.html program-wash.html)",
+      "Bash(grep -v \"^\\\\s*//\")",
+      "Bash(python3 -c \":*)"
     ]
   }
 }
