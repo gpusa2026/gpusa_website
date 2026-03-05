@@ -3,6 +3,8 @@
 
 document.addEventListener('DOMContentLoaded', function() {
     
+    const header = document.querySelector('.header');
+
     // ==========================================
     // Global Header Size Tuning
     // Slightly enlarge logo/menu text across all pages.
@@ -424,30 +426,31 @@ document.addEventListener('DOMContentLoaded', function() {
     // ==========================================
     // Sticky Header on Scroll
     // ==========================================
-    // header variable already declared above
-    let lastScroll = 0;
-    
-    window.addEventListener('scroll', function() {
-        const currentScroll = window.pageYOffset;
-        
-        if (currentScroll <= 0) {
-            header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
-            return;
-        }
-        
-        if (currentScroll > lastScroll && currentScroll > 80) {
-            // Scrolling down
-            header.style.transform = 'translateY(-100%)';
-        } else {
-            // Scrolling up
-            header.style.transform = 'translateY(0)';
-            header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
-        }
-        
-        lastScroll = currentScroll;
-    });
-    
-    
+    if (header) {
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', function() {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll <= 0) {
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+                return;
+            }
+
+            if (currentScroll > lastScroll && currentScroll > 80) {
+                // Scrolling down
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                // Scrolling up
+                header.style.transform = 'translateY(0)';
+                header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
+            }
+
+            lastScroll = currentScroll;
+        });
+    }
+
+
     // ==========================================
     // Counter Animation for Stats
     // ==========================================
