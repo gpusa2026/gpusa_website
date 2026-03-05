@@ -194,10 +194,10 @@
         
         /* Timeline Section Styles */
         .timeline-section {
-            background: linear-gradient(135deg, #F9F6F6 0%, #FFFFFF 100%);
             padding: 80px 0;
+            background: linear-gradient(135deg, #F8F9FA 0%, #E8EEF2 100%);
         }
-        
+
         .timeline-section .section-subtitle {
             text-align: center;
             color: #666;
@@ -205,163 +205,141 @@
             margin-bottom: 60px;
             font-weight: 500;
         }
-        
+
         .timeline {
             position: relative;
             max-width: 1000px;
-            margin: 0 auto;
-            padding: 40px 0;
+            margin: 50px auto 0;
         }
-        
-        /* Vertical line */
+
+        /* Center vertical line */
         .timeline::before {
-            content: ';
+            content: '';
             position: absolute;
             left: 50%;
             transform: translateX(-50%);
             width: 4px;
             height: 100%;
-            background: linear-gradient(180deg, #FD6925 0%, #FF8A50 100%);
+            background: linear-gradient(to bottom, #FD6925, #004263);
             border-radius: 2px;
         }
-        
+
         .timeline-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 60px;
             position: relative;
+            margin-bottom: 80px;
+            display: flex;
+            align-items: center;
         }
-        
+
         .timeline-item:nth-child(odd) {
             flex-direction: row;
         }
-        
+
         .timeline-item:nth-child(even) {
             flex-direction: row-reverse;
         }
-        
+
+        /* Circular year badge – centered on the line */
         .timeline-year {
-            width: 45%;
-            text-align: right;
-            font-size: 2rem;
-            font-weight: 800;
-            color: #FD6925;
-            padding-right: 50px;
-            font-family: 'Poppins', sans-serif;
-        }
-        
-        .timeline-item:nth-child(even) .timeline-year {
-            text-align: left;
-            padding-right: 0;
-            padding-left: 50px;
-        }
-        
-        .timeline-content {
-            width: 45%;
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            position: relative;
-            transition: all 0.3s ease;
-        }
-        
-        .timeline-content:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 40px rgba(253, 105, 37, 0.2);
-        }
-        
-        .timeline-icon {
             position: absolute;
             left: 50%;
-            top: 50%;
-            transform: translate(-50%, -50%);
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(135deg, #FD6925, #FF8A50);
+            transform: translateX(-50%);
+            width: 110px;
+            height: 110px;
+            background: linear-gradient(135deg, #FD6925 0%, #FF8C52 100%);
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: white;
-            font-size: 1.5rem;
-            z-index: 10;
-            box-shadow: 0 5px 20px rgba(253, 105, 37, 0.4);
-        }
-        
-        .timeline-item:nth-child(odd) .timeline-icon {
-            left: calc(50% + 2px);
-        }
-        
-        .timeline-item:nth-child(even) .timeline-icon {
-            right: calc(50% - 2px);
-            left: auto;
-        }
-        
-        .timeline-content h3 {
-            color: #004263;
-            font-size: 1.4rem;
-            margin-bottom: 15px;
-            font-weight: 700;
-        }
-        
-        .timeline-content p {
-            color: #666;
-            line-height: 1.8;
+            color: #fff;
             font-size: 1rem;
+            font-weight: 700;
+            line-height: 1.3;
+            box-shadow: 0 6px 20px rgba(253, 105, 37, 0.45);
+            z-index: 10;
+            text-align: center;
+            padding: 10px;
+            font-family: 'Poppins', sans-serif;
         }
-        
+
+        .timeline-content {
+            width: 45%;
+            padding: 28px 32px;
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.09);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 36px rgba(253, 105, 37, 0.18);
+        }
+
+        .timeline-content h3 {
+            font-size: 1.35rem;
+            color: #004263;
+            margin-bottom: 12px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .timeline-content h3 i {
+            color: #FD6925;
+            font-size: 1.15rem;
+            flex-shrink: 0;
+        }
+
+        .timeline-content p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #555;
+            margin: 0;
+        }
+
         /* Mobile Responsive */
         @media (max-width: 768px) {
             .timeline::before {
                 left: 30px;
             }
-            
+
             .timeline-item {
                 flex-direction: column !important;
                 align-items: flex-start;
                 padding-left: 80px;
                 margin-bottom: 40px;
             }
-            
+
             .timeline-year {
-                width: 100%;
-                text-align: left;
-                padding: 0 0 10px 0;
-                font-size: 1.5rem;
+                position: absolute;
+                left: 30px;
+                top: 0;
+                transform: translateX(-50%);
+                width: 80px;
+                height: 80px;
+                font-size: 0.82rem;
             }
-            
-            .timeline-item:nth-child(even) .timeline-year {
-                text-align: left;
-                padding: 0 0 10px 0;
-            }
-            
+
             .timeline-content {
                 width: 100%;
                 padding: 20px;
             }
-            
-            .timeline-icon {
-                left: 30px !important;
-                right: auto !important;
-                transform: translate(-50%, 0);
-                top: 0;
-            }
-            
+
             .timeline-section {
                 padding: 60px 0;
             }
-            
+
             .timeline-section .section-subtitle {
                 font-size: 1rem;
                 margin-bottom: 40px;
             }
-            
+
             .timeline-content h3 {
-                font-size: 1.2rem;
+                font-size: 1.15rem;
             }
-            
+
             .timeline-content p {
                 font-size: 0.95rem;
             }
@@ -686,17 +664,17 @@
     <!-- Program History Timeline -->
     <section class="section timeline-section">
         <div class="container">
-            <h2 class="section-title" data-i18n="program.dprk.history.title">Project for DPRK History</h2>
-            <p class="section-subtitle" data-i18n="program.dprk.history.subtitle">25 years of humanitarian assistance to North Korea (Total Investment: ??.1 billion)</p>
-            
+            <h2 class="section-title" data-i18n="program.dprk.history.title">Project for DPRK: 25 Years of Commitment</h2>
+            <p class="section-subtitle" data-i18n="program.dprk.history.subtitle">A quarter century of sustained humanitarian assistance to the most vulnerable people in North Korea</p>
+
             <div class="timeline">
-                <!-- 1999-2003 -->
+
+                <!-- 1999–2003 -->
                 <div class="timeline-item">
-                    <div class="timeline-year" data-i18n="program.dprk.1999.year">1999-2003</div>
+                    <div class="timeline-year" data-i18n="program.dprk.1999.year">1999–<br>2003</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-seedling"></i></div>
-                        <h3 data-i18n="program.dprk.1999.title">Corn Seed Support Program</h3>
-                        <p data-i18n="program.dprk.1999.desc">Delivered 160 tons of corn seeds and 5,000 tons of fertilizer to support agricultural production and food security.</p>
+                        <h3><i class="fas fa-seedling"></i> <span data-i18n="program.dprk.1999.title">Corn Seed Support Program</span></h3>
+                        <p data-i18n="program.dprk.1999.desc">Delivered 160 tons of corn seeds and 5,000 tons of fertilizer to support agricultural production and long-term food security across vulnerable rural communities.</p>
                     </div>
                 </div>
 
@@ -704,9 +682,8 @@
                 <div class="timeline-item">
                     <div class="timeline-year" data-i18n="program.dprk.2003.year">2003</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-pills"></i></div>
-                        <h3 data-i18n="program.dprk.2003.title">Tuberculosis Medicine Support</h3>
-                        <p data-i18n="program.dprk.2003.desc">Provided TB medications for 25,000 patients along with general medicines to combat the tuberculosis epidemic.</p>
+                        <h3><i class="fas fa-pills"></i> <span data-i18n="program.dprk.2003.title">Tuberculosis Medicine Support</span></h3>
+                        <p data-i18n="program.dprk.2003.desc">Provided TB medications for 25,000 patients along with general medicines to combat the tuberculosis epidemic, protecting the most vulnerable populations from a deadly disease.</p>
                     </div>
                 </div>
 
@@ -714,19 +691,17 @@
                 <div class="timeline-item">
                     <div class="timeline-year" data-i18n="program.dprk.2004a.year">2004</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-ambulance"></i></div>
-                        <h3 data-i18n="program.dprk.2004a.title">Ryongchon Train Explosion Emergency Relief</h3>
-                        <p data-i18n="program.dprk.2004a.desc">Rapid emergency response with medical supplies, blankets, and essential relief items following the tragic explosion.</p>
+                        <h3><i class="fas fa-ambulance"></i> <span data-i18n="program.dprk.2004a.title">Ryongchon Train Explosion Emergency Relief</span></h3>
+                        <p data-i18n="program.dprk.2004a.desc">Delivered rapid emergency response with medical supplies, blankets, and essential relief items following the tragic explosion, reaching hundreds of injured and displaced families.</p>
                     </div>
                 </div>
 
-                <!-- 2004-2007 -->
+                <!-- 2004–2007 -->
                 <div class="timeline-item">
-                    <div class="timeline-year" data-i18n="program.dprk.2004b.year">2004-2007</div>
+                    <div class="timeline-year" data-i18n="program.dprk.2004b.year">2004–<br>2007</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-industry"></i></div>
-                        <h3 data-i18n="program.dprk.2004b.title">Soybean Oil Factory Operation</h3>
-                        <p data-i18n="program.dprk.2004b.desc">Supplied 700 tons of soybeans, generators, and forklifts to support nutritious cooking oil production.</p>
+                        <h3><i class="fas fa-industry"></i> <span data-i18n="program.dprk.2004b.title">Soybean Oil Factory Operation</span></h3>
+                        <p data-i18n="program.dprk.2004b.desc">Supplied 700 tons of soybeans, generators, and forklifts to support large-scale nutritious cooking oil production, improving the dietary health of thousands of families.</p>
                     </div>
                 </div>
 
@@ -734,9 +709,8 @@
                 <div class="timeline-item">
                     <div class="timeline-year" data-i18n="program.dprk.2010.year">2010</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-utensils"></i></div>
-                        <h3 data-i18n="program.dprk.2010.title">Children's Meal Support Program</h3>
-                        <p data-i18n="program.dprk.2010.desc">Established feeding programs to address child malnutrition and ensure proper nutrition for vulnerable children.</p>
+                        <h3><i class="fas fa-utensils"></i> <span data-i18n="program.dprk.2010.title">Children's Meal Support Program</span></h3>
+                        <p data-i18n="program.dprk.2010.desc">Established systematic feeding programs to address critical child malnutrition, ensuring proper daily nutrition for the most vulnerable children in underserved communities.</p>
                     </div>
                 </div>
 
@@ -744,9 +718,8 @@
                 <div class="timeline-item">
                     <div class="timeline-year" data-i18n="program.dprk.2011.year">2011</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-water"></i></div>
-                        <h3 data-i18n="program.dprk.2011.title">Flood Emergency Relief & Vulnerable Group Support</h3>
-                        <p data-i18n="program.dprk.2011.desc">Delivered 100 tons of flour, medicines, and essential supplies for flood victims and support for infants and vulnerable populations.</p>
+                        <h3><i class="fas fa-water"></i> <span data-i18n="program.dprk.2011.title">Flood Emergency Relief &amp; Vulnerable Group Support</span></h3>
+                        <p data-i18n="program.dprk.2011.desc">Delivered 100 tons of flour, medicines, and essential supplies for flood victims. Provided dedicated support packages for infants, the elderly, and other at-risk populations.</p>
                     </div>
                 </div>
 
@@ -754,9 +727,8 @@
                 <div class="timeline-item">
                     <div class="timeline-year" data-i18n="program.dprk.2012.year">2012</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-baby"></i></div>
-                        <h3 data-i18n="program.dprk.2012.title">Infant Formula Support Program</h3>
-                        <p data-i18n="program.dprk.2012.desc">Distributed 10 tons of infant formula to ensure proper nutrition for vulnerable babies and young children.</p>
+                        <h3><i class="fas fa-baby"></i> <span data-i18n="program.dprk.2012.title">Infant Formula Support Program</span></h3>
+                        <p data-i18n="program.dprk.2012.desc">Distributed 10 tons of infant formula to ensure proper early-life nutrition for vulnerable babies and young children facing critical food insecurity.</p>
                     </div>
                 </div>
 
@@ -764,9 +736,8 @@
                 <div class="timeline-item">
                     <div class="timeline-year" data-i18n="program.dprk.2013.year">2013</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-bread-slice"></i></div>
-                        <h3 data-i18n="program.dprk.2013.title">Bread Production Support & North Korean Defector Children Scholarship</h3>
-                        <p data-i18n="program.dprk.2013.desc">Supplied 30 tons of flour, 180kg yeast, 90kg sugar to Sinwon County, Hwanghae Province for bread production. Provided scholarships for North Korean defector children in Yanbian, China.</p>
+                        <h3><i class="fas fa-bread-slice"></i> <span data-i18n="program.dprk.2013.title">Bread Production Support &amp; Defector Children Scholarships</span></h3>
+                        <p data-i18n="program.dprk.2013.desc">Supplied 30 tons of flour, 180 kg of yeast, and 90 kg of sugar to Sinwon County, Hwanghae Province to sustain community bread production. Also provided educational scholarships for North Korean defector children in Yanbian, China.</p>
                     </div>
                 </div>
 
@@ -774,9 +745,8 @@
                 <div class="timeline-item">
                     <div class="timeline-year" data-i18n="program.dprk.2014.year">2014</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-hospital"></i></div>
-                        <h3 data-i18n="program.dprk.2014.title">Good People Clinic Construction & Infant Formula Support</h3>
-                        <p data-i18n="program.dprk.2014.desc">Built medical clinic in Yonggang County, Shinheung-ri area. Delivered 4.2 tons of formula and 270 winter coats for children.</p>
+                        <h3><i class="fas fa-hospital"></i> <span data-i18n="program.dprk.2014.title">Good People Clinic Construction</span></h3>
+                        <p data-i18n="program.dprk.2014.desc">Built a community medical clinic in Yonggang County, Shinheung-ri to bring healthcare closer to underserved residents. Also delivered 4.2 tons of infant formula and 270 winter coats for children.</p>
                     </div>
                 </div>
 
@@ -784,11 +754,11 @@
                 <div class="timeline-item">
                     <div class="timeline-year" data-i18n="program.dprk.2018.year">2018</div>
                     <div class="timeline-content">
-                        <div class="timeline-icon"><i class="fas fa-clinic-medical"></i></div>
-                        <h3 data-i18n="program.dprk.2018.title">Multi-Drug Resistant TB Sanatorium Construction</h3>
-                        <p data-i18n="program.dprk.2018.desc">Supported construction of 60 sanatoriums in Hwanghae Province through Eugene Bell Foundation for MDR-TB patients.</p>
+                        <h3><i class="fas fa-clinic-medical"></i> <span data-i18n="program.dprk.2018.title">MDR-TB Sanatorium Construction</span></h3>
+                        <p data-i18n="program.dprk.2018.desc">Supported construction of 60 sanatoriums in Hwanghae Province through the Eugene Bell Foundation, providing critical long-term care for Multi-Drug Resistant Tuberculosis patients.</p>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -802,7 +772,7 @@
             <div class="approach-grid">
                 <div class="approach-item">
                     <h4><i class="fas fa-balance-scale"></i> <span data-i18n="program.dprk.approach1.title">Humanitarian Principles</span></h4>
-                    <p data-i18n="program.dprk.approach1.text">Guided by humanity, neutrality, impartiality, and independence?봢nsuring aid reaches those most in need regardless of politics.</p>
+                    <p data-i18n="program.dprk.approach1.text">Guided by humanity, neutrality, impartiality, and independence — ensuring aid reaches those most in need regardless of political circumstances.</p>
                 </div>
                 <div class="approach-item">
                     <h4><i class="fas fa-users-cog"></i> <span data-i18n="program.dprk.approach2.title">Needs-Based Programming</span></h4>

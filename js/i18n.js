@@ -1443,6 +1443,9 @@ const translations = {
         // Donate Page
         "donate.hero.title": "Make a Difference Today",
         "donate.hero.subtitle": "Your generous donation empowers vulnerable communities worldwide through sustainable development, education, healthcare, and emergency relief programs.",
+        "donate.hero.eyebrow": "Good People International USA",
+        "donate.hero.quote": "\"Every child deserves the chance to smile.\"",
+        "donate.hero.desc": "Your generous donation empowers vulnerable communities worldwide — bringing education, healthcare, clean water, and emergency relief to those who need it most. Together, we can change lives, one act of compassion at a time.",
         "donate.intro.title": "Support Our Mission",
         "donate.intro.desc1": "Good People International USA is committed to creating lasting change in communities around the world. Your contribution helps us provide education, healthcare, clean water, and emergency relief to those who need it most.",
         "donate.intro.desc2": "Every dollar you give goes directly to supporting our programs and empowering vulnerable populations to build better futures.",
@@ -2964,6 +2967,9 @@ const translations = {
         // Donate Page
         "donate.hero.title": "오늘 변화를 만드세요",
         "donate.hero.subtitle": "여러분의 소중한 기부는 지속 가능한 개발, 교육, 보건의료 및 긴급구호 프로그램을 통해 전 세계 취약 계층에게 힘을 실어줍니다.",
+        "donate.hero.eyebrow": "굿피플 인터내셔널 USA",
+        "donate.hero.quote": "\"모든 아이들은 미소 지을 기회를 가질 자격이 있습니다.\"",
+        "donate.hero.desc": "여러분의 소중한 기부는 전 세계 취약 계층에게 힘을 실어줍니다 — 교육, 보건의료, 깨끗한 물, 그리고 긴급구호를 가장 필요로 하는 이들에게 전달합니다. 함께라면 우리는 한 번에 하나의 따뜻한 마음으로 삶을 변화시킬 수 있습니다.",
         "donate.intro.title": "우리의 미션을 지원해주세요",
         "donate.intro.desc1": "굿피플 인터내셔널 USA는 전 세계 지역사회에서 지속적인 변화를 만들기 위해 최선을 다하고 있습니다. 여러분의 기부는 가장 필요로 하는 사람들에게 교육, 보건의료, 깨끗한 물 및 긴급구호를 제공하는 데 도움이 됩니다.",
         "donate.intro.desc2": "여러분이 기부하는 모든 달러는 우리 프로그램을 지원하고 취약 계층이 더 나은 미래를 만들 수 있도록 돕는 데 직접 사용됩니다.",
