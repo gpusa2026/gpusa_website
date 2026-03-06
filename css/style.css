@@ -31,8 +31,8 @@ img {
     --black: #1A1A1A;
     
     /* Typography */
-    --font-primary: 'Inter', sans-serif;
-    --font-heading: 'Poppins', sans-serif;
+    --font-primary: 'Open Sans', sans-serif;
+    --font-heading: 'Montserrat', sans-serif;
     
     /* Spacing */
     --spacing-xs: 0.5rem;

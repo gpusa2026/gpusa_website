@@ -83,8 +83,8 @@
   --ls-wider:       0.08em;
 
   /* Font families */
-  --ff-heading:     'Poppins', 'Inter', sans-serif;
-  --ff-body:        'Inter', 'Helvetica Neue', sans-serif;
+  --ff-heading:     'Montserrat', 'Open Sans', sans-serif;
+  --ff-body:        'Open Sans', 'Helvetica Neue', sans-serif;
 
   /* --------------------------------------------------
      SPACING SCALE (4px base)
